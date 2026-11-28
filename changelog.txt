@@ -1,3 +1,4 @@
+* Point docs to our own web formatter (#89784)
 
 Cataclysm-DDA experimental build 2026-11-28-0851 (5ade8a3)
 * Stop non mycus from auto eating mycus comestibles (#89768)
@@ -145,4 +146,3 @@ Cataclysm-DDA experimental build 2026-11-22-0116 (894c926)
 * add kuutekitty to wound reviewers (#89632)
 * Build with ULFO instead of UDBZ file format for OSX (#89619)
 * Fix exposed conduit damaging the right leg twice (#89627)
-* Update game-shipped overmap tileset (#89615)
