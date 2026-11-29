@@ -1,6 +1,18 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-11-29-1656 ([46fae63](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-29-1656))
+
+* add bleed control kits ([#89707](https://github.com/CleverRaven/Cataclysm-DDA/pull/89707))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-11-29-1456 ([7776639](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-29-1456))
+
+* Android: compile data/shaders during the Gradle build ([#89792](https://github.com/CleverRaven/Cataclysm-DDA/pull/89792))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-11-29-1003 ([b01ccdb](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-29-1003))
 
 * Collective Center: Place NPC's ([#89702](https://github.com/CleverRaven/Cataclysm-DDA/pull/89702))
@@ -171,18 +183,8 @@
 
 * Prevent division by zero in medical UI speed summary ([#89706](https://github.com/CleverRaven/Cataclysm-DDA/pull/89706))
 * add kuutekitty to donations.md ([#89712](https://github.com/CleverRaven/Cataclysm-DDA/pull/89712))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-22-2139 ([90f1030](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-22-2139))
-
 * suitcase_m and suitcase_l don't share the same name ([#89713](https://github.com/CleverRaven/Cataclysm-DDA/pull/89713))
 * More Gozu Hell terrain ([#89662](https://github.com/CleverRaven/Cataclysm-DDA/pull/89662))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-22-2039 ([f372cbc](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-22-2039))
-
 * wounds use multipliers for limb scores ([#89682](https://github.com/CleverRaven/Cataclysm-DDA/pull/89682))
 * Remove debug messages in gozu hell ([#89703](https://github.com/CleverRaven/Cataclysm-DDA/pull/89703))
 * Faction reputation text corresponds to In-game effects ([#89676](https://github.com/CleverRaven/Cataclysm-DDA/pull/89676))
@@ -220,8 +222,6 @@
 * Some vanilla monsters can block ([#89641](https://github.com/CleverRaven/Cataclysm-DDA/pull/89641))
 * Hub 01 shares public goods ([#89635](https://github.com/CleverRaven/Cataclysm-DDA/pull/89635))
 * [Sky Island] Remove the collective center from SI raids ([#89637](https://github.com/CleverRaven/Cataclysm-DDA/pull/89637))
-* Aftershock: Spawn several shells ([#89626](https://github.com/CleverRaven/Cataclysm-DDA/pull/89626))
 * [Sky Island] Ensure starter kit clothes fit the character ([#89628](https://github.com/CleverRaven/Cataclysm-DDA/pull/89628))
 * Hub 01 shares public goods ([#89629](https://github.com/CleverRaven/Cataclysm-DDA/pull/89629))
 * add kuutekitty to wound reviewers ([#89632](https://github.com/CleverRaven/Cataclysm-DDA/pull/89632))
-* Fix exposed conduit damaging the right leg twice ([#89627](https://github.com/CleverRaven/Cataclysm-DDA/pull/89627))

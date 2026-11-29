@@ -1,4 +1,10 @@
 
+Cataclysm-DDA experimental build 2026-11-29-1656 (46fae63)
+* add bleed control kits (#89707)
+
+Cataclysm-DDA experimental build 2026-11-29-1456 (7776639)
+* Android: compile data/shaders during the Gradle build (#89792)
+
 Cataclysm-DDA experimental build 2026-11-29-1003 (b01ccdb)
 * Collective Center: Place NPC's (#89702)
 
@@ -96,12 +102,8 @@ Cataclysm-DDA experimental build 2026-11-23-2330 (3f79dd7)
 Cataclysm-DDA experimental build 2026-11-23-1330 (627ad3c)
 * Prevent division by zero in medical UI speed summary (#89706)
 * add kuutekitty to donations.md (#89712)
-
-Cataclysm-DDA experimental build 2026-11-22-2139 (90f1030)
 * suitcase_m and suitcase_l don't share the same name (#89713)
 * More Gozu Hell terrain (#89662)
-
-Cataclysm-DDA experimental build 2026-11-22-2039 (f372cbc)
 * wounds use multipliers for limb scores (#89682)
 * Remove debug messages in gozu hell (#89703)
 * Faction reputation text corresponds to In-game effects (#89676)
@@ -139,8 +141,6 @@ Cataclysm-DDA experimental build 2026-11-22-2039 (f372cbc)
 * Some vanilla monsters can block (#89641)
 * Hub 01 shares public goods (#89635)
 * [Sky Island] Remove the collective center from SI raids (#89637)
-* Aftershock: Spawn several shells (#89626)
 * [Sky Island] Ensure starter kit clothes fit the character (#89628)
 * Hub 01 shares public goods (#89629)
 * add kuutekitty to wound reviewers (#89632)
-* Fix exposed conduit damaging the right leg twice (#89627)
