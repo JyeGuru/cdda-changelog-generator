@@ -1,3 +1,30 @@
+
+---
+
+#### Cataclysm-DDA experimental build 2026-11-29-1003 ([b01ccdb](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-29-1003))
+
+* Collective Center: Place NPC's ([#89702](https://github.com/CleverRaven/Cataclysm-DDA/pull/89702))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-11-29-0607 ([9388fba](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-29-0607))
+
+* Labyrinth foods ([#89757](https://github.com/CleverRaven/Cataclysm-DDA/pull/89757))
+* remove makeshift polehammer, change recipe, make homemade polehammer flimsy ([#89774](https://github.com/CleverRaven/Cataclysm-DDA/pull/89774))
+* Monsters no longer discount terrain movement penalties when stumbling ([#89786](https://github.com/CleverRaven/Cataclysm-DDA/pull/89786))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-11-29-0508 ([ab7b4f2](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-29-0508))
+
+* Simplify mapgen "om_terrain" JSON field syntax ([#89780](https://github.com/CleverRaven/Cataclysm-DDA/pull/89780))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-11-29-0413 ([ef35d54](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-29-0413))
+
+* make steel plates unrepairable ([#89781](https://github.com/CleverRaven/Cataclysm-DDA/pull/89781))
+* Web formatter docs ([#89787](https://github.com/CleverRaven/Cataclysm-DDA/pull/89787))
 * Point docs to our own web formatter ([#89784](https://github.com/CleverRaven/Cataclysm-DDA/pull/89784))
 
 ---
@@ -157,36 +184,11 @@
 #### Cataclysm-DDA experimental build 2026-11-22-2039 ([f372cbc](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-22-2039))
 
 * wounds use multipliers for limb scores ([#89682](https://github.com/CleverRaven/Cataclysm-DDA/pull/89682))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-22-1505 ([1dcda71](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-22-1505))
-
 * Remove debug messages in gozu hell ([#89703](https://github.com/CleverRaven/Cataclysm-DDA/pull/89703))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-22-0628 ([27476ff](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-22-0628))
-
 * Faction reputation text corresponds to In-game effects ([#89676](https://github.com/CleverRaven/Cataclysm-DDA/pull/89676))
 * Actually add myself for SI reviews ([#89679](https://github.com/CleverRaven/Cataclysm-DDA/pull/89679))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-22-0519 ([30dabe6](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-22-0519))
-
 * Debug menu tool to clear all wounds ([#89697](https://github.com/CleverRaven/Cataclysm-DDA/pull/89697))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-22-0256 ([3cce3ec](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-22-0256))
-
 * Medical UI treatable wounds and bleeding wounds display ([#89683](https://github.com/CleverRaven/Cataclysm-DDA/pull/89683))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-22-0116 ([894c926](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-22-0116))
-
 * fix 0.5 L jarred pickled Veggies not being sealed ([#89661](https://github.com/CleverRaven/Cataclysm-DDA/pull/89661))
 * Experienced Scenario: another map + itemgroup changes ([#89664](https://github.com/CleverRaven/Cataclysm-DDA/pull/89664))
 * fix double newline regression in new dialogue screen ([#89667](https://github.com/CleverRaven/Cataclysm-DDA/pull/89667))
@@ -209,24 +211,17 @@
 * remove packaging status ([#89647](https://github.com/CleverRaven/Cataclysm-DDA/pull/89647))
 * Signpost that the 1-way labyrinth stairwell isn't a mapgen error ([#89650](https://github.com/CleverRaven/Cataclysm-DDA/pull/89650))
 * Remove unnessecary debugmsg from spell_effect::spawn_summoned_monster ([#89658](https://github.com/CleverRaven/Cataclysm-DDA/pull/89658))
-* Fix fouling breaking gun name colors ([#89616](https://github.com/CleverRaven/Cataclysm-DDA/pull/89616))
-* new negative trait: Opiate Intolerance ([#89621](https://github.com/CleverRaven/Cataclysm-DDA/pull/89621))
 * labyrinth scribble-scrabbles ([#89648](https://github.com/CleverRaven/Cataclysm-DDA/pull/89648))
 * The Terminal Closes after Murder. ([#89645](https://github.com/CleverRaven/Cataclysm-DDA/pull/89645))
 * Massively expand crafting faults ([#89639](https://github.com/CleverRaven/Cataclysm-DDA/pull/89639))
 * Blocks work on a sliding scale alongside new/partial dodge (whatever you want to call it) ([#89640](https://github.com/CleverRaven/Cataclysm-DDA/pull/89640))
 * Make it harder to miss/fail the AltarOS safehouse boiler mission ([#89649](https://github.com/CleverRaven/Cataclysm-DDA/pull/89649))
 * Split damage-related functions from map.cpp to map_damage.cpp ([#89646](https://github.com/CleverRaven/Cataclysm-DDA/pull/89646))
-* Manually backport "#89606" ([#89622](https://github.com/CleverRaven/Cataclysm-DDA/pull/89622))
 * Some vanilla monsters can block ([#89641](https://github.com/CleverRaven/Cataclysm-DDA/pull/89641))
-* [Xedra Evolved] Fix Sylph missing _xp_multiplier ([#89620](https://github.com/CleverRaven/Cataclysm-DDA/pull/89620))
 * Hub 01 shares public goods ([#89635](https://github.com/CleverRaven/Cataclysm-DDA/pull/89635))
 * [Sky Island] Remove the collective center from SI raids ([#89637](https://github.com/CleverRaven/Cataclysm-DDA/pull/89637))
-* Split cache-related functions from map.cpp into map_cache.cpp, enable IWYU for map.cpp  ([#89625](https://github.com/CleverRaven/Cataclysm-DDA/pull/89625))
 * Aftershock: Spawn several shells ([#89626](https://github.com/CleverRaven/Cataclysm-DDA/pull/89626))
 * [Sky Island] Ensure starter kit clothes fit the character ([#89628](https://github.com/CleverRaven/Cataclysm-DDA/pull/89628))
 * Hub 01 shares public goods ([#89629](https://github.com/CleverRaven/Cataclysm-DDA/pull/89629))
-* Fix wounds with > INT_MAX healing_progress ([#89617](https://github.com/CleverRaven/Cataclysm-DDA/pull/89617))
 * add kuutekitty to wound reviewers ([#89632](https://github.com/CleverRaven/Cataclysm-DDA/pull/89632))
-* Build with ULFO instead of UDBZ file format for OSX ([#89619](https://github.com/CleverRaven/Cataclysm-DDA/pull/89619))
 * Fix exposed conduit damaging the right leg twice ([#89627](https://github.com/CleverRaven/Cataclysm-DDA/pull/89627))
