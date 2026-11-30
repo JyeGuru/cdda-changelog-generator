@@ -1,6 +1,18 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-11-30-0629 ([49eef96](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-30-0629))
+
+* Add `rot_timer()` math effect ([#89791](https://github.com/CleverRaven/Cataclysm-DDA/pull/89791))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-11-30-0530 ([62fe11f](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-30-0530))
+
+* Make two activities that blind the player block rendering. ([#89798](https://github.com/CleverRaven/Cataclysm-DDA/pull/89798))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-11-29-1656 ([46fae63](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-29-1656))
 
 * add bleed control kits ([#89707](https://github.com/CleverRaven/Cataclysm-DDA/pull/89707))
@@ -170,17 +182,7 @@
 #### Cataclysm-DDA experimental build 2026-11-24-0037 ([68ad44b](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-24-0037))
 
 * Weekly Changelog 2026-11-16 to 2026-11-23 ([#89717](https://github.com/CleverRaven/Cataclysm-DDA/pull/89717))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-23-2330 ([3f79dd7](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-23-2330))
-
 * Split contextual functions from map.cpp to map_contextual.cpp ([#89695](https://github.com/CleverRaven/Cataclysm-DDA/pull/89695))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-23-1330 ([627ad3c](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-23-1330))
-
 * Prevent division by zero in medical UI speed summary ([#89706](https://github.com/CleverRaven/Cataclysm-DDA/pull/89706))
 * add kuutekitty to donations.md ([#89712](https://github.com/CleverRaven/Cataclysm-DDA/pull/89712))
 * suitcase_m and suitcase_l don't share the same name ([#89713](https://github.com/CleverRaven/Cataclysm-DDA/pull/89713))
@@ -222,6 +224,4 @@
 * Some vanilla monsters can block ([#89641](https://github.com/CleverRaven/Cataclysm-DDA/pull/89641))
 * Hub 01 shares public goods ([#89635](https://github.com/CleverRaven/Cataclysm-DDA/pull/89635))
 * [Sky Island] Remove the collective center from SI raids ([#89637](https://github.com/CleverRaven/Cataclysm-DDA/pull/89637))
-* [Sky Island] Ensure starter kit clothes fit the character ([#89628](https://github.com/CleverRaven/Cataclysm-DDA/pull/89628))
-* Hub 01 shares public goods ([#89629](https://github.com/CleverRaven/Cataclysm-DDA/pull/89629))
 * add kuutekitty to wound reviewers ([#89632](https://github.com/CleverRaven/Cataclysm-DDA/pull/89632))
