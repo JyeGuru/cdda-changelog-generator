@@ -1,6 +1,53 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-02-0626 ([326a9fe](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-02-0626))
+
+* Maps that include roads should also include highways ([#89797](https://github.com/CleverRaven/Cataclysm-DDA/pull/89797))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-02-0504 ([16c4b1d](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-02-0504))
+
+* fix English error in labyrinth boiler string ([#89812](https://github.com/CleverRaven/Cataclysm-DDA/pull/89812))
+* Fix doubled vehicle seats ([#89831](https://github.com/CleverRaven/Cataclysm-DDA/pull/89831))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-02-0309 ([f7fba5d](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-02-0309))
+
+* No more random fungal messages ([#89816](https://github.com/CleverRaven/Cataclysm-DDA/pull/89816))
+* Fix doubled vehicle seats ([#89795](https://github.com/CleverRaven/Cataclysm-DDA/pull/89795))
+* make wound fixes internally consistent ([#89811](https://github.com/CleverRaven/Cataclysm-DDA/pull/89811))
+* Fix HEW typo in furniture-industrial.json ([#89820](https://github.com/CleverRaven/Cataclysm-DDA/pull/89820))
+* sparkling chasm variants looks_like ([#89821](https://github.com/CleverRaven/Cataclysm-DDA/pull/89821))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-02-0210 ([b7721ea](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-02-0210))
+
+* Tanks treads don't exist ([#89808](https://github.com/CleverRaven/Cataclysm-DDA/pull/89808))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-01-2341 ([63c6734](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-01-2341))
+
+* Fix deconstruct logic ([#89825](https://github.com/CleverRaven/Cataclysm-DDA/pull/89825))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-01-1548 ([51272a1](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-01-1548))
+
+* fix description of small stab ([#89793](https://github.com/CleverRaven/Cataclysm-DDA/pull/89793))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-01-0036 ([5890526](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-01-0036))
+
+* Make fungal infections easier to deal with. ([#89799](https://github.com/CleverRaven/Cataclysm-DDA/pull/89799))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-11-30-0629 ([49eef96](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-30-0629))
 
 * Add `rot_timer()` math effect ([#89791](https://github.com/CleverRaven/Cataclysm-DDA/pull/89791))
@@ -130,57 +177,17 @@
 
 * Add sandstalkers to Gozu Hell ([#89727](https://github.com/CleverRaven/Cataclysm-DDA/pull/89727))
 * Signpost that the 1-way labyrinth stairwell isn't a mapgen error ([#89744](https://github.com/CleverRaven/Cataclysm-DDA/pull/89744))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-25-0554 ([08e7366](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-25-0554))
-
 * Split item-related functions from map.cpp to map_items.cpp ([#89754](https://github.com/CleverRaven/Cataclysm-DDA/pull/89754))
 * fix double newline regression in new dialogue screen ([#89748](https://github.com/CleverRaven/Cataclysm-DDA/pull/89748))
 * Fix the segfault on examining the prepper's computer. ([#89750](https://github.com/CleverRaven/Cataclysm-DDA/pull/89750))
 * labyrinth scribble-scrabbles ([#89747](https://github.com/CleverRaven/Cataclysm-DDA/pull/89747))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-24-1832 ([d8bad10](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-24-1832))
-
 * make the aircraft carrier spawn in the ocean ([#89684](https://github.com/CleverRaven/Cataclysm-DDA/pull/89684))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-24-1720 ([e4e1b13](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-24-1720))
-
 * [XE] Being burned by sunlight cancels mist form. ([#89729](https://github.com/CleverRaven/Cataclysm-DDA/pull/89729))
 * [Xedra Evolved] Fix `The Cunning Book of Home and Hearth` learning EoC ([#89731](https://github.com/CleverRaven/Cataclysm-DDA/pull/89731))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-24-1625 ([a59bbe8](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-24-1625))
-
 * Split terrain+furniture functions from map.cpp to map_ter_furn.cpp ([#89728](https://github.com/CleverRaven/Cataclysm-DDA/pull/89728))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-24-1227 ([31684b3](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-24-1227))
-
 * "opiate intolerance" trait fix ([#89730](https://github.com/CleverRaven/Cataclysm-DDA/pull/89730))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-24-0509 ([344bfc4](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-24-0509))
-
 * [MoM] MoM headache wounds use multipliers for limb scores, backlash is a headache. ([#89723](https://github.com/CleverRaven/Cataclysm-DDA/pull/89723))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-24-0415 ([072573f](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-24-0415))
-
 * [Xedra Evolved] Fix Sylph electrical resistance ([#89726](https://github.com/CleverRaven/Cataclysm-DDA/pull/89726))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-24-0037 ([68ad44b](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-24-0037))
-
 * Weekly Changelog 2026-11-16 to 2026-11-23 ([#89717](https://github.com/CleverRaven/Cataclysm-DDA/pull/89717))
 * Split contextual functions from map.cpp to map_contextual.cpp ([#89695](https://github.com/CleverRaven/Cataclysm-DDA/pull/89695))
 * Prevent division by zero in medical UI speed summary ([#89706](https://github.com/CleverRaven/Cataclysm-DDA/pull/89706))
@@ -209,19 +216,8 @@
 * allow limb scores of wounds to be multiplicative ([#89651](https://github.com/CleverRaven/Cataclysm-DDA/pull/89651))
 * Revert "Back-out(0.J): Revert "Add a second blob singularity: the Reclaimer (#88738)"" ([#89671](https://github.com/CleverRaven/Cataclysm-DDA/pull/89671))
 * Split visibility-related functions from map.cpp to map_visibility.cpp ([#89660](https://github.com/CleverRaven/Cataclysm-DDA/pull/89660))
-* Calculate the displayed learning bonus from raw skill XP ([#89643](https://github.com/CleverRaven/Cataclysm-DDA/pull/89643))
 * Back-out(0.J): Revert "Add a second blob singularity: the Reclaimer (#88738)" ([#89654](https://github.com/CleverRaven/Cataclysm-DDA/pull/89654))
-* Gozu can drag you to Hell ([#89642](https://github.com/CleverRaven/Cataclysm-DDA/pull/89642))
-* remove packaging status ([#89647](https://github.com/CleverRaven/Cataclysm-DDA/pull/89647))
 * Signpost that the 1-way labyrinth stairwell isn't a mapgen error ([#89650](https://github.com/CleverRaven/Cataclysm-DDA/pull/89650))
 * Remove unnessecary debugmsg from spell_effect::spawn_summoned_monster ([#89658](https://github.com/CleverRaven/Cataclysm-DDA/pull/89658))
 * labyrinth scribble-scrabbles ([#89648](https://github.com/CleverRaven/Cataclysm-DDA/pull/89648))
-* The Terminal Closes after Murder. ([#89645](https://github.com/CleverRaven/Cataclysm-DDA/pull/89645))
-* Massively expand crafting faults ([#89639](https://github.com/CleverRaven/Cataclysm-DDA/pull/89639))
-* Blocks work on a sliding scale alongside new/partial dodge (whatever you want to call it) ([#89640](https://github.com/CleverRaven/Cataclysm-DDA/pull/89640))
 * Make it harder to miss/fail the AltarOS safehouse boiler mission ([#89649](https://github.com/CleverRaven/Cataclysm-DDA/pull/89649))
-* Split damage-related functions from map.cpp to map_damage.cpp ([#89646](https://github.com/CleverRaven/Cataclysm-DDA/pull/89646))
-* Some vanilla monsters can block ([#89641](https://github.com/CleverRaven/Cataclysm-DDA/pull/89641))
-* Hub 01 shares public goods ([#89635](https://github.com/CleverRaven/Cataclysm-DDA/pull/89635))
-* [Sky Island] Remove the collective center from SI raids ([#89637](https://github.com/CleverRaven/Cataclysm-DDA/pull/89637))
-* add kuutekitty to wound reviewers ([#89632](https://github.com/CleverRaven/Cataclysm-DDA/pull/89632))
