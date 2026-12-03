@@ -1,4 +1,16 @@
 
+Cataclysm-DDA experimental build 2026-12-03-0755 (96d8b88)
+* reduce price of platinum watch (#89837)
+
+Cataclysm-DDA experimental build 2026-12-03-0650 (9018f33)
+* support multiple wound timers at once (#89796)
+
+Cataclysm-DDA experimental build 2026-12-03-0519 (f2ac127)
+* Weekly Changelog 2026-11-23 to 2026-11-30 (#89800)
+
+Cataclysm-DDA experimental build 2026-12-02-0806 (0ec27d7)
+* Make the lost level its own dimension (#89759)
+
 Cataclysm-DDA experimental build 2026-12-02-0626 (326a9fe)
 * Maps that include roads should also include highways (#89797)
 
@@ -82,21 +94,13 @@ Cataclysm-DDA experimental build 2026-11-26-0712 (dcba24f)
 * Partial block patch (#89716)
 * [MoM] Fix Fifth Sun armor allowing physically extracting electrical charge (#89736)
 * sparkling chasm variants looks_like (#89742)
-
-Cataclysm-DDA experimental build 2026-11-26-0611 (1dcf562)
 * bleed fixes with just bandages (#89745)
 * [Xedra Evolved] Fix `The Cunning Book of Home and Hearth` learning EoC (#89740)
-
-Cataclysm-DDA experimental build 2026-11-26-0511 (f396462)
 * exit fixbots feature room (#89743)
 * more borgs for labyrinth (#89746)
 * wound can provide armor penalty for limbs (#89751)
 * No Typos under the Christmas Tree (#89760)
-
-Cataclysm-DDA experimental build 2026-11-26-0406 (f24e466)
 * [XE] Fix the churning vampire blood mixture not turning into its completed version. (#89761)
-
-Cataclysm-DDA experimental build 2026-11-25-2019 (ee0bce2)
 * Add sandstalkers to Gozu Hell (#89727)
 * Signpost that the 1-way labyrinth stairwell isn't a mapgen error (#89744)
 * Split item-related functions from map.cpp to map_items.cpp (#89754)
@@ -129,17 +133,11 @@ Cataclysm-DDA experimental build 2026-11-25-2019 (ee0bce2)
 * change wound fix requirements per erk (#89669)
 * fix gozu hell, gate eoc function with avatar check (#89688)
 * Fix the segfault on examining the prepper's computer. (#89691)
-* Perf: 25% faster sleep by closing our eyes. (#89655)
 * [Magiclysm] Added Enchanted Tempered Steelshod Quarterstaffs (#89656)
 * rewrite my flatlander's description (#89675)
 * Split creature-related functions from map.cpp to map_creature.cpp (#89674)
 * Mi-gos can block (#89657)
 * Split architectural-related functions from map.cpp to map_architectural.cpp (#89666)
-* allow limb scores of wounds to be multiplicative (#89651)
 * Revert "Back-out(0.J): Revert "Add a second blob singularity: the Reclaimer (#88738)"" (#89671)
 * Split visibility-related functions from map.cpp to map_visibility.cpp (#89660)
-* Back-out(0.J): Revert "Add a second blob singularity: the Reclaimer (#88738)" (#89654)
-* Signpost that the 1-way labyrinth stairwell isn't a mapgen error (#89650)
 * Remove unnessecary debugmsg from spell_effect::spawn_summoned_monster (#89658)
-* labyrinth scribble-scrabbles (#89648)
-* Make it harder to miss/fail the AltarOS safehouse boiler mission (#89649)
