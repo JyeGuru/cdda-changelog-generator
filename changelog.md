@@ -1,6 +1,20 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-04-0602 ([d9341c0](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-04-0602))
+
+* Fix no reward error w/ Smokes ([#89823](https://github.com/CleverRaven/Cataclysm-DDA/pull/89823))
+* split heavy and standard exodii limbs and swap armor to body_parts ([#89832](https://github.com/CleverRaven/Cataclysm-DDA/pull/89832))
+* [MoM] Gateway (and Loci Technique) backlash can send you to the Abyss ([#89847](https://github.com/CleverRaven/Cataclysm-DDA/pull/89847))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-03-1634 ([dc31645](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-03-1634))
+
+* Fix Gozu Hell outcropping palette ([#89833](https://github.com/CleverRaven/Cataclysm-DDA/pull/89833))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-03-0755 ([96d8b88](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-03-0755))
 
 * reduce price of platinum watch ([#89837](https://github.com/CleverRaven/Cataclysm-DDA/pull/89837))
@@ -147,28 +161,13 @@
 #### Cataclysm-DDA experimental build 2026-11-26-1438 ([38e45b4](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-26-1438))
 
 * Marloss Evangelist 5: Tarius Indigo ([#89701](https://github.com/CleverRaven/Cataclysm-DDA/pull/89701))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-26-1335 ([e2f7c1d](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-26-1335))
-
 * [ Xedra Evolved ] Restate Chronal Acceleration effect ([#89719](https://github.com/CleverRaven/Cataclysm-DDA/pull/89719))
 * make a bunch of recipes use one stick instead of 2 ([#89720](https://github.com/CleverRaven/Cataclysm-DDA/pull/89720))
 * remove, migrate tac full helmet and replace it with an item group ([#89724](https://github.com/CleverRaven/Cataclysm-DDA/pull/89724))
 * Make it harder to miss/fail the AltarOS safehouse boiler mission ([#89738](https://github.com/CleverRaven/Cataclysm-DDA/pull/89738))
 * Crash during autosave when processing off-bubble active tools ([#89739](https://github.com/CleverRaven/Cataclysm-DDA/pull/89739))
 * Calculcate success and expected_turns once ([#89753](https://github.com/CleverRaven/Cataclysm-DDA/pull/89753))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-26-1234 ([0463030](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-26-1234))
-
 * Fixing crafting menu lag ([#89722](https://github.com/CleverRaven/Cataclysm-DDA/pull/89722))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-26-0712 ([dcba24f](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-26-0712))
-
 * Partial block patch ([#89716](https://github.com/CleverRaven/Cataclysm-DDA/pull/89716))
 * [MoM] Fix Fifth Sun armor allowing physically extracting electrical charge ([#89736](https://github.com/CleverRaven/Cataclysm-DDA/pull/89736))
 * sparkling chasm variants looks_like ([#89742](https://github.com/CleverRaven/Cataclysm-DDA/pull/89742))
@@ -211,11 +210,7 @@
 * change wound fix requirements per erk ([#89669](https://github.com/CleverRaven/Cataclysm-DDA/pull/89669))
 * fix gozu hell, gate eoc function with avatar check ([#89688](https://github.com/CleverRaven/Cataclysm-DDA/pull/89688))
 * Fix the segfault on examining the prepper's computer. ([#89691](https://github.com/CleverRaven/Cataclysm-DDA/pull/89691))
-* [Magiclysm] Added Enchanted Tempered Steelshod Quarterstaffs ([#89656](https://github.com/CleverRaven/Cataclysm-DDA/pull/89656))
 * rewrite my flatlander's description ([#89675](https://github.com/CleverRaven/Cataclysm-DDA/pull/89675))
 * Split creature-related functions from map.cpp to map_creature.cpp ([#89674](https://github.com/CleverRaven/Cataclysm-DDA/pull/89674))
-* Mi-gos can block ([#89657](https://github.com/CleverRaven/Cataclysm-DDA/pull/89657))
 * Split architectural-related functions from map.cpp to map_architectural.cpp ([#89666](https://github.com/CleverRaven/Cataclysm-DDA/pull/89666))
 * Revert "Back-out(0.J): Revert "Add a second blob singularity: the Reclaimer (#88738)"" ([#89671](https://github.com/CleverRaven/Cataclysm-DDA/pull/89671))
-* Split visibility-related functions from map.cpp to map_visibility.cpp ([#89660](https://github.com/CleverRaven/Cataclysm-DDA/pull/89660))
-* Remove unnessecary debugmsg from spell_effect::spawn_summoned_monster ([#89658](https://github.com/CleverRaven/Cataclysm-DDA/pull/89658))
