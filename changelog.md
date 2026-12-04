@@ -1,6 +1,18 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-04-0934 ([a6b1655](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-04-0934))
+
+* Pride flag graffiti ([#89846](https://github.com/CleverRaven/Cataclysm-DDA/pull/89846))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-04-0819 ([ae6efc5](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-04-0819))
+
+* Allow EOCs to modify wound timers and fix multi-stage wound HP scaling ([#89844](https://github.com/CleverRaven/Cataclysm-DDA/pull/89844))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-04-0602 ([d9341c0](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-04-0602))
 
 * Fix no reward error w/ Smokes ([#89823](https://github.com/CleverRaven/Cataclysm-DDA/pull/89823))
@@ -149,17 +161,7 @@
 
 * Add travel to dimension from list iuse ([#89686](https://github.com/CleverRaven/Cataclysm-DDA/pull/89686))
 * fix 0.5 L jarred pickled Veggies not being sealed ([#89752](https://github.com/CleverRaven/Cataclysm-DDA/pull/89752))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-26-1842 ([180f230](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-26-1842))
-
 * Allow seasoning food from vehicle storage ([#89758](https://github.com/CleverRaven/Cataclysm-DDA/pull/89758))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-26-1438 ([38e45b4](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-26-1438))
-
 * Marloss Evangelist 5: Tarius Indigo ([#89701](https://github.com/CleverRaven/Cataclysm-DDA/pull/89701))
 * [ Xedra Evolved ] Restate Chronal Acceleration effect ([#89719](https://github.com/CleverRaven/Cataclysm-DDA/pull/89719))
 * make a bunch of recipes use one stick instead of 2 ([#89720](https://github.com/CleverRaven/Cataclysm-DDA/pull/89720))
@@ -196,14 +198,12 @@
 * Prevent division by zero in medical UI speed summary ([#89706](https://github.com/CleverRaven/Cataclysm-DDA/pull/89706))
 * add kuutekitty to donations.md ([#89712](https://github.com/CleverRaven/Cataclysm-DDA/pull/89712))
 * suitcase_m and suitcase_l don't share the same name ([#89713](https://github.com/CleverRaven/Cataclysm-DDA/pull/89713))
-* More Gozu Hell terrain ([#89662](https://github.com/CleverRaven/Cataclysm-DDA/pull/89662))
 * wounds use multipliers for limb scores ([#89682](https://github.com/CleverRaven/Cataclysm-DDA/pull/89682))
 * Remove debug messages in gozu hell ([#89703](https://github.com/CleverRaven/Cataclysm-DDA/pull/89703))
 * Faction reputation text corresponds to In-game effects ([#89676](https://github.com/CleverRaven/Cataclysm-DDA/pull/89676))
 * Actually add myself for SI reviews ([#89679](https://github.com/CleverRaven/Cataclysm-DDA/pull/89679))
 * Debug menu tool to clear all wounds ([#89697](https://github.com/CleverRaven/Cataclysm-DDA/pull/89697))
 * Medical UI treatable wounds and bleeding wounds display ([#89683](https://github.com/CleverRaven/Cataclysm-DDA/pull/89683))
-* fix 0.5 L jarred pickled Veggies not being sealed ([#89661](https://github.com/CleverRaven/Cataclysm-DDA/pull/89661))
 * Experienced Scenario: another map + itemgroup changes ([#89664](https://github.com/CleverRaven/Cataclysm-DDA/pull/89664))
 * fix double newline regression in new dialogue screen ([#89667](https://github.com/CleverRaven/Cataclysm-DDA/pull/89667))
 * Minor construction ui update ([#89677](https://github.com/CleverRaven/Cataclysm-DDA/pull/89677))
