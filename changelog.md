@@ -1,6 +1,20 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-04-1725 ([7b8b1a8](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-04-1725))
+
+* [MoM] Premonition\Collapsed Tower dialogue interactions ([#89850](https://github.com/CleverRaven/Cataclysm-DDA/pull/89850))
+* Bionic wounds 4: full spectrum of wounds, covering all damage types ([#89830](https://github.com/CleverRaven/Cataclysm-DDA/pull/89830))
+* exit fixbots feature room ([#89822](https://github.com/CleverRaven/Cataclysm-DDA/pull/89822))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-04-1621 ([51d1e94](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-04-1621))
+
+* [Xedra Evolved] Prevent changeling advancement counter from falling below 0 ([#89853](https://github.com/CleverRaven/Cataclysm-DDA/pull/89853))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-04-0934 ([a6b1655](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-04-0934))
 
 * Pride flag graffiti ([#89846](https://github.com/CleverRaven/Cataclysm-DDA/pull/89846))
@@ -154,11 +168,6 @@
 
 * Stop non mycus from auto eating mycus comestibles ([#89768](https://github.com/CleverRaven/Cataclysm-DDA/pull/89768))
 * Preserve `.template` in character preset names ([#89678](https://github.com/CleverRaven/Cataclysm-DDA/pull/89678))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-28-0155 ([e2a428d](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-28-0155))
-
 * Add travel to dimension from list iuse ([#89686](https://github.com/CleverRaven/Cataclysm-DDA/pull/89686))
 * fix 0.5 L jarred pickled Veggies not being sealed ([#89752](https://github.com/CleverRaven/Cataclysm-DDA/pull/89752))
 * Allow seasoning food from vehicle storage ([#89758](https://github.com/CleverRaven/Cataclysm-DDA/pull/89758))
@@ -204,13 +213,8 @@
 * Actually add myself for SI reviews ([#89679](https://github.com/CleverRaven/Cataclysm-DDA/pull/89679))
 * Debug menu tool to clear all wounds ([#89697](https://github.com/CleverRaven/Cataclysm-DDA/pull/89697))
 * Medical UI treatable wounds and bleeding wounds display ([#89683](https://github.com/CleverRaven/Cataclysm-DDA/pull/89683))
-* Experienced Scenario: another map + itemgroup changes ([#89664](https://github.com/CleverRaven/Cataclysm-DDA/pull/89664))
-* fix double newline regression in new dialogue screen ([#89667](https://github.com/CleverRaven/Cataclysm-DDA/pull/89667))
 * Minor construction ui update ([#89677](https://github.com/CleverRaven/Cataclysm-DDA/pull/89677))
-* change wound fix requirements per erk ([#89669](https://github.com/CleverRaven/Cataclysm-DDA/pull/89669))
 * fix gozu hell, gate eoc function with avatar check ([#89688](https://github.com/CleverRaven/Cataclysm-DDA/pull/89688))
 * Fix the segfault on examining the prepper's computer. ([#89691](https://github.com/CleverRaven/Cataclysm-DDA/pull/89691))
 * rewrite my flatlander's description ([#89675](https://github.com/CleverRaven/Cataclysm-DDA/pull/89675))
 * Split creature-related functions from map.cpp to map_creature.cpp ([#89674](https://github.com/CleverRaven/Cataclysm-DDA/pull/89674))
-* Split architectural-related functions from map.cpp to map_architectural.cpp ([#89666](https://github.com/CleverRaven/Cataclysm-DDA/pull/89666))
-* Revert "Back-out(0.J): Revert "Add a second blob singularity: the Reclaimer (#88738)"" ([#89671](https://github.com/CleverRaven/Cataclysm-DDA/pull/89671))
