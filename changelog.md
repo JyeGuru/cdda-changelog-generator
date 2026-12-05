@@ -1,3 +1,15 @@
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-05-1304 ([72dee61](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-05-1304))
+
+* Update baking soda and washing soda to match borax behavior ([#89854](https://github.com/CleverRaven/Cataclysm-DDA/pull/89854))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-05-1209 ([e6b451a](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-05-1209))
+
+* Fix incorrect deconstruct flags ([#89818](https://github.com/CleverRaven/Cataclysm-DDA/pull/89818))
 * [Xedra Evolved] Prevent changeling advancement counter from falling below 0 ([#89858](https://github.com/CleverRaven/Cataclysm-DDA/pull/89858))
 
 ---
@@ -162,11 +174,6 @@
 * make steel plates unrepairable ([#89781](https://github.com/CleverRaven/Cataclysm-DDA/pull/89781))
 * Web formatter docs ([#89787](https://github.com/CleverRaven/Cataclysm-DDA/pull/89787))
 * Point docs to our own web formatter ([#89784](https://github.com/CleverRaven/Cataclysm-DDA/pull/89784))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-28-0851 ([5ade8a3](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-28-0851))
-
 * Stop non mycus from auto eating mycus comestibles ([#89768](https://github.com/CleverRaven/Cataclysm-DDA/pull/89768))
 * Preserve `.template` in character preset names ([#89678](https://github.com/CleverRaven/Cataclysm-DDA/pull/89678))
 * Add travel to dimension from list iuse ([#89686](https://github.com/CleverRaven/Cataclysm-DDA/pull/89686))
@@ -210,11 +217,8 @@
 * suitcase_m and suitcase_l don't share the same name ([#89713](https://github.com/CleverRaven/Cataclysm-DDA/pull/89713))
 * wounds use multipliers for limb scores ([#89682](https://github.com/CleverRaven/Cataclysm-DDA/pull/89682))
 * Remove debug messages in gozu hell ([#89703](https://github.com/CleverRaven/Cataclysm-DDA/pull/89703))
-* Faction reputation text corresponds to In-game effects ([#89676](https://github.com/CleverRaven/Cataclysm-DDA/pull/89676))
 * Actually add myself for SI reviews ([#89679](https://github.com/CleverRaven/Cataclysm-DDA/pull/89679))
 * Debug menu tool to clear all wounds ([#89697](https://github.com/CleverRaven/Cataclysm-DDA/pull/89697))
 * Medical UI treatable wounds and bleeding wounds display ([#89683](https://github.com/CleverRaven/Cataclysm-DDA/pull/89683))
-* Minor construction ui update ([#89677](https://github.com/CleverRaven/Cataclysm-DDA/pull/89677))
 * fix gozu hell, gate eoc function with avatar check ([#89688](https://github.com/CleverRaven/Cataclysm-DDA/pull/89688))
 * Fix the segfault on examining the prepper's computer. ([#89691](https://github.com/CleverRaven/Cataclysm-DDA/pull/89691))
-* rewrite my flatlander's description ([#89675](https://github.com/CleverRaven/Cataclysm-DDA/pull/89675))
