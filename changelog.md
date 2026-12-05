@@ -1,3 +1,4 @@
+* [Xedra Evolved] Prevent changeling advancement counter from falling below 0 ([#89858](https://github.com/CleverRaven/Cataclysm-DDA/pull/89858))
 
 ---
 
@@ -217,4 +218,3 @@
 * fix gozu hell, gate eoc function with avatar check ([#89688](https://github.com/CleverRaven/Cataclysm-DDA/pull/89688))
 * Fix the segfault on examining the prepper's computer. ([#89691](https://github.com/CleverRaven/Cataclysm-DDA/pull/89691))
 * rewrite my flatlander's description ([#89675](https://github.com/CleverRaven/Cataclysm-DDA/pull/89675))
-* Split creature-related functions from map.cpp to map_creature.cpp ([#89674](https://github.com/CleverRaven/Cataclysm-DDA/pull/89674))

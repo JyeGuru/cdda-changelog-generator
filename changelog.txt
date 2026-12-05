@@ -1,3 +1,4 @@
+* [Xedra Evolved] Prevent changeling advancement counter from falling below 0 (#89858)
 
 Cataclysm-DDA experimental build 2026-12-04-1725 (7b8b1a8)
 * [MoM] Premonition\Collapsed Tower dialogue interactions (#89850)
@@ -139,4 +140,3 @@ Cataclysm-DDA experimental build 2026-11-28-0851 (5ade8a3)
 * fix gozu hell, gate eoc function with avatar check (#89688)
 * Fix the segfault on examining the prepper's computer. (#89691)
 * rewrite my flatlander's description (#89675)
-* Split creature-related functions from map.cpp to map_creature.cpp (#89674)
