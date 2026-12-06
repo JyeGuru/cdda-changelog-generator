@@ -1,6 +1,19 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-06-0858 ([65098f7](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-06-0858))
+
+* Documentation for wound EOC ([#89857](https://github.com/CleverRaven/Cataclysm-DDA/pull/89857))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-06-0629 ([ea75287](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-06-0629))
+
+* Rather than all dying, some ferals become cunning ([#89863](https://github.com/CleverRaven/Cataclysm-DDA/pull/89863))
+* prevent deconstructing of ter/furn that cannot be transported ([#89868](https://github.com/CleverRaven/Cataclysm-DDA/pull/89868))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-05-2327 ([21d1f40](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-05-2327))
 
 * make mp5sd and robofac personal defense kits use "loudness_multiplier" ([#89877](https://github.com/CleverRaven/Cataclysm-DDA/pull/89877))
@@ -166,17 +179,7 @@
 * Labyrinth foods ([#89757](https://github.com/CleverRaven/Cataclysm-DDA/pull/89757))
 * remove makeshift polehammer, change recipe, make homemade polehammer flimsy ([#89774](https://github.com/CleverRaven/Cataclysm-DDA/pull/89774))
 * Monsters no longer discount terrain movement penalties when stumbling ([#89786](https://github.com/CleverRaven/Cataclysm-DDA/pull/89786))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-29-0508 ([ab7b4f2](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-29-0508))
-
 * Simplify mapgen "om_terrain" JSON field syntax ([#89780](https://github.com/CleverRaven/Cataclysm-DDA/pull/89780))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-29-0413 ([ef35d54](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-29-0413))
-
 * make steel plates unrepairable ([#89781](https://github.com/CleverRaven/Cataclysm-DDA/pull/89781))
 * Web formatter docs ([#89787](https://github.com/CleverRaven/Cataclysm-DDA/pull/89787))
 * Point docs to our own web formatter ([#89784](https://github.com/CleverRaven/Cataclysm-DDA/pull/89784))
@@ -208,7 +211,6 @@
 * fix double newline regression in new dialogue screen ([#89748](https://github.com/CleverRaven/Cataclysm-DDA/pull/89748))
 * Fix the segfault on examining the prepper's computer. ([#89750](https://github.com/CleverRaven/Cataclysm-DDA/pull/89750))
 * labyrinth scribble-scrabbles ([#89747](https://github.com/CleverRaven/Cataclysm-DDA/pull/89747))
-* make the aircraft carrier spawn in the ocean ([#89684](https://github.com/CleverRaven/Cataclysm-DDA/pull/89684))
 * [XE] Being burned by sunlight cancels mist form. ([#89729](https://github.com/CleverRaven/Cataclysm-DDA/pull/89729))
 * [Xedra Evolved] Fix `The Cunning Book of Home and Hearth` learning EoC ([#89731](https://github.com/CleverRaven/Cataclysm-DDA/pull/89731))
 * Split terrain+furniture functions from map.cpp to map_ter_furn.cpp ([#89728](https://github.com/CleverRaven/Cataclysm-DDA/pull/89728))
@@ -220,10 +222,7 @@
 * Prevent division by zero in medical UI speed summary ([#89706](https://github.com/CleverRaven/Cataclysm-DDA/pull/89706))
 * add kuutekitty to donations.md ([#89712](https://github.com/CleverRaven/Cataclysm-DDA/pull/89712))
 * suitcase_m and suitcase_l don't share the same name ([#89713](https://github.com/CleverRaven/Cataclysm-DDA/pull/89713))
-* wounds use multipliers for limb scores ([#89682](https://github.com/CleverRaven/Cataclysm-DDA/pull/89682))
 * Remove debug messages in gozu hell ([#89703](https://github.com/CleverRaven/Cataclysm-DDA/pull/89703))
-* Actually add myself for SI reviews ([#89679](https://github.com/CleverRaven/Cataclysm-DDA/pull/89679))
 * Debug menu tool to clear all wounds ([#89697](https://github.com/CleverRaven/Cataclysm-DDA/pull/89697))
-* Medical UI treatable wounds and bleeding wounds display ([#89683](https://github.com/CleverRaven/Cataclysm-DDA/pull/89683))
 * fix gozu hell, gate eoc function with avatar check ([#89688](https://github.com/CleverRaven/Cataclysm-DDA/pull/89688))
 * Fix the segfault on examining the prepper's computer. ([#89691](https://github.com/CleverRaven/Cataclysm-DDA/pull/89691))
