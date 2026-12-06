@@ -1,6 +1,12 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-06-1750 ([bcacb73](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-06-1750))
+
+* Remove silly cave types ([#89840](https://github.com/CleverRaven/Cataclysm-DDA/pull/89840))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-06-0858 ([65098f7](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-06-0858))
 
 * Documentation for wound EOC ([#89857](https://github.com/CleverRaven/Cataclysm-DDA/pull/89857))
@@ -171,11 +177,6 @@
 #### Cataclysm-DDA experimental build 2026-11-29-1003 ([b01ccdb](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-29-1003))
 
 * Collective Center: Place NPC's ([#89702](https://github.com/CleverRaven/Cataclysm-DDA/pull/89702))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-29-0607 ([9388fba](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-29-0607))
-
 * Labyrinth foods ([#89757](https://github.com/CleverRaven/Cataclysm-DDA/pull/89757))
 * remove makeshift polehammer, change recipe, make homemade polehammer flimsy ([#89774](https://github.com/CleverRaven/Cataclysm-DDA/pull/89774))
 * Monsters no longer discount terrain movement penalties when stumbling ([#89786](https://github.com/CleverRaven/Cataclysm-DDA/pull/89786))
@@ -184,7 +185,6 @@
 * Web formatter docs ([#89787](https://github.com/CleverRaven/Cataclysm-DDA/pull/89787))
 * Point docs to our own web formatter ([#89784](https://github.com/CleverRaven/Cataclysm-DDA/pull/89784))
 * Stop non mycus from auto eating mycus comestibles ([#89768](https://github.com/CleverRaven/Cataclysm-DDA/pull/89768))
-* Add travel to dimension from list iuse ([#89686](https://github.com/CleverRaven/Cataclysm-DDA/pull/89686))
 * fix 0.5 L jarred pickled Veggies not being sealed ([#89752](https://github.com/CleverRaven/Cataclysm-DDA/pull/89752))
 * Allow seasoning food from vehicle storage ([#89758](https://github.com/CleverRaven/Cataclysm-DDA/pull/89758))
 * Marloss Evangelist 5: Tarius Indigo ([#89701](https://github.com/CleverRaven/Cataclysm-DDA/pull/89701))
