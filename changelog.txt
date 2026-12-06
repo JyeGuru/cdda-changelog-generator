@@ -1,4 +1,7 @@
 
+Cataclysm-DDA experimental build 2026-12-05-2327 (21d1f40)
+* make mp5sd and robofac personal defense kits use "loudness_multiplier" (#89877)
+
 Cataclysm-DDA experimental build 2026-12-05-1304 (72dee61)
 * Update baking soda and washing soda to match borax behavior (#89854)
 
@@ -94,7 +97,6 @@ Cataclysm-DDA experimental build 2026-11-29-0413 (ef35d54)
 * Web formatter docs (#89787)
 * Point docs to our own web formatter (#89784)
 * Stop non mycus from auto eating mycus comestibles (#89768)
-* Preserve `.template` in character preset names (#89678)
 * Add travel to dimension from list iuse (#89686)
 * fix 0.5 L jarred pickled Veggies not being sealed (#89752)
 * Allow seasoning food from vehicle storage (#89758)
