@@ -1,3 +1,19 @@
+* [Sky Island] Restore the map function after player dies in portal storm dungeon ([#89882](https://github.com/CleverRaven/Cataclysm-DDA/pull/89882))
+* [MoM] If you use Sense Minds on Baltharzar, you learn something's up ([#89886](https://github.com/CleverRaven/Cataclysm-DDA/pull/89886))
+* progress timer storage rip ([#89891](https://github.com/CleverRaven/Cataclysm-DDA/pull/89891))
+* [MoM] Fix Leukocyte Accumulation ([#89859](https://github.com/CleverRaven/Cataclysm-DDA/pull/89859))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-07-2036 ([d7b4df0](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-07-2036))
+
+* fix steel spear chip resist ([#89874](https://github.com/CleverRaven/Cataclysm-DDA/pull/89874))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-07-0846 ([a26cee6](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-07-0846))
+
+* obsolete legacy_id of bodypart ([#89875](https://github.com/CleverRaven/Cataclysm-DDA/pull/89875))
 
 ---
 
@@ -165,20 +181,9 @@
 #### Cataclysm-DDA experimental build 2026-11-30-0629 ([49eef96](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-30-0629))
 
 * Add `rot_timer()` math effect ([#89791](https://github.com/CleverRaven/Cataclysm-DDA/pull/89791))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-30-0530 ([62fe11f](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-30-0530))
-
 * Make two activities that blind the player block rendering. ([#89798](https://github.com/CleverRaven/Cataclysm-DDA/pull/89798))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-29-1656 ([46fae63](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-29-1656))
-
 * add bleed control kits ([#89707](https://github.com/CleverRaven/Cataclysm-DDA/pull/89707))
 * Android: compile data/shaders during the Gradle build ([#89792](https://github.com/CleverRaven/Cataclysm-DDA/pull/89792))
-* Collective Center: Place NPC's ([#89702](https://github.com/CleverRaven/Cataclysm-DDA/pull/89702))
 * Labyrinth foods ([#89757](https://github.com/CleverRaven/Cataclysm-DDA/pull/89757))
 * remove makeshift polehammer, change recipe, make homemade polehammer flimsy ([#89774](https://github.com/CleverRaven/Cataclysm-DDA/pull/89774))
 * Monsters no longer discount terrain movement penalties when stumbling ([#89786](https://github.com/CleverRaven/Cataclysm-DDA/pull/89786))
@@ -189,7 +194,6 @@
 * Stop non mycus from auto eating mycus comestibles ([#89768](https://github.com/CleverRaven/Cataclysm-DDA/pull/89768))
 * fix 0.5 L jarred pickled Veggies not being sealed ([#89752](https://github.com/CleverRaven/Cataclysm-DDA/pull/89752))
 * Allow seasoning food from vehicle storage ([#89758](https://github.com/CleverRaven/Cataclysm-DDA/pull/89758))
-* Marloss Evangelist 5: Tarius Indigo ([#89701](https://github.com/CleverRaven/Cataclysm-DDA/pull/89701))
 * [ Xedra Evolved ] Restate Chronal Acceleration effect ([#89719](https://github.com/CleverRaven/Cataclysm-DDA/pull/89719))
 * make a bunch of recipes use one stick instead of 2 ([#89720](https://github.com/CleverRaven/Cataclysm-DDA/pull/89720))
 * remove, migrate tac full helmet and replace it with an item group ([#89724](https://github.com/CleverRaven/Cataclysm-DDA/pull/89724))
@@ -220,10 +224,6 @@
 * [MoM] MoM headache wounds use multipliers for limb scores, backlash is a headache. ([#89723](https://github.com/CleverRaven/Cataclysm-DDA/pull/89723))
 * [Xedra Evolved] Fix Sylph electrical resistance ([#89726](https://github.com/CleverRaven/Cataclysm-DDA/pull/89726))
 * Weekly Changelog 2026-11-16 to 2026-11-23 ([#89717](https://github.com/CleverRaven/Cataclysm-DDA/pull/89717))
-* Split contextual functions from map.cpp to map_contextual.cpp ([#89695](https://github.com/CleverRaven/Cataclysm-DDA/pull/89695))
 * Prevent division by zero in medical UI speed summary ([#89706](https://github.com/CleverRaven/Cataclysm-DDA/pull/89706))
 * add kuutekitty to donations.md ([#89712](https://github.com/CleverRaven/Cataclysm-DDA/pull/89712))
 * suitcase_m and suitcase_l don't share the same name ([#89713](https://github.com/CleverRaven/Cataclysm-DDA/pull/89713))
-* Remove debug messages in gozu hell ([#89703](https://github.com/CleverRaven/Cataclysm-DDA/pull/89703))
-* Debug menu tool to clear all wounds ([#89697](https://github.com/CleverRaven/Cataclysm-DDA/pull/89697))
-* Fix the segfault on examining the prepper's computer. ([#89691](https://github.com/CleverRaven/Cataclysm-DDA/pull/89691))
