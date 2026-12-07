@@ -1,4 +1,10 @@
 
+Cataclysm-DDA experimental build 2026-12-07-0621 (a3f9649)
+* Make a PB&J in the tutorial (#89879)
+
+Cataclysm-DDA experimental build 2026-12-07-0531 (8694317)
+* [MoM] Fix Leukocyte Accumulation XP (#89862)
+
 Cataclysm-DDA experimental build 2026-12-06-1750 (bcacb73)
 * Remove silly cave types (#89840)
 
@@ -87,11 +93,7 @@ Cataclysm-DDA experimental build 2026-11-30-0530 (62fe11f)
 
 Cataclysm-DDA experimental build 2026-11-29-1656 (46fae63)
 * add bleed control kits (#89707)
-
-Cataclysm-DDA experimental build 2026-11-29-1456 (7776639)
 * Android: compile data/shaders during the Gradle build (#89792)
-
-Cataclysm-DDA experimental build 2026-11-29-1003 (b01ccdb)
 * Collective Center: Place NPC's (#89702)
 * Labyrinth foods (#89757)
 * remove makeshift polehammer, change recipe, make homemade polehammer flimsy (#89774)
@@ -140,5 +142,4 @@ Cataclysm-DDA experimental build 2026-11-29-1003 (b01ccdb)
 * suitcase_m and suitcase_l don't share the same name (#89713)
 * Remove debug messages in gozu hell (#89703)
 * Debug menu tool to clear all wounds (#89697)
-* fix gozu hell, gate eoc function with avatar check (#89688)
 * Fix the segfault on examining the prepper's computer. (#89691)
