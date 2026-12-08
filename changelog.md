@@ -1,3 +1,23 @@
+* define TANGLE ammo effect ([#89897](https://github.com/CleverRaven/Cataclysm-DDA/pull/89897))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-08-0315 ([3a7ca79](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-08-0315))
+
+* Improve tourniquet and make it cover-independent and wound-aware ([#89864](https://github.com/CleverRaven/Cataclysm-DDA/pull/89864))
+* define TANGLE ammo effect ([#89872](https://github.com/CleverRaven/Cataclysm-DDA/pull/89872))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-08-0218 ([f448927](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-08-0218))
+
+* remove legacy_enum_id and legacy_make_rubble ([#89876](https://github.com/CleverRaven/Cataclysm-DDA/pull/89876))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-07-2133 ([b5b7835](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-07-2133))
+
+* add standard handles and make weapons use them ([#89806](https://github.com/CleverRaven/Cataclysm-DDA/pull/89806))
 * [Sky Island] Restore the map function after player dies in portal storm dungeon ([#89882](https://github.com/CleverRaven/Cataclysm-DDA/pull/89882))
 * [MoM] If you use Sense Minds on Baltharzar, you learn something's up ([#89886](https://github.com/CleverRaven/Cataclysm-DDA/pull/89886))
 * progress timer storage rip ([#89891](https://github.com/CleverRaven/Cataclysm-DDA/pull/89891))
@@ -169,20 +189,9 @@
 #### Cataclysm-DDA experimental build 2026-12-01-1548 ([51272a1](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-01-1548))
 
 * fix description of small stab ([#89793](https://github.com/CleverRaven/Cataclysm-DDA/pull/89793))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-01-0036 ([5890526](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-01-0036))
-
 * Make fungal infections easier to deal with. ([#89799](https://github.com/CleverRaven/Cataclysm-DDA/pull/89799))
-
----
-
-#### Cataclysm-DDA experimental build 2026-11-30-0629 ([49eef96](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-11-30-0629))
-
 * Add `rot_timer()` math effect ([#89791](https://github.com/CleverRaven/Cataclysm-DDA/pull/89791))
 * Make two activities that blind the player block rendering. ([#89798](https://github.com/CleverRaven/Cataclysm-DDA/pull/89798))
-* add bleed control kits ([#89707](https://github.com/CleverRaven/Cataclysm-DDA/pull/89707))
 * Android: compile data/shaders during the Gradle build ([#89792](https://github.com/CleverRaven/Cataclysm-DDA/pull/89792))
 * Labyrinth foods ([#89757](https://github.com/CleverRaven/Cataclysm-DDA/pull/89757))
 * remove makeshift polehammer, change recipe, make homemade polehammer flimsy ([#89774](https://github.com/CleverRaven/Cataclysm-DDA/pull/89774))
@@ -224,6 +233,3 @@
 * [MoM] MoM headache wounds use multipliers for limb scores, backlash is a headache. ([#89723](https://github.com/CleverRaven/Cataclysm-DDA/pull/89723))
 * [Xedra Evolved] Fix Sylph electrical resistance ([#89726](https://github.com/CleverRaven/Cataclysm-DDA/pull/89726))
 * Weekly Changelog 2026-11-16 to 2026-11-23 ([#89717](https://github.com/CleverRaven/Cataclysm-DDA/pull/89717))
-* Prevent division by zero in medical UI speed summary ([#89706](https://github.com/CleverRaven/Cataclysm-DDA/pull/89706))
-* add kuutekitty to donations.md ([#89712](https://github.com/CleverRaven/Cataclysm-DDA/pull/89712))
-* suitcase_m and suitcase_l don't share the same name ([#89713](https://github.com/CleverRaven/Cataclysm-DDA/pull/89713))
