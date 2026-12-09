@@ -1,3 +1,9 @@
+
+Cataclysm-DDA experimental build 2026-12-09-0224 (9bd68cd)
+* bronze borgs for the labyrinth (#89809)
+
+Cataclysm-DDA experimental build 2026-12-08-2140 (4c8aa28)
+* add labyrinth weather def (#89901)
 * define TANGLE ammo effect (#89897)
 
 Cataclysm-DDA experimental build 2026-12-08-0315 (3a7ca79)
@@ -96,11 +102,7 @@ Cataclysm-DDA experimental build 2026-12-02-0309 (f7fba5d)
 
 Cataclysm-DDA experimental build 2026-12-02-0210 (b7721ea)
 * Tanks treads don't exist (#89808)
-
-Cataclysm-DDA experimental build 2026-12-01-2341 (63c6734)
 * Fix deconstruct logic (#89825)
-
-Cataclysm-DDA experimental build 2026-12-01-1548 (51272a1)
 * fix description of small stab (#89793)
 * Make fungal infections easier to deal with. (#89799)
 * Add `rot_timer()` math effect (#89791)
@@ -123,7 +125,6 @@ Cataclysm-DDA experimental build 2026-12-01-1548 (51272a1)
 * Crash during autosave when processing off-bubble active tools (#89739)
 * Calculcate success and expected_turns once (#89753)
 * Fixing crafting menu lag (#89722)
-* Partial block patch (#89716)
 * [MoM] Fix Fifth Sun armor allowing physically extracting electrical charge (#89736)
 * sparkling chasm variants looks_like (#89742)
 * bleed fixes with just bandages (#89745)

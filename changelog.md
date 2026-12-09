@@ -1,3 +1,15 @@
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-09-0224 ([9bd68cd](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-0224))
+
+* bronze borgs for the labyrinth ([#89809](https://github.com/CleverRaven/Cataclysm-DDA/pull/89809))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-08-2140 ([4c8aa28](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-08-2140))
+
+* add labyrinth weather def ([#89901](https://github.com/CleverRaven/Cataclysm-DDA/pull/89901))
 * define TANGLE ammo effect ([#89897](https://github.com/CleverRaven/Cataclysm-DDA/pull/89897))
 
 ---
@@ -177,17 +189,7 @@
 #### Cataclysm-DDA experimental build 2026-12-02-0210 ([b7721ea](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-02-0210))
 
 * Tanks treads don't exist ([#89808](https://github.com/CleverRaven/Cataclysm-DDA/pull/89808))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-01-2341 ([63c6734](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-01-2341))
-
 * Fix deconstruct logic ([#89825](https://github.com/CleverRaven/Cataclysm-DDA/pull/89825))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-01-1548 ([51272a1](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-01-1548))
-
 * fix description of small stab ([#89793](https://github.com/CleverRaven/Cataclysm-DDA/pull/89793))
 * Make fungal infections easier to deal with. ([#89799](https://github.com/CleverRaven/Cataclysm-DDA/pull/89799))
 * Add `rot_timer()` math effect ([#89791](https://github.com/CleverRaven/Cataclysm-DDA/pull/89791))
@@ -210,7 +212,6 @@
 * Crash during autosave when processing off-bubble active tools ([#89739](https://github.com/CleverRaven/Cataclysm-DDA/pull/89739))
 * Calculcate success and expected_turns once ([#89753](https://github.com/CleverRaven/Cataclysm-DDA/pull/89753))
 * Fixing crafting menu lag ([#89722](https://github.com/CleverRaven/Cataclysm-DDA/pull/89722))
-* Partial block patch ([#89716](https://github.com/CleverRaven/Cataclysm-DDA/pull/89716))
 * [MoM] Fix Fifth Sun armor allowing physically extracting electrical charge ([#89736](https://github.com/CleverRaven/Cataclysm-DDA/pull/89736))
 * sparkling chasm variants looks_like ([#89742](https://github.com/CleverRaven/Cataclysm-DDA/pull/89742))
 * bleed fixes with just bandages ([#89745](https://github.com/CleverRaven/Cataclysm-DDA/pull/89745))
