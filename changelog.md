@@ -1,3 +1,35 @@
+* [MoM] Fix Leukocyte Accumulation XP ([#89890](https://github.com/CleverRaven/Cataclysm-DDA/pull/89890))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-09-1426 ([3ff137a](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-1426))
+
+* Split bionic wounds into "environmental" and strictly physical ([#89900](https://github.com/CleverRaven/Cataclysm-DDA/pull/89900))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-09-1319 ([17a9722](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-1319))
+
+* fix typo in mon_labyrinth_buoy_turret_1_1 targeting noise ([#89907](https://github.com/CleverRaven/Cataclysm-DDA/pull/89907))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-09-1206 ([e96aaf0](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-1206))
+
+* Add ASCII art for sponge ([#89909](https://github.com/CleverRaven/Cataclysm-DDA/pull/89909))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-09-0542 ([3c21f63](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-0542))
+
+* obsolete cold, hot, and frostbite hardcoded effects ([#89894](https://github.com/CleverRaven/Cataclysm-DDA/pull/89894))
+* Aftershock: Ruined Cars ([#89899](https://github.com/CleverRaven/Cataclysm-DDA/pull/89899))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-09-0438 ([482e2dd](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-0438))
+
+* Fix tile connections in flooded labyrinth ([#89908](https://github.com/CleverRaven/Cataclysm-DDA/pull/89908))
 
 ---
 
@@ -154,40 +186,15 @@
 #### Cataclysm-DDA experimental build 2026-12-03-0519 ([f2ac127](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-03-0519))
 
 * Weekly Changelog 2026-11-23 to 2026-11-30 ([#89800](https://github.com/CleverRaven/Cataclysm-DDA/pull/89800))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-02-0806 ([0ec27d7](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-02-0806))
-
 * Make the lost level its own dimension ([#89759](https://github.com/CleverRaven/Cataclysm-DDA/pull/89759))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-02-0626 ([326a9fe](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-02-0626))
-
 * Maps that include roads should also include highways ([#89797](https://github.com/CleverRaven/Cataclysm-DDA/pull/89797))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-02-0504 ([16c4b1d](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-02-0504))
-
 * fix English error in labyrinth boiler string ([#89812](https://github.com/CleverRaven/Cataclysm-DDA/pull/89812))
 * Fix doubled vehicle seats ([#89831](https://github.com/CleverRaven/Cataclysm-DDA/pull/89831))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-02-0309 ([f7fba5d](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-02-0309))
-
 * No more random fungal messages ([#89816](https://github.com/CleverRaven/Cataclysm-DDA/pull/89816))
 * Fix doubled vehicle seats ([#89795](https://github.com/CleverRaven/Cataclysm-DDA/pull/89795))
 * make wound fixes internally consistent ([#89811](https://github.com/CleverRaven/Cataclysm-DDA/pull/89811))
 * Fix HEW typo in furniture-industrial.json ([#89820](https://github.com/CleverRaven/Cataclysm-DDA/pull/89820))
 * sparkling chasm variants looks_like ([#89821](https://github.com/CleverRaven/Cataclysm-DDA/pull/89821))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-02-0210 ([b7721ea](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-02-0210))
-
 * Tanks treads don't exist ([#89808](https://github.com/CleverRaven/Cataclysm-DDA/pull/89808))
 * Fix deconstruct logic ([#89825](https://github.com/CleverRaven/Cataclysm-DDA/pull/89825))
 * fix description of small stab ([#89793](https://github.com/CleverRaven/Cataclysm-DDA/pull/89793))
@@ -205,13 +212,9 @@
 * Stop non mycus from auto eating mycus comestibles ([#89768](https://github.com/CleverRaven/Cataclysm-DDA/pull/89768))
 * fix 0.5 L jarred pickled Veggies not being sealed ([#89752](https://github.com/CleverRaven/Cataclysm-DDA/pull/89752))
 * Allow seasoning food from vehicle storage ([#89758](https://github.com/CleverRaven/Cataclysm-DDA/pull/89758))
-* [ Xedra Evolved ] Restate Chronal Acceleration effect ([#89719](https://github.com/CleverRaven/Cataclysm-DDA/pull/89719))
-* make a bunch of recipes use one stick instead of 2 ([#89720](https://github.com/CleverRaven/Cataclysm-DDA/pull/89720))
-* remove, migrate tac full helmet and replace it with an item group ([#89724](https://github.com/CleverRaven/Cataclysm-DDA/pull/89724))
 * Make it harder to miss/fail the AltarOS safehouse boiler mission ([#89738](https://github.com/CleverRaven/Cataclysm-DDA/pull/89738))
 * Crash during autosave when processing off-bubble active tools ([#89739](https://github.com/CleverRaven/Cataclysm-DDA/pull/89739))
 * Calculcate success and expected_turns once ([#89753](https://github.com/CleverRaven/Cataclysm-DDA/pull/89753))
-* Fixing crafting menu lag ([#89722](https://github.com/CleverRaven/Cataclysm-DDA/pull/89722))
 * [MoM] Fix Fifth Sun armor allowing physically extracting electrical charge ([#89736](https://github.com/CleverRaven/Cataclysm-DDA/pull/89736))
 * sparkling chasm variants looks_like ([#89742](https://github.com/CleverRaven/Cataclysm-DDA/pull/89742))
 * bleed fixes with just bandages ([#89745](https://github.com/CleverRaven/Cataclysm-DDA/pull/89745))
@@ -231,6 +234,3 @@
 * [Xedra Evolved] Fix `The Cunning Book of Home and Hearth` learning EoC ([#89731](https://github.com/CleverRaven/Cataclysm-DDA/pull/89731))
 * Split terrain+furniture functions from map.cpp to map_ter_furn.cpp ([#89728](https://github.com/CleverRaven/Cataclysm-DDA/pull/89728))
 * "opiate intolerance" trait fix ([#89730](https://github.com/CleverRaven/Cataclysm-DDA/pull/89730))
-* [MoM] MoM headache wounds use multipliers for limb scores, backlash is a headache. ([#89723](https://github.com/CleverRaven/Cataclysm-DDA/pull/89723))
-* [Xedra Evolved] Fix Sylph electrical resistance ([#89726](https://github.com/CleverRaven/Cataclysm-DDA/pull/89726))
-* Weekly Changelog 2026-11-16 to 2026-11-23 ([#89717](https://github.com/CleverRaven/Cataclysm-DDA/pull/89717))
