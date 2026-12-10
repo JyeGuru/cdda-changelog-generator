@@ -224,7 +224,6 @@
 * wound can provide armor penalty for limbs ([#89751](https://github.com/CleverRaven/Cataclysm-DDA/pull/89751))
 * No Typos under the Christmas Tree ([#89760](https://github.com/CleverRaven/Cataclysm-DDA/pull/89760))
 * [XE] Fix the churning vampire blood mixture not turning into its completed version. ([#89761](https://github.com/CleverRaven/Cataclysm-DDA/pull/89761))
-* Add sandstalkers to Gozu Hell ([#89727](https://github.com/CleverRaven/Cataclysm-DDA/pull/89727))
 * Signpost that the 1-way labyrinth stairwell isn't a mapgen error ([#89744](https://github.com/CleverRaven/Cataclysm-DDA/pull/89744))
 * Split item-related functions from map.cpp to map_items.cpp ([#89754](https://github.com/CleverRaven/Cataclysm-DDA/pull/89754))
 * fix double newline regression in new dialogue screen ([#89748](https://github.com/CleverRaven/Cataclysm-DDA/pull/89748))
