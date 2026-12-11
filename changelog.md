@@ -1,3 +1,21 @@
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-11-1009 ([825b42f](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-11-1009))
+
+* make metalworking and blacksmithing required for smithing armor ([#89917](https://github.com/CleverRaven/Cataclysm-DDA/pull/89917))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-11-0534 ([bbd5331](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-11-0534))
+
+* Delete an unreachable return path in firestarter_actor::can_use ([#89923](https://github.com/CleverRaven/Cataclysm-DDA/pull/89923))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-11-0440 ([c912ee7](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-11-0440))
+
+* [Xedra Evolved] Rework The Forest Offers Shelter ([#89921](https://github.com/CleverRaven/Cataclysm-DDA/pull/89921))
 * [MoM] Fix Leukocyte Accumulation XP ([#89890](https://github.com/CleverRaven/Cataclysm-DDA/pull/89890))
 
 ---
@@ -168,23 +186,8 @@
 #### Cataclysm-DDA experimental build 2026-12-03-1634 ([dc31645](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-03-1634))
 
 * Fix Gozu Hell outcropping palette ([#89833](https://github.com/CleverRaven/Cataclysm-DDA/pull/89833))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-03-0755 ([96d8b88](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-03-0755))
-
 * reduce price of platinum watch ([#89837](https://github.com/CleverRaven/Cataclysm-DDA/pull/89837))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-03-0650 ([9018f33](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-03-0650))
-
 * support multiple wound timers at once ([#89796](https://github.com/CleverRaven/Cataclysm-DDA/pull/89796))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-03-0519 ([f2ac127](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-03-0519))
-
 * Weekly Changelog 2026-11-23 to 2026-11-30 ([#89800](https://github.com/CleverRaven/Cataclysm-DDA/pull/89800))
 * Make the lost level its own dimension ([#89759](https://github.com/CleverRaven/Cataclysm-DDA/pull/89759))
 * Maps that include roads should also include highways ([#89797](https://github.com/CleverRaven/Cataclysm-DDA/pull/89797))
@@ -229,7 +232,3 @@
 * fix double newline regression in new dialogue screen ([#89748](https://github.com/CleverRaven/Cataclysm-DDA/pull/89748))
 * Fix the segfault on examining the prepper's computer. ([#89750](https://github.com/CleverRaven/Cataclysm-DDA/pull/89750))
 * labyrinth scribble-scrabbles ([#89747](https://github.com/CleverRaven/Cataclysm-DDA/pull/89747))
-* [XE] Being burned by sunlight cancels mist form. ([#89729](https://github.com/CleverRaven/Cataclysm-DDA/pull/89729))
-* [Xedra Evolved] Fix `The Cunning Book of Home and Hearth` learning EoC ([#89731](https://github.com/CleverRaven/Cataclysm-DDA/pull/89731))
-* Split terrain+furniture functions from map.cpp to map_ter_furn.cpp ([#89728](https://github.com/CleverRaven/Cataclysm-DDA/pull/89728))
-* "opiate intolerance" trait fix ([#89730](https://github.com/CleverRaven/Cataclysm-DDA/pull/89730))
