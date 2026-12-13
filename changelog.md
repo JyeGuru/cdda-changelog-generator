@@ -1,3 +1,4 @@
+* Manual backport of #89926 ([#89955](https://github.com/CleverRaven/Cataclysm-DDA/pull/89955))
 * Aftershock:  Tail mutations ([#89911](https://github.com/CleverRaven/Cataclysm-DDA/pull/89911))
 * Fix zombies phasing through vehicle walls ([#89950](https://github.com/CleverRaven/Cataclysm-DDA/pull/89950))
 * minor assorted fixes to some spear/polearm/axe qualities ([#89949](https://github.com/CleverRaven/Cataclysm-DDA/pull/89949))
@@ -217,6 +218,5 @@
 * Fix deconstruct logic ([#89825](https://github.com/CleverRaven/Cataclysm-DDA/pull/89825))
 * fix description of small stab ([#89793](https://github.com/CleverRaven/Cataclysm-DDA/pull/89793))
 * Make fungal infections easier to deal with. ([#89799](https://github.com/CleverRaven/Cataclysm-DDA/pull/89799))
-* Add `rot_timer()` math effect ([#89791](https://github.com/CleverRaven/Cataclysm-DDA/pull/89791))
 * Make two activities that blind the player block rendering. ([#89798](https://github.com/CleverRaven/Cataclysm-DDA/pull/89798))
 * Android: compile data/shaders during the Gradle build ([#89792](https://github.com/CleverRaven/Cataclysm-DDA/pull/89792))
