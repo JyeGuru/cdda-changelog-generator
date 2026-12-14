@@ -1,3 +1,9 @@
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-13-1512 ([570608b](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-13-1512))
+
+* Fix rough terrain warnings not happening ([#89961](https://github.com/CleverRaven/Cataclysm-DDA/pull/89961))
 * Manual backport of #89926 ([#89955](https://github.com/CleverRaven/Cataclysm-DDA/pull/89955))
 * Aftershock:  Tail mutations ([#89911](https://github.com/CleverRaven/Cataclysm-DDA/pull/89911))
 * Fix zombies phasing through vehicle walls ([#89950](https://github.com/CleverRaven/Cataclysm-DDA/pull/89950))
@@ -179,11 +185,6 @@
 #### Cataclysm-DDA experimental build 2026-12-07-0621 ([a3f9649](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-07-0621))
 
 * Make a PB&J in the tutorial ([#89879](https://github.com/CleverRaven/Cataclysm-DDA/pull/89879))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-07-0531 ([8694317](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-07-0531))
-
 * [MoM] Fix Leukocyte Accumulation XP ([#89862](https://github.com/CleverRaven/Cataclysm-DDA/pull/89862))
 * Remove silly cave types ([#89840](https://github.com/CleverRaven/Cataclysm-DDA/pull/89840))
 * Documentation for wound EOC ([#89857](https://github.com/CleverRaven/Cataclysm-DDA/pull/89857))
@@ -219,4 +220,3 @@
 * fix description of small stab ([#89793](https://github.com/CleverRaven/Cataclysm-DDA/pull/89793))
 * Make fungal infections easier to deal with. ([#89799](https://github.com/CleverRaven/Cataclysm-DDA/pull/89799))
 * Make two activities that blind the player block rendering. ([#89798](https://github.com/CleverRaven/Cataclysm-DDA/pull/89798))
-* Android: compile data/shaders during the Gradle build ([#89792](https://github.com/CleverRaven/Cataclysm-DDA/pull/89792))
