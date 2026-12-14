@@ -217,6 +217,5 @@
 * sparkling chasm variants looks_like ([#89821](https://github.com/CleverRaven/Cataclysm-DDA/pull/89821))
 * Tanks treads don't exist ([#89808](https://github.com/CleverRaven/Cataclysm-DDA/pull/89808))
 * Fix deconstruct logic ([#89825](https://github.com/CleverRaven/Cataclysm-DDA/pull/89825))
-* fix description of small stab ([#89793](https://github.com/CleverRaven/Cataclysm-DDA/pull/89793))
 * Make fungal infections easier to deal with. ([#89799](https://github.com/CleverRaven/Cataclysm-DDA/pull/89799))
 * Make two activities that blind the player block rendering. ([#89798](https://github.com/CleverRaven/Cataclysm-DDA/pull/89798))
