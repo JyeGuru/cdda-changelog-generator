@@ -1,6 +1,29 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-15-1029 ([6bdc301](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-15-1029))
+
+* Correct item location check in mining activity ([#89988](https://github.com/CleverRaven/Cataclysm-DDA/pull/89988))
+* Use appropriate Powershell-ism to unzip ccache ([#89984](https://github.com/CleverRaven/Cataclysm-DDA/pull/89984))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-15-0133 ([024d5ad](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-15-0133))
+
+* Add SCEN_ONLY flag functionality to hobbies ([#89969](https://github.com/CleverRaven/Cataclysm-DDA/pull/89969))
+* Behind Armor Blunt Trauma: bullet, stab, and cut damage mitigated by armor is converted to some smaller % of bash damage ([#89936](https://github.com/CleverRaven/Cataclysm-DDA/pull/89936))
+* Aftershock: Remove rough from common floors. ([#89974](https://github.com/CleverRaven/Cataclysm-DDA/pull/89974))
+* ASCII portraits for AltarOS ([#89979](https://github.com/CleverRaven/Cataclysm-DDA/pull/89979))
+* fix mon_nl_bronze_fleshborg_1_2 monster drop ([#89981](https://github.com/CleverRaven/Cataclysm-DDA/pull/89981))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-15-0019 ([7c135e5](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-15-0019))
+
+* [MoM] Allow knacks to suffer path-specific backlashes ([#89964](https://github.com/CleverRaven/Cataclysm-DDA/pull/89964))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-13-1512 ([570608b](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-13-1512))
 
 * Fix rough terrain warnings not happening ([#89961](https://github.com/CleverRaven/Cataclysm-DDA/pull/89961))
@@ -62,7 +85,6 @@
 * [MoM] Add Catapult Strike biokinetic power ([#89898](https://github.com/CleverRaven/Cataclysm-DDA/pull/89898))
 * Add more Gozu Hell map extras ([#89845](https://github.com/CleverRaven/Cataclysm-DDA/pull/89845))
 * transition scaret sea/storm damage to wounds ([#89903](https://github.com/CleverRaven/Cataclysm-DDA/pull/89903))
-* ASCII dialogue portraits ([#89807](https://github.com/CleverRaven/Cataclysm-DDA/pull/89807))
 
 ---
 
@@ -157,33 +179,12 @@
 #### Cataclysm-DDA experimental build 2026-12-08-0218 ([f448927](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-08-0218))
 
 * remove legacy_enum_id and legacy_make_rubble ([#89876](https://github.com/CleverRaven/Cataclysm-DDA/pull/89876))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-07-2133 ([b5b7835](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-07-2133))
-
-* add standard handles and make weapons use them ([#89806](https://github.com/CleverRaven/Cataclysm-DDA/pull/89806))
 * [Sky Island] Restore the map function after player dies in portal storm dungeon ([#89882](https://github.com/CleverRaven/Cataclysm-DDA/pull/89882))
 * [MoM] If you use Sense Minds on Baltharzar, you learn something's up ([#89886](https://github.com/CleverRaven/Cataclysm-DDA/pull/89886))
 * progress timer storage rip ([#89891](https://github.com/CleverRaven/Cataclysm-DDA/pull/89891))
 * [MoM] Fix Leukocyte Accumulation ([#89859](https://github.com/CleverRaven/Cataclysm-DDA/pull/89859))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-07-2036 ([d7b4df0](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-07-2036))
-
 * fix steel spear chip resist ([#89874](https://github.com/CleverRaven/Cataclysm-DDA/pull/89874))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-07-0846 ([a26cee6](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-07-0846))
-
 * obsolete legacy_id of bodypart ([#89875](https://github.com/CleverRaven/Cataclysm-DDA/pull/89875))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-07-0621 ([a3f9649](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-07-0621))
-
 * Make a PB&J in the tutorial ([#89879](https://github.com/CleverRaven/Cataclysm-DDA/pull/89879))
 * [MoM] Fix Leukocyte Accumulation XP ([#89862](https://github.com/CleverRaven/Cataclysm-DDA/pull/89862))
 * Remove silly cave types ([#89840](https://github.com/CleverRaven/Cataclysm-DDA/pull/89840))
@@ -205,17 +206,11 @@
 * [MoM] Gateway (and Loci Technique) backlash can send you to the Abyss ([#89847](https://github.com/CleverRaven/Cataclysm-DDA/pull/89847))
 * Fix Gozu Hell outcropping palette ([#89833](https://github.com/CleverRaven/Cataclysm-DDA/pull/89833))
 * reduce price of platinum watch ([#89837](https://github.com/CleverRaven/Cataclysm-DDA/pull/89837))
-* support multiple wound timers at once ([#89796](https://github.com/CleverRaven/Cataclysm-DDA/pull/89796))
-* Weekly Changelog 2026-11-23 to 2026-11-30 ([#89800](https://github.com/CleverRaven/Cataclysm-DDA/pull/89800))
-* Maps that include roads should also include highways ([#89797](https://github.com/CleverRaven/Cataclysm-DDA/pull/89797))
 * fix English error in labyrinth boiler string ([#89812](https://github.com/CleverRaven/Cataclysm-DDA/pull/89812))
 * Fix doubled vehicle seats ([#89831](https://github.com/CleverRaven/Cataclysm-DDA/pull/89831))
 * No more random fungal messages ([#89816](https://github.com/CleverRaven/Cataclysm-DDA/pull/89816))
-* Fix doubled vehicle seats ([#89795](https://github.com/CleverRaven/Cataclysm-DDA/pull/89795))
 * make wound fixes internally consistent ([#89811](https://github.com/CleverRaven/Cataclysm-DDA/pull/89811))
 * Fix HEW typo in furniture-industrial.json ([#89820](https://github.com/CleverRaven/Cataclysm-DDA/pull/89820))
 * sparkling chasm variants looks_like ([#89821](https://github.com/CleverRaven/Cataclysm-DDA/pull/89821))
 * Tanks treads don't exist ([#89808](https://github.com/CleverRaven/Cataclysm-DDA/pull/89808))
 * Fix deconstruct logic ([#89825](https://github.com/CleverRaven/Cataclysm-DDA/pull/89825))
-* Make fungal infections easier to deal with. ([#89799](https://github.com/CleverRaven/Cataclysm-DDA/pull/89799))
-* Make two activities that blind the player block rendering. ([#89798](https://github.com/CleverRaven/Cataclysm-DDA/pull/89798))
