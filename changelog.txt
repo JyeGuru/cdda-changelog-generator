@@ -1,4 +1,14 @@
 
+Cataclysm-DDA experimental build 2026-12-15-1745 (6d6f18f)
+* Fix blanched acorns again (#89977)
+* [MoM] Allow knacks to suffer path-specific backlashes (#89985)
+
+Cataclysm-DDA experimental build 2026-12-15-1409 (18a44c3)
+* [MoM] Add more Nether Attunement backlash effects (#89947)
+
+Cataclysm-DDA experimental build 2026-12-15-1313 (1e5e7f1)
+* Aftershock: Ear traits (#89975)
+
 Cataclysm-DDA experimental build 2026-12-15-1029 (6bdc301)
 * Correct item location check in mining activity (#89988)
 * Use appropriate Powershell-ism to unzip ccache (#89984)
@@ -91,18 +101,11 @@ Cataclysm-DDA experimental build 2026-12-09-0542 (3c21f63)
 Cataclysm-DDA experimental build 2026-12-09-0438 (482e2dd)
 * Fix tile connections in flooded labyrinth (#89908)
 
-Cataclysm-DDA experimental build 2026-12-09-0224 (9bd68cd)
-* bronze borgs for the labyrinth (#89809)
-
 Cataclysm-DDA experimental build 2026-12-08-2140 (4c8aa28)
 * add labyrinth weather def (#89901)
 * define TANGLE ammo effect (#89897)
-
-Cataclysm-DDA experimental build 2026-12-08-0315 (3a7ca79)
 * Improve tourniquet and make it cover-independent and wound-aware (#89864)
 * define TANGLE ammo effect (#89872)
-
-Cataclysm-DDA experimental build 2026-12-08-0218 (f448927)
 * remove legacy_enum_id and legacy_make_rubble (#89876)
 * [Sky Island] Restore the map function after player dies in portal storm dungeon (#89882)
 * [MoM] If you use Sense Minds on Baltharzar, you learn something's up (#89886)
@@ -131,11 +134,8 @@ Cataclysm-DDA experimental build 2026-12-08-0218 (f448927)
 * [MoM] Gateway (and Loci Technique) backlash can send you to the Abyss (#89847)
 * Fix Gozu Hell outcropping palette (#89833)
 * reduce price of platinum watch (#89837)
-* fix English error in labyrinth boiler string (#89812)
 * Fix doubled vehicle seats (#89831)
 * No more random fungal messages (#89816)
-* make wound fixes internally consistent (#89811)
 * Fix HEW typo in furniture-industrial.json (#89820)
 * sparkling chasm variants looks_like (#89821)
-* Tanks treads don't exist (#89808)
 * Fix deconstruct logic (#89825)

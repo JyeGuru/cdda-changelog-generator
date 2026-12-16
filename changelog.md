@@ -1,6 +1,25 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-15-1745 ([6d6f18f](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-15-1745))
+
+* Fix blanched acorns again ([#89977](https://github.com/CleverRaven/Cataclysm-DDA/pull/89977))
+* [MoM] Allow knacks to suffer path-specific backlashes ([#89985](https://github.com/CleverRaven/Cataclysm-DDA/pull/89985))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-15-1409 ([18a44c3](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-15-1409))
+
+* [MoM] Add more Nether Attunement backlash effects ([#89947](https://github.com/CleverRaven/Cataclysm-DDA/pull/89947))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-15-1313 ([1e5e7f1](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-15-1313))
+
+* Aftershock: Ear traits ([#89975](https://github.com/CleverRaven/Cataclysm-DDA/pull/89975))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-15-1029 ([6bdc301](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-15-1029))
 
 * Correct item location check in mining activity ([#89988](https://github.com/CleverRaven/Cataclysm-DDA/pull/89988))
@@ -156,28 +175,12 @@
 
 ---
 
-#### Cataclysm-DDA experimental build 2026-12-09-0224 ([9bd68cd](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-0224))
-
-* bronze borgs for the labyrinth ([#89809](https://github.com/CleverRaven/Cataclysm-DDA/pull/89809))
-
----
-
 #### Cataclysm-DDA experimental build 2026-12-08-2140 ([4c8aa28](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-08-2140))
 
 * add labyrinth weather def ([#89901](https://github.com/CleverRaven/Cataclysm-DDA/pull/89901))
 * define TANGLE ammo effect ([#89897](https://github.com/CleverRaven/Cataclysm-DDA/pull/89897))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-08-0315 ([3a7ca79](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-08-0315))
-
 * Improve tourniquet and make it cover-independent and wound-aware ([#89864](https://github.com/CleverRaven/Cataclysm-DDA/pull/89864))
 * define TANGLE ammo effect ([#89872](https://github.com/CleverRaven/Cataclysm-DDA/pull/89872))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-08-0218 ([f448927](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-08-0218))
-
 * remove legacy_enum_id and legacy_make_rubble ([#89876](https://github.com/CleverRaven/Cataclysm-DDA/pull/89876))
 * [Sky Island] Restore the map function after player dies in portal storm dungeon ([#89882](https://github.com/CleverRaven/Cataclysm-DDA/pull/89882))
 * [MoM] If you use Sense Minds on Baltharzar, you learn something's up ([#89886](https://github.com/CleverRaven/Cataclysm-DDA/pull/89886))
@@ -206,11 +209,8 @@
 * [MoM] Gateway (and Loci Technique) backlash can send you to the Abyss ([#89847](https://github.com/CleverRaven/Cataclysm-DDA/pull/89847))
 * Fix Gozu Hell outcropping palette ([#89833](https://github.com/CleverRaven/Cataclysm-DDA/pull/89833))
 * reduce price of platinum watch ([#89837](https://github.com/CleverRaven/Cataclysm-DDA/pull/89837))
-* fix English error in labyrinth boiler string ([#89812](https://github.com/CleverRaven/Cataclysm-DDA/pull/89812))
 * Fix doubled vehicle seats ([#89831](https://github.com/CleverRaven/Cataclysm-DDA/pull/89831))
 * No more random fungal messages ([#89816](https://github.com/CleverRaven/Cataclysm-DDA/pull/89816))
-* make wound fixes internally consistent ([#89811](https://github.com/CleverRaven/Cataclysm-DDA/pull/89811))
 * Fix HEW typo in furniture-industrial.json ([#89820](https://github.com/CleverRaven/Cataclysm-DDA/pull/89820))
 * sparkling chasm variants looks_like ([#89821](https://github.com/CleverRaven/Cataclysm-DDA/pull/89821))
-* Tanks treads don't exist ([#89808](https://github.com/CleverRaven/Cataclysm-DDA/pull/89808))
 * Fix deconstruct logic ([#89825](https://github.com/CleverRaven/Cataclysm-DDA/pull/89825))
