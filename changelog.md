@@ -1,3 +1,17 @@
+* [Xedra Evolved] Fix letting lilin be nyctophobic ([#89999](https://github.com/CleverRaven/Cataclysm-DDA/pull/89999))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-16-0713 ([82b4400](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-16-0713))
+
+* Liquid handling cleanup (Revive #84782) ([#89934](https://github.com/CleverRaven/Cataclysm-DDA/pull/89934))
+* make code more aware of other limbs - rest of head, mouth, eyes ([#89951](https://github.com/CleverRaven/Cataclysm-DDA/pull/89951))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-16-0614 ([e5ed512](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-16-0614))
+
+* [Xedra Evolved] Fix letting lilin be nyctophobic ([#89991](https://github.com/CleverRaven/Cataclysm-DDA/pull/89991))
 
 ---
 
@@ -172,11 +186,6 @@
 #### Cataclysm-DDA experimental build 2026-12-09-0438 ([482e2dd](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-0438))
 
 * Fix tile connections in flooded labyrinth ([#89908](https://github.com/CleverRaven/Cataclysm-DDA/pull/89908))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-08-2140 ([4c8aa28](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-08-2140))
-
 * add labyrinth weather def ([#89901](https://github.com/CleverRaven/Cataclysm-DDA/pull/89901))
 * define TANGLE ammo effect ([#89897](https://github.com/CleverRaven/Cataclysm-DDA/pull/89897))
 * Improve tourniquet and make it cover-independent and wound-aware ([#89864](https://github.com/CleverRaven/Cataclysm-DDA/pull/89864))
@@ -196,7 +205,6 @@
 * prevent deconstructing of ter/furn that cannot be transported ([#89868](https://github.com/CleverRaven/Cataclysm-DDA/pull/89868))
 * make mp5sd and robofac personal defense kits use "loudness_multiplier" ([#89877](https://github.com/CleverRaven/Cataclysm-DDA/pull/89877))
 * Update baking soda and washing soda to match borax behavior ([#89854](https://github.com/CleverRaven/Cataclysm-DDA/pull/89854))
-* Fix incorrect deconstruct flags ([#89818](https://github.com/CleverRaven/Cataclysm-DDA/pull/89818))
 * [Xedra Evolved] Prevent changeling advancement counter from falling below 0 ([#89858](https://github.com/CleverRaven/Cataclysm-DDA/pull/89858))
 * [MoM] Premonition\Collapsed Tower dialogue interactions ([#89850](https://github.com/CleverRaven/Cataclysm-DDA/pull/89850))
 * Bionic wounds 4: full spectrum of wounds, covering all damage types ([#89830](https://github.com/CleverRaven/Cataclysm-DDA/pull/89830))
@@ -210,7 +218,4 @@
 * Fix Gozu Hell outcropping palette ([#89833](https://github.com/CleverRaven/Cataclysm-DDA/pull/89833))
 * reduce price of platinum watch ([#89837](https://github.com/CleverRaven/Cataclysm-DDA/pull/89837))
 * Fix doubled vehicle seats ([#89831](https://github.com/CleverRaven/Cataclysm-DDA/pull/89831))
-* No more random fungal messages ([#89816](https://github.com/CleverRaven/Cataclysm-DDA/pull/89816))
-* Fix HEW typo in furniture-industrial.json ([#89820](https://github.com/CleverRaven/Cataclysm-DDA/pull/89820))
-* sparkling chasm variants looks_like ([#89821](https://github.com/CleverRaven/Cataclysm-DDA/pull/89821))
 * Fix deconstruct logic ([#89825](https://github.com/CleverRaven/Cataclysm-DDA/pull/89825))
