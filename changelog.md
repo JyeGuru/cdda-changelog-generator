@@ -1,3 +1,28 @@
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-17-0330 ([45f787b](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-17-0330))
+
+* give the iotv throat guard (ballistic collar) encumberance ([#89958](https://github.com/CleverRaven/Cataclysm-DDA/pull/89958))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-17-0233 ([7384b70](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-17-0233))
+
+* Fix neighboring faction camps being renamed during overmap generation ([#90000](https://github.com/CleverRaven/Cataclysm-DDA/pull/90000))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-16-2123 ([d97ed1c](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-16-2123))
+
+* Fix lockpick iexamine ([#90002](https://github.com/CleverRaven/Cataclysm-DDA/pull/90002))
+* Weekly Changelog 2026-12-07 to 2026-12-14 ([#89971](https://github.com/CleverRaven/Cataclysm-DDA/pull/89971))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-16-2015 ([d2613b0](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-16-2015))
+
+* Add speed-dependent wheel splashes in shallow water ([#89963](https://github.com/CleverRaven/Cataclysm-DDA/pull/89963))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89999](https://github.com/CleverRaven/Cataclysm-DDA/pull/89999))
 
 ---
@@ -161,30 +186,10 @@
 #### Cataclysm-DDA experimental build 2026-12-09-1426 ([3ff137a](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-1426))
 
 * Split bionic wounds into "environmental" and strictly physical ([#89900](https://github.com/CleverRaven/Cataclysm-DDA/pull/89900))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-09-1319 ([17a9722](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-1319))
-
 * fix typo in mon_labyrinth_buoy_turret_1_1 targeting noise ([#89907](https://github.com/CleverRaven/Cataclysm-DDA/pull/89907))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-09-1206 ([e96aaf0](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-1206))
-
 * Add ASCII art for sponge ([#89909](https://github.com/CleverRaven/Cataclysm-DDA/pull/89909))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-09-0542 ([3c21f63](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-0542))
-
 * obsolete cold, hot, and frostbite hardcoded effects ([#89894](https://github.com/CleverRaven/Cataclysm-DDA/pull/89894))
 * Aftershock: Ruined Cars ([#89899](https://github.com/CleverRaven/Cataclysm-DDA/pull/89899))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-09-0438 ([482e2dd](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-0438))
-
 * Fix tile connections in flooded labyrinth ([#89908](https://github.com/CleverRaven/Cataclysm-DDA/pull/89908))
 * add labyrinth weather def ([#89901](https://github.com/CleverRaven/Cataclysm-DDA/pull/89901))
 * define TANGLE ammo effect ([#89897](https://github.com/CleverRaven/Cataclysm-DDA/pull/89897))
@@ -207,15 +212,10 @@
 * Update baking soda and washing soda to match borax behavior ([#89854](https://github.com/CleverRaven/Cataclysm-DDA/pull/89854))
 * [Xedra Evolved] Prevent changeling advancement counter from falling below 0 ([#89858](https://github.com/CleverRaven/Cataclysm-DDA/pull/89858))
 * [MoM] Premonition\Collapsed Tower dialogue interactions ([#89850](https://github.com/CleverRaven/Cataclysm-DDA/pull/89850))
-* Bionic wounds 4: full spectrum of wounds, covering all damage types ([#89830](https://github.com/CleverRaven/Cataclysm-DDA/pull/89830))
-* exit fixbots feature room ([#89822](https://github.com/CleverRaven/Cataclysm-DDA/pull/89822))
 * [Xedra Evolved] Prevent changeling advancement counter from falling below 0 ([#89853](https://github.com/CleverRaven/Cataclysm-DDA/pull/89853))
 * Pride flag graffiti ([#89846](https://github.com/CleverRaven/Cataclysm-DDA/pull/89846))
 * Allow EOCs to modify wound timers and fix multi-stage wound HP scaling ([#89844](https://github.com/CleverRaven/Cataclysm-DDA/pull/89844))
-* Fix no reward error w/ Smokes ([#89823](https://github.com/CleverRaven/Cataclysm-DDA/pull/89823))
 * split heavy and standard exodii limbs and swap armor to body_parts ([#89832](https://github.com/CleverRaven/Cataclysm-DDA/pull/89832))
 * [MoM] Gateway (and Loci Technique) backlash can send you to the Abyss ([#89847](https://github.com/CleverRaven/Cataclysm-DDA/pull/89847))
 * Fix Gozu Hell outcropping palette ([#89833](https://github.com/CleverRaven/Cataclysm-DDA/pull/89833))
 * reduce price of platinum watch ([#89837](https://github.com/CleverRaven/Cataclysm-DDA/pull/89837))
-* Fix doubled vehicle seats ([#89831](https://github.com/CleverRaven/Cataclysm-DDA/pull/89831))
-* Fix deconstruct logic ([#89825](https://github.com/CleverRaven/Cataclysm-DDA/pull/89825))
