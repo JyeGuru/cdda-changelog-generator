@@ -1,6 +1,12 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-17-1434 ([a62e436](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-17-1434))
+
+* Fix firestarter detection for wood stoves, kilns and smokers ([#89996](https://github.com/CleverRaven/Cataclysm-DDA/pull/89996))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-17-0330 ([45f787b](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-17-0330))
 
 * give the iotv throat guard (ballistic collar) encumberance ([#89958](https://github.com/CleverRaven/Cataclysm-DDA/pull/89958))
@@ -180,11 +186,6 @@
 
 * [Xedra Evolved] Rework The Forest Offers Shelter ([#89921](https://github.com/CleverRaven/Cataclysm-DDA/pull/89921))
 * [MoM] Fix Leukocyte Accumulation XP ([#89890](https://github.com/CleverRaven/Cataclysm-DDA/pull/89890))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-09-1426 ([3ff137a](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-1426))
-
 * Split bionic wounds into "environmental" and strictly physical ([#89900](https://github.com/CleverRaven/Cataclysm-DDA/pull/89900))
 * fix typo in mon_labyrinth_buoy_turret_1_1 targeting noise ([#89907](https://github.com/CleverRaven/Cataclysm-DDA/pull/89907))
 * Add ASCII art for sponge ([#89909](https://github.com/CleverRaven/Cataclysm-DDA/pull/89909))
@@ -215,7 +216,5 @@
 * [Xedra Evolved] Prevent changeling advancement counter from falling below 0 ([#89853](https://github.com/CleverRaven/Cataclysm-DDA/pull/89853))
 * Pride flag graffiti ([#89846](https://github.com/CleverRaven/Cataclysm-DDA/pull/89846))
 * Allow EOCs to modify wound timers and fix multi-stage wound HP scaling ([#89844](https://github.com/CleverRaven/Cataclysm-DDA/pull/89844))
-* split heavy and standard exodii limbs and swap armor to body_parts ([#89832](https://github.com/CleverRaven/Cataclysm-DDA/pull/89832))
 * [MoM] Gateway (and Loci Technique) backlash can send you to the Abyss ([#89847](https://github.com/CleverRaven/Cataclysm-DDA/pull/89847))
-* Fix Gozu Hell outcropping palette ([#89833](https://github.com/CleverRaven/Cataclysm-DDA/pull/89833))
 * reduce price of platinum watch ([#89837](https://github.com/CleverRaven/Cataclysm-DDA/pull/89837))
