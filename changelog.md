@@ -1,6 +1,21 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-17-1844 ([741d5c4](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-17-1844))
+
+* revive Civilian guns spawn with legal magazines ([#89959](https://github.com/CleverRaven/Cataclysm-DDA/pull/89959))
+* Stop translating debugmsgs ([#90001](https://github.com/CleverRaven/Cataclysm-DDA/pull/90001))
+* Give shoggoths a grab and an acidic engulf attack ([#90008](https://github.com/CleverRaven/Cataclysm-DDA/pull/90008))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-17-1745 ([7e8b7ba](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-17-1745))
+
+* [DDotD] Remove fungus ([#90012](https://github.com/CleverRaven/Cataclysm-DDA/pull/90012))
+* Fix order-dependent test failures and files left behind by tests ([#89998](https://github.com/CleverRaven/Cataclysm-DDA/pull/89998))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-17-1434 ([a62e436](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-17-1434))
 
 * Fix firestarter detection for wood stoves, kilns and smokers ([#89996](https://github.com/CleverRaven/Cataclysm-DDA/pull/89996))
@@ -147,7 +162,6 @@
 
 * make metalworking and blacksmithing required proficiencies for weapon smithing ([#89892](https://github.com/CleverRaven/Cataclysm-DDA/pull/89892))
 * [MoM] Add Catapult Strike biokinetic power ([#89898](https://github.com/CleverRaven/Cataclysm-DDA/pull/89898))
-* Add more Gozu Hell map extras ([#89845](https://github.com/CleverRaven/Cataclysm-DDA/pull/89845))
 * transition scaret sea/storm damage to wounds ([#89903](https://github.com/CleverRaven/Cataclysm-DDA/pull/89903))
 
 ---
@@ -173,17 +187,7 @@
 #### Cataclysm-DDA experimental build 2026-12-11-1009 ([825b42f](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-11-1009))
 
 * make metalworking and blacksmithing required for smithing armor ([#89917](https://github.com/CleverRaven/Cataclysm-DDA/pull/89917))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-11-0534 ([bbd5331](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-11-0534))
-
 * Delete an unreachable return path in firestarter_actor::can_use ([#89923](https://github.com/CleverRaven/Cataclysm-DDA/pull/89923))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-11-0440 ([c912ee7](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-11-0440))
-
 * [Xedra Evolved] Rework The Forest Offers Shelter ([#89921](https://github.com/CleverRaven/Cataclysm-DDA/pull/89921))
 * [MoM] Fix Leukocyte Accumulation XP ([#89890](https://github.com/CleverRaven/Cataclysm-DDA/pull/89890))
 * Split bionic wounds into "environmental" and strictly physical ([#89900](https://github.com/CleverRaven/Cataclysm-DDA/pull/89900))
@@ -205,7 +209,6 @@
 * obsolete legacy_id of bodypart ([#89875](https://github.com/CleverRaven/Cataclysm-DDA/pull/89875))
 * Make a PB&J in the tutorial ([#89879](https://github.com/CleverRaven/Cataclysm-DDA/pull/89879))
 * [MoM] Fix Leukocyte Accumulation XP ([#89862](https://github.com/CleverRaven/Cataclysm-DDA/pull/89862))
-* Remove silly cave types ([#89840](https://github.com/CleverRaven/Cataclysm-DDA/pull/89840))
 * Documentation for wound EOC ([#89857](https://github.com/CleverRaven/Cataclysm-DDA/pull/89857))
 * Rather than all dying, some ferals become cunning ([#89863](https://github.com/CleverRaven/Cataclysm-DDA/pull/89863))
 * prevent deconstructing of ter/furn that cannot be transported ([#89868](https://github.com/CleverRaven/Cataclysm-DDA/pull/89868))
@@ -215,6 +218,4 @@
 * [MoM] Premonition\Collapsed Tower dialogue interactions ([#89850](https://github.com/CleverRaven/Cataclysm-DDA/pull/89850))
 * [Xedra Evolved] Prevent changeling advancement counter from falling below 0 ([#89853](https://github.com/CleverRaven/Cataclysm-DDA/pull/89853))
 * Pride flag graffiti ([#89846](https://github.com/CleverRaven/Cataclysm-DDA/pull/89846))
-* Allow EOCs to modify wound timers and fix multi-stage wound HP scaling ([#89844](https://github.com/CleverRaven/Cataclysm-DDA/pull/89844))
 * [MoM] Gateway (and Loci Technique) backlash can send you to the Abyss ([#89847](https://github.com/CleverRaven/Cataclysm-DDA/pull/89847))
-* reduce price of platinum watch ([#89837](https://github.com/CleverRaven/Cataclysm-DDA/pull/89837))

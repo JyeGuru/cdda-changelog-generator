@@ -1,4 +1,13 @@
 
+Cataclysm-DDA experimental build 2026-12-17-1844 (741d5c4)
+* revive Civilian guns spawn with legal magazines (#89959)
+* Stop translating debugmsgs (#90001)
+* Give shoggoths a grab and an acidic engulf attack (#90008)
+
+Cataclysm-DDA experimental build 2026-12-17-1745 (7e8b7ba)
+* [DDotD] Remove fungus (#90012)
+* Fix order-dependent test failures and files left behind by tests (#89998)
+
 Cataclysm-DDA experimental build 2026-12-17-1434 (a62e436)
 * Fix firestarter detection for wood stoves, kilns and smokers (#89996)
 
@@ -87,7 +96,6 @@ Cataclysm-DDA experimental build 2026-12-11-2039 (6043e68)
 Cataclysm-DDA experimental build 2026-12-11-1921 (5517d50)
 * make metalworking and blacksmithing required proficiencies for weapon smithing (#89892)
 * [MoM] Add Catapult Strike biokinetic power (#89898)
-* Add more Gozu Hell map extras (#89845)
 * transition scaret sea/storm damage to wounds (#89903)
 
 Cataclysm-DDA experimental build 2026-12-11-1716 (978ce26)
@@ -101,11 +109,7 @@ Cataclysm-DDA experimental build 2026-12-11-1409 (52d938d)
 
 Cataclysm-DDA experimental build 2026-12-11-1009 (825b42f)
 * make metalworking and blacksmithing required for smithing armor (#89917)
-
-Cataclysm-DDA experimental build 2026-12-11-0534 (bbd5331)
 * Delete an unreachable return path in firestarter_actor::can_use (#89923)
-
-Cataclysm-DDA experimental build 2026-12-11-0440 (c912ee7)
 * [Xedra Evolved] Rework The Forest Offers Shelter (#89921)
 * [MoM] Fix Leukocyte Accumulation XP (#89890)
 * Split bionic wounds into "environmental" and strictly physical (#89900)
@@ -127,7 +131,6 @@ Cataclysm-DDA experimental build 2026-12-11-0440 (c912ee7)
 * obsolete legacy_id of bodypart (#89875)
 * Make a PB&J in the tutorial (#89879)
 * [MoM] Fix Leukocyte Accumulation XP (#89862)
-* Remove silly cave types (#89840)
 * Documentation for wound EOC (#89857)
 * Rather than all dying, some ferals become cunning (#89863)
 * prevent deconstructing of ter/furn that cannot be transported (#89868)
@@ -137,6 +140,4 @@ Cataclysm-DDA experimental build 2026-12-11-0440 (c912ee7)
 * [MoM] Premonition\Collapsed Tower dialogue interactions (#89850)
 * [Xedra Evolved] Prevent changeling advancement counter from falling below 0 (#89853)
 * Pride flag graffiti (#89846)
-* Allow EOCs to modify wound timers and fix multi-stage wound HP scaling (#89844)
 * [MoM] Gateway (and Loci Technique) backlash can send you to the Abyss (#89847)
-* reduce price of platinum watch (#89837)
