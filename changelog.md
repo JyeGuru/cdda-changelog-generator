@@ -1,6 +1,12 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-18-2021 ([6f83583](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-18-2021))
+
+* [Xedra Evolved] De-EoCify lilin disease powers ([#90025](https://github.com/CleverRaven/Cataclysm-DDA/pull/90025))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-18-1431 ([27d289f](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-18-1431))
 
 * Allow autodrive to drive over spilled liquids ([#89965](https://github.com/CleverRaven/Cataclysm-DDA/pull/89965))
@@ -181,11 +187,6 @@
 #### Cataclysm-DDA experimental build 2026-12-11-1716 ([978ce26](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-11-1716))
 
 * [Xedra Evolved] Fix Arvore spell math signs ([#89926](https://github.com/CleverRaven/Cataclysm-DDA/pull/89926))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-11-1508 ([8b0120c](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-11-1508))
-
 * Integrate faction anger queries into examine actions ([#89920](https://github.com/CleverRaven/Cataclysm-DDA/pull/89920))
 * Remove iexamine::pay_gas function ([#89922](https://github.com/CleverRaven/Cataclysm-DDA/pull/89922))
 * make metalworking and blacksmithing required for smithing armor ([#89917](https://github.com/CleverRaven/Cataclysm-DDA/pull/89917))
