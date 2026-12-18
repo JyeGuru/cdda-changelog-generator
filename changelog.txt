@@ -1,4 +1,11 @@
 
+Cataclysm-DDA experimental build 2026-12-18-1431 (27d289f)
+* Allow autodrive to drive over spilled liquids (#89965)
+* [DDotD] RV overrides (#90013)
+
+Cataclysm-DDA experimental build 2026-12-18-1327 (d9422ae)
+* Move ACT_TRAVELLING handler to autotravel_activity_actor (#90006)
+
 Cataclysm-DDA experimental build 2026-12-17-1844 (741d5c4)
 * revive Civilian guns spawn with legal magazines (#89959)
 * Stop translating debugmsgs (#90001)
@@ -103,11 +110,7 @@ Cataclysm-DDA experimental build 2026-12-11-1716 (978ce26)
 
 Cataclysm-DDA experimental build 2026-12-11-1508 (8b0120c)
 * Integrate faction anger queries into examine actions (#89920)
-
-Cataclysm-DDA experimental build 2026-12-11-1409 (52d938d)
 * Remove iexamine::pay_gas function (#89922)
-
-Cataclysm-DDA experimental build 2026-12-11-1009 (825b42f)
 * make metalworking and blacksmithing required for smithing armor (#89917)
 * Delete an unreachable return path in firestarter_actor::can_use (#89923)
 * [Xedra Evolved] Rework The Forest Offers Shelter (#89921)
@@ -137,7 +140,4 @@ Cataclysm-DDA experimental build 2026-12-11-1009 (825b42f)
 * make mp5sd and robofac personal defense kits use "loudness_multiplier" (#89877)
 * Update baking soda and washing soda to match borax behavior (#89854)
 * [Xedra Evolved] Prevent changeling advancement counter from falling below 0 (#89858)
-* [MoM] Premonition\Collapsed Tower dialogue interactions (#89850)
 * [Xedra Evolved] Prevent changeling advancement counter from falling below 0 (#89853)
-* Pride flag graffiti (#89846)
-* [MoM] Gateway (and Loci Technique) backlash can send you to the Abyss (#89847)

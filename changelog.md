@@ -1,6 +1,19 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-18-1431 ([27d289f](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-18-1431))
+
+* Allow autodrive to drive over spilled liquids ([#89965](https://github.com/CleverRaven/Cataclysm-DDA/pull/89965))
+* [DDotD] RV overrides ([#90013](https://github.com/CleverRaven/Cataclysm-DDA/pull/90013))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-18-1327 ([d9422ae](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-18-1327))
+
+* Move ACT_TRAVELLING handler to autotravel_activity_actor ([#90006](https://github.com/CleverRaven/Cataclysm-DDA/pull/90006))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-17-1844 ([741d5c4](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-17-1844))
 
 * revive Civilian guns spawn with legal magazines ([#89959](https://github.com/CleverRaven/Cataclysm-DDA/pull/89959))
@@ -175,17 +188,7 @@
 #### Cataclysm-DDA experimental build 2026-12-11-1508 ([8b0120c](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-11-1508))
 
 * Integrate faction anger queries into examine actions ([#89920](https://github.com/CleverRaven/Cataclysm-DDA/pull/89920))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-11-1409 ([52d938d](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-11-1409))
-
 * Remove iexamine::pay_gas function ([#89922](https://github.com/CleverRaven/Cataclysm-DDA/pull/89922))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-11-1009 ([825b42f](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-11-1009))
-
 * make metalworking and blacksmithing required for smithing armor ([#89917](https://github.com/CleverRaven/Cataclysm-DDA/pull/89917))
 * Delete an unreachable return path in firestarter_actor::can_use ([#89923](https://github.com/CleverRaven/Cataclysm-DDA/pull/89923))
 * [Xedra Evolved] Rework The Forest Offers Shelter ([#89921](https://github.com/CleverRaven/Cataclysm-DDA/pull/89921))
@@ -215,7 +218,4 @@
 * make mp5sd and robofac personal defense kits use "loudness_multiplier" ([#89877](https://github.com/CleverRaven/Cataclysm-DDA/pull/89877))
 * Update baking soda and washing soda to match borax behavior ([#89854](https://github.com/CleverRaven/Cataclysm-DDA/pull/89854))
 * [Xedra Evolved] Prevent changeling advancement counter from falling below 0 ([#89858](https://github.com/CleverRaven/Cataclysm-DDA/pull/89858))
-* [MoM] Premonition\Collapsed Tower dialogue interactions ([#89850](https://github.com/CleverRaven/Cataclysm-DDA/pull/89850))
 * [Xedra Evolved] Prevent changeling advancement counter from falling below 0 ([#89853](https://github.com/CleverRaven/Cataclysm-DDA/pull/89853))
-* Pride flag graffiti ([#89846](https://github.com/CleverRaven/Cataclysm-DDA/pull/89846))
-* [MoM] Gateway (and Loci Technique) backlash can send you to the Abyss ([#89847](https://github.com/CleverRaven/Cataclysm-DDA/pull/89847))
