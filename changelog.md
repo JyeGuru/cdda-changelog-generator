@@ -140,7 +140,6 @@
 
 * Hotfix to progress timer storage ([#89895](https://github.com/CleverRaven/Cataclysm-DDA/pull/89895))
 * Android: move user data to Android/media ([#89867](https://github.com/CleverRaven/Cataclysm-DDA/pull/89867))
-* add emergency wound care proficiency and make bleed wound fixes use it ([#89851](https://github.com/CleverRaven/Cataclysm-DDA/pull/89851))
 * Fix HEW typo in furniture-industrial.json ([#89869](https://github.com/CleverRaven/Cataclysm-DDA/pull/89869))
 * Fix no reward error w/ Smokes ([#89870](https://github.com/CleverRaven/Cataclysm-DDA/pull/89870))
 * Fix incorrect deconstruct flags ([#89883](https://github.com/CleverRaven/Cataclysm-DDA/pull/89883))
@@ -216,6 +215,4 @@
 * Rather than all dying, some ferals become cunning ([#89863](https://github.com/CleverRaven/Cataclysm-DDA/pull/89863))
 * prevent deconstructing of ter/furn that cannot be transported ([#89868](https://github.com/CleverRaven/Cataclysm-DDA/pull/89868))
 * make mp5sd and robofac personal defense kits use "loudness_multiplier" ([#89877](https://github.com/CleverRaven/Cataclysm-DDA/pull/89877))
-* Update baking soda and washing soda to match borax behavior ([#89854](https://github.com/CleverRaven/Cataclysm-DDA/pull/89854))
 * [Xedra Evolved] Prevent changeling advancement counter from falling below 0 ([#89858](https://github.com/CleverRaven/Cataclysm-DDA/pull/89858))
-* [Xedra Evolved] Prevent changeling advancement counter from falling below 0 ([#89853](https://github.com/CleverRaven/Cataclysm-DDA/pull/89853))
