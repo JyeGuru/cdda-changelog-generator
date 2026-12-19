@@ -1,6 +1,21 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-19-0133 ([c8b5c76](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-0133))
+
+* Add footstep splashes in shallow water ([#90011](https://github.com/CleverRaven/Cataclysm-DDA/pull/90011))
+* Fix fireplace iexamine ([#90007](https://github.com/CleverRaven/Cataclysm-DDA/pull/90007))
+* [DDotD] RV overrides ([#90023](https://github.com/CleverRaven/Cataclysm-DDA/pull/90023))
+* spells can make NPCs angry ([#90024](https://github.com/CleverRaven/Cataclysm-DDA/pull/90024))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-19-0038 ([c0f5f7b](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-0038))
+
+* [MoM] Telepathic Shield makes you immune to Crowned Ones' telepathy ([#90033](https://github.com/CleverRaven/Cataclysm-DDA/pull/90033))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-18-2021 ([6f83583](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-18-2021))
 
 * [Xedra Evolved] De-EoCify lilin disease powers ([#90025](https://github.com/CleverRaven/Cataclysm-DDA/pull/90025))
@@ -181,11 +196,6 @@
 * make metalworking and blacksmithing required proficiencies for weapon smithing ([#89892](https://github.com/CleverRaven/Cataclysm-DDA/pull/89892))
 * [MoM] Add Catapult Strike biokinetic power ([#89898](https://github.com/CleverRaven/Cataclysm-DDA/pull/89898))
 * transition scaret sea/storm damage to wounds ([#89903](https://github.com/CleverRaven/Cataclysm-DDA/pull/89903))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-11-1716 ([978ce26](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-11-1716))
-
 * [Xedra Evolved] Fix Arvore spell math signs ([#89926](https://github.com/CleverRaven/Cataclysm-DDA/pull/89926))
 * Integrate faction anger queries into examine actions ([#89920](https://github.com/CleverRaven/Cataclysm-DDA/pull/89920))
 * Remove iexamine::pay_gas function ([#89922](https://github.com/CleverRaven/Cataclysm-DDA/pull/89922))
@@ -201,19 +211,13 @@
 * Fix tile connections in flooded labyrinth ([#89908](https://github.com/CleverRaven/Cataclysm-DDA/pull/89908))
 * add labyrinth weather def ([#89901](https://github.com/CleverRaven/Cataclysm-DDA/pull/89901))
 * define TANGLE ammo effect ([#89897](https://github.com/CleverRaven/Cataclysm-DDA/pull/89897))
-* Improve tourniquet and make it cover-independent and wound-aware ([#89864](https://github.com/CleverRaven/Cataclysm-DDA/pull/89864))
 * define TANGLE ammo effect ([#89872](https://github.com/CleverRaven/Cataclysm-DDA/pull/89872))
 * remove legacy_enum_id and legacy_make_rubble ([#89876](https://github.com/CleverRaven/Cataclysm-DDA/pull/89876))
 * [Sky Island] Restore the map function after player dies in portal storm dungeon ([#89882](https://github.com/CleverRaven/Cataclysm-DDA/pull/89882))
 * [MoM] If you use Sense Minds on Baltharzar, you learn something's up ([#89886](https://github.com/CleverRaven/Cataclysm-DDA/pull/89886))
 * progress timer storage rip ([#89891](https://github.com/CleverRaven/Cataclysm-DDA/pull/89891))
-* [MoM] Fix Leukocyte Accumulation ([#89859](https://github.com/CleverRaven/Cataclysm-DDA/pull/89859))
 * fix steel spear chip resist ([#89874](https://github.com/CleverRaven/Cataclysm-DDA/pull/89874))
 * obsolete legacy_id of bodypart ([#89875](https://github.com/CleverRaven/Cataclysm-DDA/pull/89875))
 * Make a PB&J in the tutorial ([#89879](https://github.com/CleverRaven/Cataclysm-DDA/pull/89879))
-* [MoM] Fix Leukocyte Accumulation XP ([#89862](https://github.com/CleverRaven/Cataclysm-DDA/pull/89862))
-* Documentation for wound EOC ([#89857](https://github.com/CleverRaven/Cataclysm-DDA/pull/89857))
-* Rather than all dying, some ferals become cunning ([#89863](https://github.com/CleverRaven/Cataclysm-DDA/pull/89863))
 * prevent deconstructing of ter/furn that cannot be transported ([#89868](https://github.com/CleverRaven/Cataclysm-DDA/pull/89868))
 * make mp5sd and robofac personal defense kits use "loudness_multiplier" ([#89877](https://github.com/CleverRaven/Cataclysm-DDA/pull/89877))
-* [Xedra Evolved] Prevent changeling advancement counter from falling below 0 ([#89858](https://github.com/CleverRaven/Cataclysm-DDA/pull/89858))
