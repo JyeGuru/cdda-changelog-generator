@@ -1,4 +1,12 @@
 
+Cataclysm-DDA experimental build 2026-12-19-0546 (8d90c1d)
+* Revert "Fix firestarter detection for wood stoves, kilns and smokers" (#90031)
+* Revert "Fix order-dependent test failures and files left behind by tests" (#90030)
+* Revert "Fix neighboring faction camps being renamed during overmap generation" (#90029)
+
+Cataclysm-DDA experimental build 2026-12-19-0441 (2810dfd)
+* [Xedra Evolved] NPCs can detect you draining ruach from them and get angry (#89989)
+
 Cataclysm-DDA experimental build 2026-12-19-0133 (c8b5c76)
 * Add footstep splashes in shallow water (#90011)
 * Fix fireplace iexamine (#90007)
@@ -91,9 +99,6 @@ Cataclysm-DDA experimental build 2026-12-12-1824 (e031404)
 
 Cataclysm-DDA experimental build 2026-12-12-0708 (8b6e9e3)
 * Hotfix to progress timer storage (#89895)
-* Android: move user data to Android/media (#89867)
-* Fix HEW typo in furniture-industrial.json (#89869)
-* Fix no reward error w/ Smokes (#89870)
 * Fix incorrect deconstruct flags (#89883)
 
 Cataclysm-DDA experimental build 2026-12-12-0508 (a334232)
@@ -106,12 +111,8 @@ Cataclysm-DDA experimental build 2026-12-12-0508 (a334232)
 
 Cataclysm-DDA experimental build 2026-12-12-0414 (1b842db)
 * reduce price of caseless guns and ammo (#89946)
-
-Cataclysm-DDA experimental build 2026-12-11-2039 (6043e68)
 * adjust throwing axe weight, bash damage and longest side (#89944)
 * make the metalworking and wiremaking proficiency required for making a wire draw machine (#89942)
-
-Cataclysm-DDA experimental build 2026-12-11-1921 (5517d50)
 * make metalworking and blacksmithing required proficiencies for weapon smithing (#89892)
 * [MoM] Add Catapult Strike biokinetic power (#89898)
 * transition scaret sea/storm damage to wounds (#89903)
@@ -138,5 +139,4 @@ Cataclysm-DDA experimental build 2026-12-11-1921 (5517d50)
 * fix steel spear chip resist (#89874)
 * obsolete legacy_id of bodypart (#89875)
 * Make a PB&J in the tutorial (#89879)
-* prevent deconstructing of ter/furn that cannot be transported (#89868)
 * make mp5sd and robofac personal defense kits use "loudness_multiplier" (#89877)

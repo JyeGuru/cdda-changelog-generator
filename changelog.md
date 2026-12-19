@@ -1,6 +1,20 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-19-0546 ([8d90c1d](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-0546))
+
+* Revert "Fix firestarter detection for wood stoves, kilns and smokers" ([#90031](https://github.com/CleverRaven/Cataclysm-DDA/pull/90031))
+* Revert "Fix order-dependent test failures and files left behind by tests" ([#90030](https://github.com/CleverRaven/Cataclysm-DDA/pull/90030))
+* Revert "Fix neighboring faction camps being renamed during overmap generation" ([#90029](https://github.com/CleverRaven/Cataclysm-DDA/pull/90029))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-19-0441 ([2810dfd](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-0441))
+
+* [Xedra Evolved] NPCs can detect you draining ruach from them and get angry ([#89989](https://github.com/CleverRaven/Cataclysm-DDA/pull/89989))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-19-0133 ([c8b5c76](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-0133))
 
 * Add footstep splashes in shallow water ([#90011](https://github.com/CleverRaven/Cataclysm-DDA/pull/90011))
@@ -160,9 +174,6 @@
 #### Cataclysm-DDA experimental build 2026-12-12-0708 ([8b6e9e3](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-12-0708))
 
 * Hotfix to progress timer storage ([#89895](https://github.com/CleverRaven/Cataclysm-DDA/pull/89895))
-* Android: move user data to Android/media ([#89867](https://github.com/CleverRaven/Cataclysm-DDA/pull/89867))
-* Fix HEW typo in furniture-industrial.json ([#89869](https://github.com/CleverRaven/Cataclysm-DDA/pull/89869))
-* Fix no reward error w/ Smokes ([#89870](https://github.com/CleverRaven/Cataclysm-DDA/pull/89870))
 * Fix incorrect deconstruct flags ([#89883](https://github.com/CleverRaven/Cataclysm-DDA/pull/89883))
 
 ---
@@ -181,18 +192,8 @@
 #### Cataclysm-DDA experimental build 2026-12-12-0414 ([1b842db](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-12-0414))
 
 * reduce price of caseless guns and ammo ([#89946](https://github.com/CleverRaven/Cataclysm-DDA/pull/89946))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-11-2039 ([6043e68](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-11-2039))
-
 * adjust throwing axe weight, bash damage and longest side ([#89944](https://github.com/CleverRaven/Cataclysm-DDA/pull/89944))
 * make the metalworking and wiremaking proficiency required for making a wire draw machine ([#89942](https://github.com/CleverRaven/Cataclysm-DDA/pull/89942))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-11-1921 ([5517d50](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-11-1921))
-
 * make metalworking and blacksmithing required proficiencies for weapon smithing ([#89892](https://github.com/CleverRaven/Cataclysm-DDA/pull/89892))
 * [MoM] Add Catapult Strike biokinetic power ([#89898](https://github.com/CleverRaven/Cataclysm-DDA/pull/89898))
 * transition scaret sea/storm damage to wounds ([#89903](https://github.com/CleverRaven/Cataclysm-DDA/pull/89903))
@@ -219,5 +220,4 @@
 * fix steel spear chip resist ([#89874](https://github.com/CleverRaven/Cataclysm-DDA/pull/89874))
 * obsolete legacy_id of bodypart ([#89875](https://github.com/CleverRaven/Cataclysm-DDA/pull/89875))
 * Make a PB&J in the tutorial ([#89879](https://github.com/CleverRaven/Cataclysm-DDA/pull/89879))
-* prevent deconstructing of ter/furn that cannot be transported ([#89868](https://github.com/CleverRaven/Cataclysm-DDA/pull/89868))
 * make mp5sd and robofac personal defense kits use "loudness_multiplier" ([#89877](https://github.com/CleverRaven/Cataclysm-DDA/pull/89877))
