@@ -1,6 +1,18 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-19-1235 ([5ce8e24](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-1235))
+
+* remove double query and adjust message when missing default recommended mods ([#90038](https://github.com/CleverRaven/Cataclysm-DDA/pull/90038))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-19-1124 ([c7c5280](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-1124))
+
+* [ XEDRA EVOLVED ] SCEN_ONLY for Paraclesian traits ([#89986](https://github.com/CleverRaven/Cataclysm-DDA/pull/89986))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-19-0546 ([8d90c1d](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-0546))
 
 * Revert "Fix firestarter detection for wood stoves, kilns and smokers" ([#90031](https://github.com/CleverRaven/Cataclysm-DDA/pull/90031))
@@ -167,7 +179,6 @@
 
 * dimension teleport sickness tweaks/fixes ([#89924](https://github.com/CleverRaven/Cataclysm-DDA/pull/89924))
 * Fix tile connections in flooded labyrinth ([#89916](https://github.com/CleverRaven/Cataclysm-DDA/pull/89916))
-* fix English error in labyrinth boiler string ([#89871](https://github.com/CleverRaven/Cataclysm-DDA/pull/89871))
 
 ---
 
@@ -175,22 +186,12 @@
 
 * Hotfix to progress timer storage ([#89895](https://github.com/CleverRaven/Cataclysm-DDA/pull/89895))
 * Fix incorrect deconstruct flags ([#89883](https://github.com/CleverRaven/Cataclysm-DDA/pull/89883))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-12-0508 ([a334232](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-12-0508))
-
 * make code more aware of other limbs - heads ([#89893](https://github.com/CleverRaven/Cataclysm-DDA/pull/89893))
 * fix typo in mon_labyrinth_buoy_turret_1_1 targeting noise ([#89915](https://github.com/CleverRaven/Cataclysm-DDA/pull/89915))
 * deprecate read_var_info() ([#89927](https://github.com/CleverRaven/Cataclysm-DDA/pull/89927))
 * [Xedra Evolved] Minor lilin tweaks ([#89933](https://github.com/CleverRaven/Cataclysm-DDA/pull/89933))
 * make wiremaking prof required for wiremaking ([#89943](https://github.com/CleverRaven/Cataclysm-DDA/pull/89943))
 * [MoM] Add caster condition to Loci Technique ([#89945](https://github.com/CleverRaven/Cataclysm-DDA/pull/89945))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-12-0414 ([1b842db](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-12-0414))
-
 * reduce price of caseless guns and ammo ([#89946](https://github.com/CleverRaven/Cataclysm-DDA/pull/89946))
 * adjust throwing axe weight, bash damage and longest side ([#89944](https://github.com/CleverRaven/Cataclysm-DDA/pull/89944))
 * make the metalworking and wiremaking proficiency required for making a wire draw machine ([#89942](https://github.com/CleverRaven/Cataclysm-DDA/pull/89942))
@@ -212,7 +213,6 @@
 * Fix tile connections in flooded labyrinth ([#89908](https://github.com/CleverRaven/Cataclysm-DDA/pull/89908))
 * add labyrinth weather def ([#89901](https://github.com/CleverRaven/Cataclysm-DDA/pull/89901))
 * define TANGLE ammo effect ([#89897](https://github.com/CleverRaven/Cataclysm-DDA/pull/89897))
-* define TANGLE ammo effect ([#89872](https://github.com/CleverRaven/Cataclysm-DDA/pull/89872))
 * remove legacy_enum_id and legacy_make_rubble ([#89876](https://github.com/CleverRaven/Cataclysm-DDA/pull/89876))
 * [Sky Island] Restore the map function after player dies in portal storm dungeon ([#89882](https://github.com/CleverRaven/Cataclysm-DDA/pull/89882))
 * [MoM] If you use Sense Minds on Baltharzar, you learn something's up ([#89886](https://github.com/CleverRaven/Cataclysm-DDA/pull/89886))
