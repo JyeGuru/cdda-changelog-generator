@@ -1,6 +1,12 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-19-1400 ([551f742](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-1400))
+
+* wound timers can provide flags, can be inserted at runtime by wound_fix ([#89982](https://github.com/CleverRaven/Cataclysm-DDA/pull/89982))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-19-1235 ([5ce8e24](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-1235))
 
 * remove double query and adjust message when missing default recommended mods ([#90038](https://github.com/CleverRaven/Cataclysm-DDA/pull/90038))
@@ -217,7 +223,6 @@
 * [Sky Island] Restore the map function after player dies in portal storm dungeon ([#89882](https://github.com/CleverRaven/Cataclysm-DDA/pull/89882))
 * [MoM] If you use Sense Minds on Baltharzar, you learn something's up ([#89886](https://github.com/CleverRaven/Cataclysm-DDA/pull/89886))
 * progress timer storage rip ([#89891](https://github.com/CleverRaven/Cataclysm-DDA/pull/89891))
-* fix steel spear chip resist ([#89874](https://github.com/CleverRaven/Cataclysm-DDA/pull/89874))
 * obsolete legacy_id of bodypart ([#89875](https://github.com/CleverRaven/Cataclysm-DDA/pull/89875))
 * Make a PB&J in the tutorial ([#89879](https://github.com/CleverRaven/Cataclysm-DDA/pull/89879))
 * make mp5sd and robofac personal defense kits use "loudness_multiplier" ([#89877](https://github.com/CleverRaven/Cataclysm-DDA/pull/89877))
