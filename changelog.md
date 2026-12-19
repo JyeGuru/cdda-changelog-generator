@@ -1,6 +1,12 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-19-2036 ([2fd2c42](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-2036))
+
+* Weekly Changelog 2026-11-30 to 2026-12-07 ([#89888](https://github.com/CleverRaven/Cataclysm-DDA/pull/89888))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-19-1400 ([551f742](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-1400))
 
 * wound timers can provide flags, can be inserted at runtime by wound_fix ([#89982](https://github.com/CleverRaven/Cataclysm-DDA/pull/89982))
@@ -185,11 +191,6 @@
 
 * dimension teleport sickness tweaks/fixes ([#89924](https://github.com/CleverRaven/Cataclysm-DDA/pull/89924))
 * Fix tile connections in flooded labyrinth ([#89916](https://github.com/CleverRaven/Cataclysm-DDA/pull/89916))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-12-0708 ([8b6e9e3](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-12-0708))
-
 * Hotfix to progress timer storage ([#89895](https://github.com/CleverRaven/Cataclysm-DDA/pull/89895))
 * Fix incorrect deconstruct flags ([#89883](https://github.com/CleverRaven/Cataclysm-DDA/pull/89883))
 * make code more aware of other limbs - heads ([#89893](https://github.com/CleverRaven/Cataclysm-DDA/pull/89893))
@@ -223,6 +224,5 @@
 * [Sky Island] Restore the map function after player dies in portal storm dungeon ([#89882](https://github.com/CleverRaven/Cataclysm-DDA/pull/89882))
 * [MoM] If you use Sense Minds on Baltharzar, you learn something's up ([#89886](https://github.com/CleverRaven/Cataclysm-DDA/pull/89886))
 * progress timer storage rip ([#89891](https://github.com/CleverRaven/Cataclysm-DDA/pull/89891))
-* obsolete legacy_id of bodypart ([#89875](https://github.com/CleverRaven/Cataclysm-DDA/pull/89875))
 * Make a PB&J in the tutorial ([#89879](https://github.com/CleverRaven/Cataclysm-DDA/pull/89879))
 * make mp5sd and robofac personal defense kits use "loudness_multiplier" ([#89877](https://github.com/CleverRaven/Cataclysm-DDA/pull/89877))
