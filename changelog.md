@@ -1,3 +1,23 @@
+* Add missing GLS tools to devcontainer ([#90032](https://github.com/CleverRaven/Cataclysm-DDA/pull/90032))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-20-1723 ([6910100](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-20-1723))
+
+* add new no cbm installation mutation and add it to the alpha and yuggoth category ([#90039](https://github.com/CleverRaven/Cataclysm-DDA/pull/90039))
+* [Xedra evolved] Add fae meat to the cooking requirements used for meat ([#90047](https://github.com/CleverRaven/Cataclysm-DDA/pull/90047))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-20-1618 ([9836b53](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-20-1618))
+
+* replace ad-hoc constructed bodyparts with static definition ([#90048](https://github.com/CleverRaven/Cataclysm-DDA/pull/90048))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-20-1335 ([56ab98f](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-20-1335))
+
+* [Xedra Evolved] NPCs don't like shapeshifting ([#90044](https://github.com/CleverRaven/Cataclysm-DDA/pull/90044))
 
 ---
 
@@ -178,11 +198,6 @@
 #### Cataclysm-DDA experimental build 2026-12-15-0019 ([7c135e5](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-15-0019))
 
 * [MoM] Allow knacks to suffer path-specific backlashes ([#89964](https://github.com/CleverRaven/Cataclysm-DDA/pull/89964))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-13-1512 ([570608b](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-13-1512))
-
 * Fix rough terrain warnings not happening ([#89961](https://github.com/CleverRaven/Cataclysm-DDA/pull/89961))
 * Manual backport of #89926 ([#89955](https://github.com/CleverRaven/Cataclysm-DDA/pull/89955))
 * Aftershock:  Tail mutations ([#89911](https://github.com/CleverRaven/Cataclysm-DDA/pull/89911))
@@ -190,15 +205,9 @@
 * minor assorted fixes to some spear/polearm/axe qualities ([#89949](https://github.com/CleverRaven/Cataclysm-DDA/pull/89949))
 * Migrate RA21E and Repair Nanobots to wounds and sync HP on active wound healing ([#89932](https://github.com/CleverRaven/Cataclysm-DDA/pull/89932))
 * axe throwing background ([#89930](https://github.com/CleverRaven/Cataclysm-DDA/pull/89930))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-12-1824 ([e031404](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-12-1824))
-
 * dimension teleport sickness tweaks/fixes ([#89924](https://github.com/CleverRaven/Cataclysm-DDA/pull/89924))
 * Fix tile connections in flooded labyrinth ([#89916](https://github.com/CleverRaven/Cataclysm-DDA/pull/89916))
 * Hotfix to progress timer storage ([#89895](https://github.com/CleverRaven/Cataclysm-DDA/pull/89895))
-* Fix incorrect deconstruct flags ([#89883](https://github.com/CleverRaven/Cataclysm-DDA/pull/89883))
 * make code more aware of other limbs - heads ([#89893](https://github.com/CleverRaven/Cataclysm-DDA/pull/89893))
 * fix typo in mon_labyrinth_buoy_turret_1_1 targeting noise ([#89915](https://github.com/CleverRaven/Cataclysm-DDA/pull/89915))
 * deprecate read_var_info() ([#89927](https://github.com/CleverRaven/Cataclysm-DDA/pull/89927))
@@ -226,8 +235,5 @@
 * Fix tile connections in flooded labyrinth ([#89908](https://github.com/CleverRaven/Cataclysm-DDA/pull/89908))
 * add labyrinth weather def ([#89901](https://github.com/CleverRaven/Cataclysm-DDA/pull/89901))
 * define TANGLE ammo effect ([#89897](https://github.com/CleverRaven/Cataclysm-DDA/pull/89897))
-* [Sky Island] Restore the map function after player dies in portal storm dungeon ([#89882](https://github.com/CleverRaven/Cataclysm-DDA/pull/89882))
 * [MoM] If you use Sense Minds on Baltharzar, you learn something's up ([#89886](https://github.com/CleverRaven/Cataclysm-DDA/pull/89886))
 * progress timer storage rip ([#89891](https://github.com/CleverRaven/Cataclysm-DDA/pull/89891))
-* Make a PB&J in the tutorial ([#89879](https://github.com/CleverRaven/Cataclysm-DDA/pull/89879))
-* make mp5sd and robofac personal defense kits use "loudness_multiplier" ([#89877](https://github.com/CleverRaven/Cataclysm-DDA/pull/89877))
