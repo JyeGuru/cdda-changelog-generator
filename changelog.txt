@@ -1,4 +1,7 @@
 
+Cataclysm-DDA experimental build 2026-12-20-0704 (b03ad73)
+* Address maybe-uninitialized in vpar_position (#90041)
+
 Cataclysm-DDA experimental build 2026-12-19-2036 (2fd2c42)
 * Weekly Changelog 2026-11-30 to 2026-12-07 (#89888)
 
@@ -136,7 +139,6 @@ Cataclysm-DDA experimental build 2026-12-12-1824 (e031404)
 * Fix tile connections in flooded labyrinth (#89908)
 * add labyrinth weather def (#89901)
 * define TANGLE ammo effect (#89897)
-* remove legacy_enum_id and legacy_make_rubble (#89876)
 * [Sky Island] Restore the map function after player dies in portal storm dungeon (#89882)
 * [MoM] If you use Sense Minds on Baltharzar, you learn something's up (#89886)
 * progress timer storage rip (#89891)
