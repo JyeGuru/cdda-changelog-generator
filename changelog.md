@@ -1,3 +1,8 @@
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-21-0304 ([3bd3413](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-21-0304))
+
 * raw vegetable fun audit  ([#89994](https://github.com/CleverRaven/Cataclysm-DDA/pull/89994))
 * [DDotD] Remove fungus ([#90014](https://github.com/CleverRaven/Cataclysm-DDA/pull/90014))
 
@@ -184,11 +189,6 @@
 
 * Correct item location check in mining activity ([#89988](https://github.com/CleverRaven/Cataclysm-DDA/pull/89988))
 * Use appropriate Powershell-ism to unzip ccache ([#89984](https://github.com/CleverRaven/Cataclysm-DDA/pull/89984))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-15-0133 ([024d5ad](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-15-0133))
-
 * Add SCEN_ONLY flag functionality to hobbies ([#89969](https://github.com/CleverRaven/Cataclysm-DDA/pull/89969))
 * Behind Armor Blunt Trauma: bullet, stab, and cut damage mitigated by armor is converted to some smaller % of bash damage ([#89936](https://github.com/CleverRaven/Cataclysm-DDA/pull/89936))
 * Aftershock: Remove rough from common floors. ([#89974](https://github.com/CleverRaven/Cataclysm-DDA/pull/89974))
