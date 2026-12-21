@@ -1,3 +1,11 @@
+* raw vegetable fun audit  ([#89994](https://github.com/CleverRaven/Cataclysm-DDA/pull/89994))
+* [DDotD] Remove fungus ([#90014](https://github.com/CleverRaven/Cataclysm-DDA/pull/90014))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-21-0209 ([d2490cc](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-21-0209))
+
+* Fix #90036 ([#90049](https://github.com/CleverRaven/Cataclysm-DDA/pull/90049))
 * Add missing GLS tools to devcontainer ([#90032](https://github.com/CleverRaven/Cataclysm-DDA/pull/90032))
 
 ---
@@ -24,12 +32,6 @@
 #### Cataclysm-DDA experimental build 2026-12-20-0704 ([b03ad73](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-20-0704))
 
 * Address maybe-uninitialized in vpar_position ([#90041](https://github.com/CleverRaven/Cataclysm-DDA/pull/90041))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-19-2036 ([2fd2c42](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-2036))
-
-* Weekly Changelog 2026-11-30 to 2026-12-07 ([#89888](https://github.com/CleverRaven/Cataclysm-DDA/pull/89888))
 
 ---
 
@@ -192,11 +194,6 @@
 * Aftershock: Remove rough from common floors. ([#89974](https://github.com/CleverRaven/Cataclysm-DDA/pull/89974))
 * ASCII portraits for AltarOS ([#89979](https://github.com/CleverRaven/Cataclysm-DDA/pull/89979))
 * fix mon_nl_bronze_fleshborg_1_2 monster drop ([#89981](https://github.com/CleverRaven/Cataclysm-DDA/pull/89981))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-15-0019 ([7c135e5](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-15-0019))
-
 * [MoM] Allow knacks to suffer path-specific backlashes ([#89964](https://github.com/CleverRaven/Cataclysm-DDA/pull/89964))
 * Fix rough terrain warnings not happening ([#89961](https://github.com/CleverRaven/Cataclysm-DDA/pull/89961))
 * Manual backport of #89926 ([#89955](https://github.com/CleverRaven/Cataclysm-DDA/pull/89955))
@@ -226,7 +223,6 @@
 * make metalworking and blacksmithing required for smithing armor ([#89917](https://github.com/CleverRaven/Cataclysm-DDA/pull/89917))
 * Delete an unreachable return path in firestarter_actor::can_use ([#89923](https://github.com/CleverRaven/Cataclysm-DDA/pull/89923))
 * [Xedra Evolved] Rework The Forest Offers Shelter ([#89921](https://github.com/CleverRaven/Cataclysm-DDA/pull/89921))
-* [MoM] Fix Leukocyte Accumulation XP ([#89890](https://github.com/CleverRaven/Cataclysm-DDA/pull/89890))
 * Split bionic wounds into "environmental" and strictly physical ([#89900](https://github.com/CleverRaven/Cataclysm-DDA/pull/89900))
 * fix typo in mon_labyrinth_buoy_turret_1_1 targeting noise ([#89907](https://github.com/CleverRaven/Cataclysm-DDA/pull/89907))
 * Add ASCII art for sponge ([#89909](https://github.com/CleverRaven/Cataclysm-DDA/pull/89909))
@@ -235,5 +231,4 @@
 * Fix tile connections in flooded labyrinth ([#89908](https://github.com/CleverRaven/Cataclysm-DDA/pull/89908))
 * add labyrinth weather def ([#89901](https://github.com/CleverRaven/Cataclysm-DDA/pull/89901))
 * define TANGLE ammo effect ([#89897](https://github.com/CleverRaven/Cataclysm-DDA/pull/89897))
-* [MoM] If you use Sense Minds on Baltharzar, you learn something's up ([#89886](https://github.com/CleverRaven/Cataclysm-DDA/pull/89886))
 * progress timer storage rip ([#89891](https://github.com/CleverRaven/Cataclysm-DDA/pull/89891))
