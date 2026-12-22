@@ -1,6 +1,24 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-22-1326 ([1691072](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-1326))
+
+* [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90069](https://github.com/CleverRaven/Cataclysm-DDA/pull/90069))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-22-1231 ([0fac8ff](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-1231))
+
+* Revert "Add footstep splashes in shallow water" ([#90042](https://github.com/CleverRaven/Cataclysm-DDA/pull/90042))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-22-0858 ([e2d3de1](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-0858))
+
+* [ Xedra Evolved ] Gracken Scenario Fix ([#89956](https://github.com/CleverRaven/Cataclysm-DDA/pull/89956))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-22-0755 ([731be06](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-0755))
 
 * Fix towel iuse to they get WET ([#89928](https://github.com/CleverRaven/Cataclysm-DDA/pull/89928))
@@ -167,25 +185,10 @@
 #### Cataclysm-DDA experimental build 2026-12-17-0233 ([7384b70](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-17-0233))
 
 * Fix neighboring faction camps being renamed during overmap generation ([#90000](https://github.com/CleverRaven/Cataclysm-DDA/pull/90000))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-16-2123 ([d97ed1c](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-16-2123))
-
 * Fix lockpick iexamine ([#90002](https://github.com/CleverRaven/Cataclysm-DDA/pull/90002))
 * Weekly Changelog 2026-12-07 to 2026-12-14 ([#89971](https://github.com/CleverRaven/Cataclysm-DDA/pull/89971))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-16-2015 ([d2613b0](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-16-2015))
-
 * Add speed-dependent wheel splashes in shallow water ([#89963](https://github.com/CleverRaven/Cataclysm-DDA/pull/89963))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89999](https://github.com/CleverRaven/Cataclysm-DDA/pull/89999))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-16-0713 ([82b4400](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-16-0713))
-
 * Liquid handling cleanup (Revive #84782) ([#89934](https://github.com/CleverRaven/Cataclysm-DDA/pull/89934))
 * make code more aware of other limbs - rest of head, mouth, eyes ([#89951](https://github.com/CleverRaven/Cataclysm-DDA/pull/89951))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89991](https://github.com/CleverRaven/Cataclysm-DDA/pull/89991))
@@ -225,9 +228,6 @@
 * make metalworking and blacksmithing required for smithing armor ([#89917](https://github.com/CleverRaven/Cataclysm-DDA/pull/89917))
 * Delete an unreachable return path in firestarter_actor::can_use ([#89923](https://github.com/CleverRaven/Cataclysm-DDA/pull/89923))
 * [Xedra Evolved] Rework The Forest Offers Shelter ([#89921](https://github.com/CleverRaven/Cataclysm-DDA/pull/89921))
-* Split bionic wounds into "environmental" and strictly physical ([#89900](https://github.com/CleverRaven/Cataclysm-DDA/pull/89900))
 * fix typo in mon_labyrinth_buoy_turret_1_1 targeting noise ([#89907](https://github.com/CleverRaven/Cataclysm-DDA/pull/89907))
 * Add ASCII art for sponge ([#89909](https://github.com/CleverRaven/Cataclysm-DDA/pull/89909))
-* Aftershock: Ruined Cars ([#89899](https://github.com/CleverRaven/Cataclysm-DDA/pull/89899))
 * Fix tile connections in flooded labyrinth ([#89908](https://github.com/CleverRaven/Cataclysm-DDA/pull/89908))
-* add labyrinth weather def ([#89901](https://github.com/CleverRaven/Cataclysm-DDA/pull/89901))
