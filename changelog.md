@@ -1,3 +1,14 @@
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-22-2325 ([31441a8](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-2325))
+
+* add electric forest mutable to radiosphere dimension ([#90062](https://github.com/CleverRaven/Cataclysm-DDA/pull/90062))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-22-2102 ([d584c5c](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-2102))
+
 * fix half face gas mask crashing game once and for all ([#90072](https://github.com/CleverRaven/Cataclysm-DDA/pull/90072))
 
 ---
@@ -12,7 +23,6 @@
 
 * Revert "Add speed-dependent wheel splashes in shallow water" ([#90070](https://github.com/CleverRaven/Cataclysm-DDA/pull/90070))
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90071](https://github.com/CleverRaven/Cataclysm-DDA/pull/90071))
-* Add ASCII art for paper ([#89912](https://github.com/CleverRaven/Cataclysm-DDA/pull/89912))
 
 ---
 
@@ -167,17 +177,7 @@
 
 * Allow autodrive to drive over spilled liquids ([#89965](https://github.com/CleverRaven/Cataclysm-DDA/pull/89965))
 * [DDotD] RV overrides ([#90013](https://github.com/CleverRaven/Cataclysm-DDA/pull/90013))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-18-1327 ([d9422ae](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-18-1327))
-
 * Move ACT_TRAVELLING handler to autotravel_activity_actor ([#90006](https://github.com/CleverRaven/Cataclysm-DDA/pull/90006))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-17-1844 ([741d5c4](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-17-1844))
-
 * revive Civilian guns spawn with legal magazines ([#89959](https://github.com/CleverRaven/Cataclysm-DDA/pull/89959))
 * Stop translating debugmsgs ([#90001](https://github.com/CleverRaven/Cataclysm-DDA/pull/90001))
 * Give shoggoths a grab and an acidic engulf attack ([#90008](https://github.com/CleverRaven/Cataclysm-DDA/pull/90008))
