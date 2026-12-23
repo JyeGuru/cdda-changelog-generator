@@ -1,4 +1,14 @@
 
+Cataclysm-DDA experimental build 2026-12-23-0629 (1e9be1f)
+* Add ASCII art for whistle (#90076)
+* Fix inability to use wound fixes, and conflicts between provides_flags (#90079)
+
+Cataclysm-DDA experimental build 2026-12-23-0524 (a3475b9)
+* Weekly Changelog 2026-12-14 to 2026-12-21 (#90058)
+
+Cataclysm-DDA experimental build 2026-12-23-0228 (e92e5b2)
+* Exodii don't get mad when using the labyrinth terminal (#89980)
+
 Cataclysm-DDA experimental build 2026-12-22-2325 (31441a8)
 * add electric forest mutable to radiosphere dimension (#90062)
 
@@ -11,9 +21,6 @@ Cataclysm-DDA experimental build 2026-12-22-1956 (3cd5007)
 Cataclysm-DDA experimental build 2026-12-22-1845 (303cf02)
 * Revert "Add speed-dependent wheel splashes in shallow water" (#90070)
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires (#90071)
-
-Cataclysm-DDA experimental build 2026-12-22-1632 (daf52ea)
-* Add ASCII art for adhesive bandages (#89913)
 
 Cataclysm-DDA experimental build 2026-12-22-1326 (1691072)
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires (#90069)
@@ -83,14 +90,8 @@ Cataclysm-DDA experimental build 2026-12-19-0133 (c8b5c76)
 * Fix fireplace iexamine (#90007)
 * [DDotD] RV overrides (#90023)
 * spells can make NPCs angry (#90024)
-
-Cataclysm-DDA experimental build 2026-12-19-0038 (c0f5f7b)
 * [MoM] Telepathic Shield makes you immune to Crowned Ones' telepathy (#90033)
-
-Cataclysm-DDA experimental build 2026-12-18-2021 (6f83583)
 * [Xedra Evolved] De-EoCify lilin disease powers (#90025)
-
-Cataclysm-DDA experimental build 2026-12-18-1431 (27d289f)
 * Allow autodrive to drive over spilled liquids (#89965)
 * [DDotD] RV overrides (#90013)
 * Move ACT_TRAVELLING handler to autotravel_activity_actor (#90006)
@@ -128,8 +129,6 @@ Cataclysm-DDA experimental build 2026-12-18-1431 (27d289f)
 * Migrate RA21E and Repair Nanobots to wounds and sync HP on active wound healing (#89932)
 * axe throwing background (#89930)
 * dimension teleport sickness tweaks/fixes (#89924)
-* Fix tile connections in flooded labyrinth (#89916)
-* fix typo in mon_labyrinth_buoy_turret_1_1 targeting noise (#89915)
 * deprecate read_var_info() (#89927)
 * [Xedra Evolved] Minor lilin tweaks (#89933)
 * make wiremaking prof required for wiremaking (#89943)
@@ -140,6 +139,5 @@ Cataclysm-DDA experimental build 2026-12-18-1431 (27d289f)
 * [Xedra Evolved] Fix Arvore spell math signs (#89926)
 * Integrate faction anger queries into examine actions (#89920)
 * Remove iexamine::pay_gas function (#89922)
-* make metalworking and blacksmithing required for smithing armor (#89917)
 * Delete an unreachable return path in firestarter_actor::can_use (#89923)
 * [Xedra Evolved] Rework The Forest Offers Shelter (#89921)

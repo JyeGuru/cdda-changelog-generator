@@ -1,6 +1,25 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-23-0629 ([1e9be1f](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-0629))
+
+* Add ASCII art for whistle ([#90076](https://github.com/CleverRaven/Cataclysm-DDA/pull/90076))
+* Fix inability to use wound fixes, and conflicts between provides_flags ([#90079](https://github.com/CleverRaven/Cataclysm-DDA/pull/90079))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-23-0524 ([a3475b9](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-0524))
+
+* Weekly Changelog 2026-12-14 to 2026-12-21 ([#90058](https://github.com/CleverRaven/Cataclysm-DDA/pull/90058))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-23-0228 ([e92e5b2](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-0228))
+
+* Exodii don't get mad when using the labyrinth terminal ([#89980](https://github.com/CleverRaven/Cataclysm-DDA/pull/89980))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-22-2325 ([31441a8](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-2325))
 
 * add electric forest mutable to radiosphere dimension ([#90062](https://github.com/CleverRaven/Cataclysm-DDA/pull/90062))
@@ -23,12 +42,6 @@
 
 * Revert "Add speed-dependent wheel splashes in shallow water" ([#90070](https://github.com/CleverRaven/Cataclysm-DDA/pull/90070))
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90071](https://github.com/CleverRaven/Cataclysm-DDA/pull/90071))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-22-1632 ([daf52ea](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-1632))
-
-* Add ASCII art for adhesive bandages ([#89913](https://github.com/CleverRaven/Cataclysm-DDA/pull/89913))
 
 ---
 
@@ -158,23 +171,8 @@
 * Fix fireplace iexamine ([#90007](https://github.com/CleverRaven/Cataclysm-DDA/pull/90007))
 * [DDotD] RV overrides ([#90023](https://github.com/CleverRaven/Cataclysm-DDA/pull/90023))
 * spells can make NPCs angry ([#90024](https://github.com/CleverRaven/Cataclysm-DDA/pull/90024))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-19-0038 ([c0f5f7b](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-0038))
-
 * [MoM] Telepathic Shield makes you immune to Crowned Ones' telepathy ([#90033](https://github.com/CleverRaven/Cataclysm-DDA/pull/90033))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-18-2021 ([6f83583](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-18-2021))
-
 * [Xedra Evolved] De-EoCify lilin disease powers ([#90025](https://github.com/CleverRaven/Cataclysm-DDA/pull/90025))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-18-1431 ([27d289f](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-18-1431))
-
 * Allow autodrive to drive over spilled liquids ([#89965](https://github.com/CleverRaven/Cataclysm-DDA/pull/89965))
 * [DDotD] RV overrides ([#90013](https://github.com/CleverRaven/Cataclysm-DDA/pull/90013))
 * Move ACT_TRAVELLING handler to autotravel_activity_actor ([#90006](https://github.com/CleverRaven/Cataclysm-DDA/pull/90006))
@@ -212,8 +210,6 @@
 * Migrate RA21E and Repair Nanobots to wounds and sync HP on active wound healing ([#89932](https://github.com/CleverRaven/Cataclysm-DDA/pull/89932))
 * axe throwing background ([#89930](https://github.com/CleverRaven/Cataclysm-DDA/pull/89930))
 * dimension teleport sickness tweaks/fixes ([#89924](https://github.com/CleverRaven/Cataclysm-DDA/pull/89924))
-* Fix tile connections in flooded labyrinth ([#89916](https://github.com/CleverRaven/Cataclysm-DDA/pull/89916))
-* fix typo in mon_labyrinth_buoy_turret_1_1 targeting noise ([#89915](https://github.com/CleverRaven/Cataclysm-DDA/pull/89915))
 * deprecate read_var_info() ([#89927](https://github.com/CleverRaven/Cataclysm-DDA/pull/89927))
 * [Xedra Evolved] Minor lilin tweaks ([#89933](https://github.com/CleverRaven/Cataclysm-DDA/pull/89933))
 * make wiremaking prof required for wiremaking ([#89943](https://github.com/CleverRaven/Cataclysm-DDA/pull/89943))
@@ -224,6 +220,5 @@
 * [Xedra Evolved] Fix Arvore spell math signs ([#89926](https://github.com/CleverRaven/Cataclysm-DDA/pull/89926))
 * Integrate faction anger queries into examine actions ([#89920](https://github.com/CleverRaven/Cataclysm-DDA/pull/89920))
 * Remove iexamine::pay_gas function ([#89922](https://github.com/CleverRaven/Cataclysm-DDA/pull/89922))
-* make metalworking and blacksmithing required for smithing armor ([#89917](https://github.com/CleverRaven/Cataclysm-DDA/pull/89917))
 * Delete an unreachable return path in firestarter_actor::can_use ([#89923](https://github.com/CleverRaven/Cataclysm-DDA/pull/89923))
 * [Xedra Evolved] Rework The Forest Offers Shelter ([#89921](https://github.com/CleverRaven/Cataclysm-DDA/pull/89921))
