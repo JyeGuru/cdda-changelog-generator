@@ -1,6 +1,18 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-23-1701 ([c1878b6](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-1701))
+
+* Gunshot wounds, really this time ([#89948](https://github.com/CleverRaven/Cataclysm-DDA/pull/89948))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-23-1557 ([94b9464](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-1557))
+
+* Ascii art laptop smartphone ([#90089](https://github.com/CleverRaven/Cataclysm-DDA/pull/90089))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-23-1037 ([e1547cc](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-1037))
 
 * Exodii pay extra for .308 and 7.62 (and they LOVE .50 BMG) ([#90083](https://github.com/CleverRaven/Cataclysm-DDA/pull/90083))
@@ -84,12 +96,6 @@
 
 ---
 
-#### Cataclysm-DDA experimental build 2026-12-22-0755 ([731be06](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-0755))
-
-* Fix towel iuse to they get WET ([#89928](https://github.com/CleverRaven/Cataclysm-DDA/pull/89928))
-
----
-
 #### Cataclysm-DDA experimental build 2026-12-22-0653 ([336bab1](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-0653))
 
 * Lab books have been spawning in houses ([#89983](https://github.com/CleverRaven/Cataclysm-DDA/pull/89983))
@@ -157,17 +163,7 @@
 #### Cataclysm-DDA experimental build 2026-12-19-1400 ([551f742](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-1400))
 
 * wound timers can provide flags, can be inserted at runtime by wound_fix ([#89982](https://github.com/CleverRaven/Cataclysm-DDA/pull/89982))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-19-1235 ([5ce8e24](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-1235))
-
 * remove double query and adjust message when missing default recommended mods ([#90038](https://github.com/CleverRaven/Cataclysm-DDA/pull/90038))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-19-1124 ([c7c5280](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-1124))
-
 * [ XEDRA EVOLVED ] SCEN_ONLY for Paraclesian traits ([#89986](https://github.com/CleverRaven/Cataclysm-DDA/pull/89986))
 * Revert "Fix firestarter detection for wood stoves, kilns and smokers" ([#90031](https://github.com/CleverRaven/Cataclysm-DDA/pull/90031))
 * Revert "Fix order-dependent test failures and files left behind by tests" ([#90030](https://github.com/CleverRaven/Cataclysm-DDA/pull/90030))
@@ -214,8 +210,6 @@
 * Fix zombies phasing through vehicle walls ([#89950](https://github.com/CleverRaven/Cataclysm-DDA/pull/89950))
 * minor assorted fixes to some spear/polearm/axe qualities ([#89949](https://github.com/CleverRaven/Cataclysm-DDA/pull/89949))
 * Migrate RA21E and Repair Nanobots to wounds and sync HP on active wound healing ([#89932](https://github.com/CleverRaven/Cataclysm-DDA/pull/89932))
-* axe throwing background ([#89930](https://github.com/CleverRaven/Cataclysm-DDA/pull/89930))
-* deprecate read_var_info() ([#89927](https://github.com/CleverRaven/Cataclysm-DDA/pull/89927))
 * [Xedra Evolved] Minor lilin tweaks ([#89933](https://github.com/CleverRaven/Cataclysm-DDA/pull/89933))
 * make wiremaking prof required for wiremaking ([#89943](https://github.com/CleverRaven/Cataclysm-DDA/pull/89943))
 * [MoM] Add caster condition to Loci Technique ([#89945](https://github.com/CleverRaven/Cataclysm-DDA/pull/89945))
