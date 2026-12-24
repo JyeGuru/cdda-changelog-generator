@@ -1,6 +1,18 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-24-0512 ([3957126](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-24-0512))
+
+* [MoM] Adjust teleportation sickness EoCs ([#90078](https://github.com/CleverRaven/Cataclysm-DDA/pull/90078))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-24-0411 ([c576c3b](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-24-0411))
+
+* Deserialize wound timers ([#90095](https://github.com/CleverRaven/Cataclysm-DDA/pull/90095))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-23-1701 ([c1878b6](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-1701))
 
 * Gunshot wounds, really this time ([#89948](https://github.com/CleverRaven/Cataclysm-DDA/pull/89948))
@@ -157,11 +169,6 @@
 #### Cataclysm-DDA experimental build 2026-12-20-0704 ([b03ad73](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-20-0704))
 
 * Address maybe-uninitialized in vpar_position ([#90041](https://github.com/CleverRaven/Cataclysm-DDA/pull/90041))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-19-1400 ([551f742](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-19-1400))
-
 * wound timers can provide flags, can be inserted at runtime by wound_fix ([#89982](https://github.com/CleverRaven/Cataclysm-DDA/pull/89982))
 * remove double query and adjust message when missing default recommended mods ([#90038](https://github.com/CleverRaven/Cataclysm-DDA/pull/90038))
 * [ XEDRA EVOLVED ] SCEN_ONLY for Paraclesian traits ([#89986](https://github.com/CleverRaven/Cataclysm-DDA/pull/89986))
@@ -209,8 +216,6 @@
 * Manual backport of #89926 ([#89955](https://github.com/CleverRaven/Cataclysm-DDA/pull/89955))
 * Fix zombies phasing through vehicle walls ([#89950](https://github.com/CleverRaven/Cataclysm-DDA/pull/89950))
 * minor assorted fixes to some spear/polearm/axe qualities ([#89949](https://github.com/CleverRaven/Cataclysm-DDA/pull/89949))
-* Migrate RA21E and Repair Nanobots to wounds and sync HP on active wound healing ([#89932](https://github.com/CleverRaven/Cataclysm-DDA/pull/89932))
-* [Xedra Evolved] Minor lilin tweaks ([#89933](https://github.com/CleverRaven/Cataclysm-DDA/pull/89933))
 * make wiremaking prof required for wiremaking ([#89943](https://github.com/CleverRaven/Cataclysm-DDA/pull/89943))
 * [MoM] Add caster condition to Loci Technique ([#89945](https://github.com/CleverRaven/Cataclysm-DDA/pull/89945))
 * reduce price of caseless guns and ammo ([#89946](https://github.com/CleverRaven/Cataclysm-DDA/pull/89946))
