@@ -1,6 +1,12 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-24-2119 ([062445e](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-24-2119))
+
+* pebbles don't deal ballistic damage ([#90094](https://github.com/CleverRaven/Cataclysm-DDA/pull/90094))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-24-0512 ([3957126](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-24-0512))
 
 * [MoM] Adjust teleportation sickness EoCs ([#90078](https://github.com/CleverRaven/Cataclysm-DDA/pull/90078))
@@ -157,17 +163,7 @@
 #### Cataclysm-DDA experimental build 2026-12-20-1618 ([9836b53](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-20-1618))
 
 * replace ad-hoc constructed bodyparts with static definition ([#90048](https://github.com/CleverRaven/Cataclysm-DDA/pull/90048))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-20-1335 ([56ab98f](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-20-1335))
-
 * [Xedra Evolved] NPCs don't like shapeshifting ([#90044](https://github.com/CleverRaven/Cataclysm-DDA/pull/90044))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-20-0704 ([b03ad73](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-20-0704))
-
 * Address maybe-uninitialized in vpar_position ([#90041](https://github.com/CleverRaven/Cataclysm-DDA/pull/90041))
 * wound timers can provide flags, can be inserted at runtime by wound_fix ([#89982](https://github.com/CleverRaven/Cataclysm-DDA/pull/89982))
 * remove double query and adjust message when missing default recommended mods ([#90038](https://github.com/CleverRaven/Cataclysm-DDA/pull/90038))
@@ -197,7 +193,6 @@
 * Weekly Changelog 2026-12-07 to 2026-12-14 ([#89971](https://github.com/CleverRaven/Cataclysm-DDA/pull/89971))
 * Add speed-dependent wheel splashes in shallow water ([#89963](https://github.com/CleverRaven/Cataclysm-DDA/pull/89963))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89999](https://github.com/CleverRaven/Cataclysm-DDA/pull/89999))
-* Liquid handling cleanup (Revive #84782) ([#89934](https://github.com/CleverRaven/Cataclysm-DDA/pull/89934))
 * make code more aware of other limbs - rest of head, mouth, eyes ([#89951](https://github.com/CleverRaven/Cataclysm-DDA/pull/89951))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89991](https://github.com/CleverRaven/Cataclysm-DDA/pull/89991))
 * Fix blanched acorns again ([#89977](https://github.com/CleverRaven/Cataclysm-DDA/pull/89977))
