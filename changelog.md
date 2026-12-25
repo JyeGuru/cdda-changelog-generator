@@ -1,3 +1,8 @@
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-25-0933 ([c8dcaf5](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-25-0933))
+
 * [Xedra Evolved] Balthazar never loses power in XE ([#90116](https://github.com/CleverRaven/Cataclysm-DDA/pull/90116))
 
 ---
@@ -156,11 +161,6 @@
 
 * raw vegetable fun audit  ([#89994](https://github.com/CleverRaven/Cataclysm-DDA/pull/89994))
 * [DDotD] Remove fungus ([#90014](https://github.com/CleverRaven/Cataclysm-DDA/pull/90014))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-21-0209 ([d2490cc](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-21-0209))
-
 * Fix #90036 ([#90049](https://github.com/CleverRaven/Cataclysm-DDA/pull/90049))
 * Add missing GLS tools to devcontainer ([#90032](https://github.com/CleverRaven/Cataclysm-DDA/pull/90032))
 * add new no cbm installation mutation and add it to the alpha and yuggoth category ([#90039](https://github.com/CleverRaven/Cataclysm-DDA/pull/90039))
