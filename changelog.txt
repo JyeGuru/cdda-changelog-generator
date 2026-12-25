@@ -1,4 +1,13 @@
 
+Cataclysm-DDA experimental build 2026-12-25-2119 (0a8e7e3)
+* more axes (#90120)
+
+Cataclysm-DDA experimental build 2026-12-25-1843 (6899963)
+* Add two flags to shoggoths (#90113)
+
+Cataclysm-DDA experimental build 2026-12-25-1726 (26dc5f4)
+* Add tilesets artifact to release (#90102)
+
 Cataclysm-DDA experimental build 2026-12-25-0933 (c8dcaf5)
 * [Xedra Evolved] Balthazar never loses power in XE (#90116)
 
@@ -73,14 +82,8 @@ Cataclysm-DDA experimental build 2026-12-22-0653 (336bab1)
 
 Cataclysm-DDA experimental build 2026-12-22-0554 (1634c6d)
 * fix the no cbm alpha mutation (#90054)
-
-Cataclysm-DDA experimental build 2026-12-22-0425 (9a5c5d3)
 * remove NATURAL_HEALING from bionic wounds.  Add NO_PASSIVE_PROGRESS timers. (#90063)
-
-Cataclysm-DDA experimental build 2026-12-21-1602 (2df29ee)
 * Liquid handling fixes (from #89934) (#90055)
-
-Cataclysm-DDA experimental build 2026-12-21-0304 (3bd3413)
 * raw vegetable fun audit  (#89994)
 * [DDotD] Remove fungus (#90014)
 * Fix #90036 (#90049)
@@ -135,7 +138,4 @@ Cataclysm-DDA experimental build 2026-12-21-0304 (3bd3413)
 * Manual backport of #89926 (#89955)
 * Fix zombies phasing through vehicle walls (#89950)
 * minor assorted fixes to some spear/polearm/axe qualities (#89949)
-* make wiremaking prof required for wiremaking (#89943)
-* [MoM] Add caster condition to Loci Technique (#89945)
 * reduce price of caseless guns and ammo (#89946)
-* adjust throwing axe weight, bash damage and longest side (#89944)

@@ -1,6 +1,24 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-25-2119 ([0a8e7e3](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-25-2119))
+
+* more axes ([#90120](https://github.com/CleverRaven/Cataclysm-DDA/pull/90120))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-25-1843 ([6899963](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-25-1843))
+
+* Add two flags to shoggoths ([#90113](https://github.com/CleverRaven/Cataclysm-DDA/pull/90113))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-25-1726 ([26dc5f4](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-25-1726))
+
+* Add tilesets artifact to release ([#90102](https://github.com/CleverRaven/Cataclysm-DDA/pull/90102))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-25-0933 ([c8dcaf5](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-25-0933))
 
 * [Xedra Evolved] Balthazar never loses power in XE ([#90116](https://github.com/CleverRaven/Cataclysm-DDA/pull/90116))
@@ -142,23 +160,8 @@
 #### Cataclysm-DDA experimental build 2026-12-22-0554 ([1634c6d](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-0554))
 
 * fix the no cbm alpha mutation ([#90054](https://github.com/CleverRaven/Cataclysm-DDA/pull/90054))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-22-0425 ([9a5c5d3](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-0425))
-
 * remove NATURAL_HEALING from bionic wounds.  Add NO_PASSIVE_PROGRESS timers. ([#90063](https://github.com/CleverRaven/Cataclysm-DDA/pull/90063))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-21-1602 ([2df29ee](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-21-1602))
-
 * Liquid handling fixes (from #89934) ([#90055](https://github.com/CleverRaven/Cataclysm-DDA/pull/90055))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-21-0304 ([3bd3413](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-21-0304))
-
 * raw vegetable fun audit  ([#89994](https://github.com/CleverRaven/Cataclysm-DDA/pull/89994))
 * [DDotD] Remove fungus ([#90014](https://github.com/CleverRaven/Cataclysm-DDA/pull/90014))
 * Fix #90036 ([#90049](https://github.com/CleverRaven/Cataclysm-DDA/pull/90049))
@@ -213,7 +216,4 @@
 * Manual backport of #89926 ([#89955](https://github.com/CleverRaven/Cataclysm-DDA/pull/89955))
 * Fix zombies phasing through vehicle walls ([#89950](https://github.com/CleverRaven/Cataclysm-DDA/pull/89950))
 * minor assorted fixes to some spear/polearm/axe qualities ([#89949](https://github.com/CleverRaven/Cataclysm-DDA/pull/89949))
-* make wiremaking prof required for wiremaking ([#89943](https://github.com/CleverRaven/Cataclysm-DDA/pull/89943))
-* [MoM] Add caster condition to Loci Technique ([#89945](https://github.com/CleverRaven/Cataclysm-DDA/pull/89945))
 * reduce price of caseless guns and ammo ([#89946](https://github.com/CleverRaven/Cataclysm-DDA/pull/89946))
-* adjust throwing axe weight, bash damage and longest side ([#89944](https://github.com/CleverRaven/Cataclysm-DDA/pull/89944))
