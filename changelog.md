@@ -1,3 +1,10 @@
+* [Xedra Evolved] Balthazar never loses power in XE ([#90116](https://github.com/CleverRaven/Cataclysm-DDA/pull/90116))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-25-0836 ([34dfb8d](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-25-0836))
+
+* Fix Gozu Hell/Portal Dungeon interactions ([#90077](https://github.com/CleverRaven/Cataclysm-DDA/pull/90077))
 
 ---
 
@@ -156,11 +163,6 @@
 
 * Fix #90036 ([#90049](https://github.com/CleverRaven/Cataclysm-DDA/pull/90049))
 * Add missing GLS tools to devcontainer ([#90032](https://github.com/CleverRaven/Cataclysm-DDA/pull/90032))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-20-1723 ([6910100](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-20-1723))
-
 * add new no cbm installation mutation and add it to the alpha and yuggoth category ([#90039](https://github.com/CleverRaven/Cataclysm-DDA/pull/90039))
 * [Xedra evolved] Add fae meat to the cooking requirements used for meat ([#90047](https://github.com/CleverRaven/Cataclysm-DDA/pull/90047))
 * replace ad-hoc constructed bodyparts with static definition ([#90048](https://github.com/CleverRaven/Cataclysm-DDA/pull/90048))
@@ -215,4 +217,3 @@
 * [MoM] Add caster condition to Loci Technique ([#89945](https://github.com/CleverRaven/Cataclysm-DDA/pull/89945))
 * reduce price of caseless guns and ammo ([#89946](https://github.com/CleverRaven/Cataclysm-DDA/pull/89946))
 * adjust throwing axe weight, bash damage and longest side ([#89944](https://github.com/CleverRaven/Cataclysm-DDA/pull/89944))
-* make the metalworking and wiremaking proficiency required for making a wire draw machine ([#89942](https://github.com/CleverRaven/Cataclysm-DDA/pull/89942))

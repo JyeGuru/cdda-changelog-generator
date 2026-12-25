@@ -1,3 +1,7 @@
+* [Xedra Evolved] Balthazar never loses power in XE (#90116)
+
+Cataclysm-DDA experimental build 2026-12-25-0836 (34dfb8d)
+* Fix Gozu Hell/Portal Dungeon interactions (#90077)
 
 Cataclysm-DDA experimental build 2026-12-24-2321 (f411328)
 * Update display of fixable wounds in sidebar and medical menu (#90109)
@@ -81,8 +85,6 @@ Cataclysm-DDA experimental build 2026-12-21-0304 (3bd3413)
 Cataclysm-DDA experimental build 2026-12-21-0209 (d2490cc)
 * Fix #90036 (#90049)
 * Add missing GLS tools to devcontainer (#90032)
-
-Cataclysm-DDA experimental build 2026-12-20-1723 (6910100)
 * add new no cbm installation mutation and add it to the alpha and yuggoth category (#90039)
 * [Xedra evolved] Add fae meat to the cooking requirements used for meat (#90047)
 * replace ad-hoc constructed bodyparts with static definition (#90048)
@@ -137,4 +139,3 @@ Cataclysm-DDA experimental build 2026-12-20-1723 (6910100)
 * [MoM] Add caster condition to Loci Technique (#89945)
 * reduce price of caseless guns and ammo (#89946)
 * adjust throwing axe weight, bash damage and longest side (#89944)
-* make the metalworking and wiremaking proficiency required for making a wire draw machine (#89942)
