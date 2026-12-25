@@ -1,4 +1,7 @@
 
+Cataclysm-DDA experimental build 2026-12-24-2321 (f411328)
+* Update display of fixable wounds in sidebar and medical menu (#90109)
+
 Cataclysm-DDA experimental build 2026-12-24-2119 (062445e)
 * pebbles don't deal ballistic damage (#90094)
 
@@ -82,8 +85,6 @@ Cataclysm-DDA experimental build 2026-12-21-0209 (d2490cc)
 Cataclysm-DDA experimental build 2026-12-20-1723 (6910100)
 * add new no cbm installation mutation and add it to the alpha and yuggoth category (#90039)
 * [Xedra evolved] Add fae meat to the cooking requirements used for meat (#90047)
-
-Cataclysm-DDA experimental build 2026-12-20-1618 (9836b53)
 * replace ad-hoc constructed bodyparts with static definition (#90048)
 * [Xedra Evolved] NPCs don't like shapeshifting (#90044)
 * Address maybe-uninitialized in vpar_position (#90041)
@@ -124,7 +125,6 @@ Cataclysm-DDA experimental build 2026-12-20-1618 (9836b53)
 * Correct item location check in mining activity (#89988)
 * Use appropriate Powershell-ism to unzip ccache (#89984)
 * Add SCEN_ONLY flag functionality to hobbies (#89969)
-* Behind Armor Blunt Trauma: bullet, stab, and cut damage mitigated by armor is converted to some smaller % of bash damage (#89936)
 * Aftershock: Remove rough from common floors. (#89974)
 * ASCII portraits for AltarOS (#89979)
 * fix mon_nl_bronze_fleshborg_1_2 monster drop (#89981)

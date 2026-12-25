@@ -1,6 +1,12 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-24-2321 ([f411328](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-24-2321))
+
+* Update display of fixable wounds in sidebar and medical menu ([#90109](https://github.com/CleverRaven/Cataclysm-DDA/pull/90109))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-24-2119 ([062445e](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-24-2119))
 
 * pebbles don't deal ballistic damage ([#90094](https://github.com/CleverRaven/Cataclysm-DDA/pull/90094))
@@ -157,11 +163,6 @@
 
 * add new no cbm installation mutation and add it to the alpha and yuggoth category ([#90039](https://github.com/CleverRaven/Cataclysm-DDA/pull/90039))
 * [Xedra evolved] Add fae meat to the cooking requirements used for meat ([#90047](https://github.com/CleverRaven/Cataclysm-DDA/pull/90047))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-20-1618 ([9836b53](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-20-1618))
-
 * replace ad-hoc constructed bodyparts with static definition ([#90048](https://github.com/CleverRaven/Cataclysm-DDA/pull/90048))
 * [Xedra Evolved] NPCs don't like shapeshifting ([#90044](https://github.com/CleverRaven/Cataclysm-DDA/pull/90044))
 * Address maybe-uninitialized in vpar_position ([#90041](https://github.com/CleverRaven/Cataclysm-DDA/pull/90041))
@@ -202,7 +203,6 @@
 * Correct item location check in mining activity ([#89988](https://github.com/CleverRaven/Cataclysm-DDA/pull/89988))
 * Use appropriate Powershell-ism to unzip ccache ([#89984](https://github.com/CleverRaven/Cataclysm-DDA/pull/89984))
 * Add SCEN_ONLY flag functionality to hobbies ([#89969](https://github.com/CleverRaven/Cataclysm-DDA/pull/89969))
-* Behind Armor Blunt Trauma: bullet, stab, and cut damage mitigated by armor is converted to some smaller % of bash damage ([#89936](https://github.com/CleverRaven/Cataclysm-DDA/pull/89936))
 * Aftershock: Remove rough from common floors. ([#89974](https://github.com/CleverRaven/Cataclysm-DDA/pull/89974))
 * ASCII portraits for AltarOS ([#89979](https://github.com/CleverRaven/Cataclysm-DDA/pull/89979))
 * fix mon_nl_bronze_fleshborg_1_2 monster drop ([#89981](https://github.com/CleverRaven/Cataclysm-DDA/pull/89981))
