@@ -1,4 +1,7 @@
 
+Cataclysm-DDA experimental build 2026-12-26-0126 (367713e)
+* Remove `EOC_REGEN_MUTATIONS_CLEANING_WOUNDS_EFFECTS` (#90112)
+
 Cataclysm-DDA experimental build 2026-12-25-2119 (0a8e7e3)
 * more axes (#90120)
 
@@ -79,8 +82,6 @@ Cataclysm-DDA experimental build 2026-12-22-0858 (e2d3de1)
 Cataclysm-DDA experimental build 2026-12-22-0653 (336bab1)
 * Lab books have been spawning in houses (#89983)
 * Feral Cops don't use full sentences  (#90016)
-
-Cataclysm-DDA experimental build 2026-12-22-0554 (1634c6d)
 * fix the no cbm alpha mutation (#90054)
 * remove NATURAL_HEALING from bionic wounds.  Add NO_PASSIVE_PROGRESS timers. (#90063)
 * Liquid handling fixes (from #89934) (#90055)
@@ -138,4 +139,3 @@ Cataclysm-DDA experimental build 2026-12-22-0554 (1634c6d)
 * Manual backport of #89926 (#89955)
 * Fix zombies phasing through vehicle walls (#89950)
 * minor assorted fixes to some spear/polearm/axe qualities (#89949)
-* reduce price of caseless guns and ammo (#89946)
