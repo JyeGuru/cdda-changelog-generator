@@ -1,6 +1,12 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-26-0232 ([d0700b4](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-0232))
+
+* [DDotD] More scenario exclusions ([#90119](https://github.com/CleverRaven/Cataclysm-DDA/pull/90119))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-26-0126 ([367713e](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-0126))
 
 * Remove `EOC_REGEN_MUTATIONS_CLEANING_WOUNDS_EFFECTS` ([#90112](https://github.com/CleverRaven/Cataclysm-DDA/pull/90112))
@@ -153,11 +159,6 @@
 #### Cataclysm-DDA experimental build 2026-12-22-0858 ([e2d3de1](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-0858))
 
 * [ Xedra Evolved ] Gracken Scenario Fix ([#89956](https://github.com/CleverRaven/Cataclysm-DDA/pull/89956))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-22-0653 ([336bab1](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-0653))
-
 * Lab books have been spawning in houses ([#89983](https://github.com/CleverRaven/Cataclysm-DDA/pull/89983))
 * Feral Cops don't use full sentences  ([#90016](https://github.com/CleverRaven/Cataclysm-DDA/pull/90016))
 * fix the no cbm alpha mutation ([#90054](https://github.com/CleverRaven/Cataclysm-DDA/pull/90054))
@@ -204,7 +205,6 @@
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89991](https://github.com/CleverRaven/Cataclysm-DDA/pull/89991))
 * Fix blanched acorns again ([#89977](https://github.com/CleverRaven/Cataclysm-DDA/pull/89977))
 * [MoM] Allow knacks to suffer path-specific backlashes ([#89985](https://github.com/CleverRaven/Cataclysm-DDA/pull/89985))
-* [MoM] Add more Nether Attunement backlash effects ([#89947](https://github.com/CleverRaven/Cataclysm-DDA/pull/89947))
 * Aftershock: Ear traits ([#89975](https://github.com/CleverRaven/Cataclysm-DDA/pull/89975))
 * Correct item location check in mining activity ([#89988](https://github.com/CleverRaven/Cataclysm-DDA/pull/89988))
 * Use appropriate Powershell-ism to unzip ccache ([#89984](https://github.com/CleverRaven/Cataclysm-DDA/pull/89984))
