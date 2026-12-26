@@ -1,3 +1,16 @@
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-26-1848 ([cb235fb](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-1848))
+
+* Add a new Nether monster: `ebon shrike` ([#90100](https://github.com/CleverRaven/Cataclysm-DDA/pull/90100))
+* Resume auto travel after distraction popups ([#90115](https://github.com/CleverRaven/Cataclysm-DDA/pull/90115))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-26-1740 ([a8d8fbf](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-1740))
+
+* Add natural healing flag to MoM headaches so they actually downgrade ([#90138](https://github.com/CleverRaven/Cataclysm-DDA/pull/90138))
 * manually backport #89901 ([#90092](https://github.com/CleverRaven/Cataclysm-DDA/pull/90092))
 
 ---
@@ -148,17 +161,7 @@
 #### Cataclysm-DDA experimental build 2026-12-22-1326 ([1691072](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-1326))
 
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90069](https://github.com/CleverRaven/Cataclysm-DDA/pull/90069))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-22-1231 ([0fac8ff](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-1231))
-
 * Revert "Add footstep splashes in shallow water" ([#90042](https://github.com/CleverRaven/Cataclysm-DDA/pull/90042))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-22-0858 ([e2d3de1](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-0858))
-
 * [ Xedra Evolved ] Gracken Scenario Fix ([#89956](https://github.com/CleverRaven/Cataclysm-DDA/pull/89956))
 * Lab books have been spawning in houses ([#89983](https://github.com/CleverRaven/Cataclysm-DDA/pull/89983))
 * Feral Cops don't use full sentences  ([#90016](https://github.com/CleverRaven/Cataclysm-DDA/pull/90016))
@@ -202,7 +205,6 @@
 * Weekly Changelog 2026-12-07 to 2026-12-14 ([#89971](https://github.com/CleverRaven/Cataclysm-DDA/pull/89971))
 * Add speed-dependent wheel splashes in shallow water ([#89963](https://github.com/CleverRaven/Cataclysm-DDA/pull/89963))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89999](https://github.com/CleverRaven/Cataclysm-DDA/pull/89999))
-* make code more aware of other limbs - rest of head, mouth, eyes ([#89951](https://github.com/CleverRaven/Cataclysm-DDA/pull/89951))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89991](https://github.com/CleverRaven/Cataclysm-DDA/pull/89991))
 * Fix blanched acorns again ([#89977](https://github.com/CleverRaven/Cataclysm-DDA/pull/89977))
 * [MoM] Allow knacks to suffer path-specific backlashes ([#89985](https://github.com/CleverRaven/Cataclysm-DDA/pull/89985))
@@ -215,4 +217,3 @@
 * fix mon_nl_bronze_fleshborg_1_2 monster drop ([#89981](https://github.com/CleverRaven/Cataclysm-DDA/pull/89981))
 * [MoM] Allow knacks to suffer path-specific backlashes ([#89964](https://github.com/CleverRaven/Cataclysm-DDA/pull/89964))
 * Fix rough terrain warnings not happening ([#89961](https://github.com/CleverRaven/Cataclysm-DDA/pull/89961))
-* Manual backport of #89926 ([#89955](https://github.com/CleverRaven/Cataclysm-DDA/pull/89955))
