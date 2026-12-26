@@ -1,4 +1,7 @@
 
+Cataclysm-DDA experimental build 2026-12-26-2128 (17b5237)
+* fix encumbrance of various head armor I've added (#90090)
+
 Cataclysm-DDA experimental build 2026-12-26-1848 (cb235fb)
 * Add a new Nether monster: `ebon shrike` (#90100)
 * Resume auto travel after distraction popups (#90115)
@@ -80,11 +83,8 @@ Cataclysm-DDA experimental build 2026-12-22-1956 (3cd5007)
 Cataclysm-DDA experimental build 2026-12-22-1845 (303cf02)
 * Revert "Add speed-dependent wheel splashes in shallow water" (#90070)
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires (#90071)
-
-Cataclysm-DDA experimental build 2026-12-22-1326 (1691072)
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires (#90069)
 * Revert "Add footstep splashes in shallow water" (#90042)
-* [ Xedra Evolved ] Gracken Scenario Fix (#89956)
 * Lab books have been spawning in houses (#89983)
 * Feral Cops don't use full sentences  (#90016)
 * fix the no cbm alpha mutation (#90054)

@@ -1,6 +1,12 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-26-2128 ([17b5237](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-2128))
+
+* fix encumbrance of various head armor I've added ([#90090](https://github.com/CleverRaven/Cataclysm-DDA/pull/90090))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-26-1848 ([cb235fb](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-1848))
 
 * Add a new Nether monster: `ebon shrike` ([#90100](https://github.com/CleverRaven/Cataclysm-DDA/pull/90100))
@@ -155,14 +161,8 @@
 
 * Revert "Add speed-dependent wheel splashes in shallow water" ([#90070](https://github.com/CleverRaven/Cataclysm-DDA/pull/90070))
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90071](https://github.com/CleverRaven/Cataclysm-DDA/pull/90071))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-22-1326 ([1691072](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-1326))
-
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90069](https://github.com/CleverRaven/Cataclysm-DDA/pull/90069))
 * Revert "Add footstep splashes in shallow water" ([#90042](https://github.com/CleverRaven/Cataclysm-DDA/pull/90042))
-* [ Xedra Evolved ] Gracken Scenario Fix ([#89956](https://github.com/CleverRaven/Cataclysm-DDA/pull/89956))
 * Lab books have been spawning in houses ([#89983](https://github.com/CleverRaven/Cataclysm-DDA/pull/89983))
 * Feral Cops don't use full sentences  ([#90016](https://github.com/CleverRaven/Cataclysm-DDA/pull/90016))
 * fix the no cbm alpha mutation ([#90054](https://github.com/CleverRaven/Cataclysm-DDA/pull/90054))
