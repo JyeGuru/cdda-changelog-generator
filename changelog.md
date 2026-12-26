@@ -1,3 +1,10 @@
+* manually backport #89901 ([#90092](https://github.com/CleverRaven/Cataclysm-DDA/pull/90092))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-26-1333 ([811b120](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-1333))
+
+* Gozu Hell "tree" map extra ([#90099](https://github.com/CleverRaven/Cataclysm-DDA/pull/90099))
 
 ---
 
@@ -64,12 +71,6 @@
 #### Cataclysm-DDA experimental build 2026-12-24-0411 ([c576c3b](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-24-0411))
 
 * Deserialize wound timers ([#90095](https://github.com/CleverRaven/Cataclysm-DDA/pull/90095))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-23-1701 ([c1878b6](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-1701))
-
-* Gunshot wounds, really this time ([#89948](https://github.com/CleverRaven/Cataclysm-DDA/pull/89948))
 
 ---
 
@@ -215,5 +216,3 @@
 * [MoM] Allow knacks to suffer path-specific backlashes ([#89964](https://github.com/CleverRaven/Cataclysm-DDA/pull/89964))
 * Fix rough terrain warnings not happening ([#89961](https://github.com/CleverRaven/Cataclysm-DDA/pull/89961))
 * Manual backport of #89926 ([#89955](https://github.com/CleverRaven/Cataclysm-DDA/pull/89955))
-* Fix zombies phasing through vehicle walls ([#89950](https://github.com/CleverRaven/Cataclysm-DDA/pull/89950))
-* minor assorted fixes to some spear/polearm/axe qualities ([#89949](https://github.com/CleverRaven/Cataclysm-DDA/pull/89949))

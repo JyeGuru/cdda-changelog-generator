@@ -1,3 +1,7 @@
+* manually backport #89901 (#90092)
+
+Cataclysm-DDA experimental build 2026-12-26-1333 (811b120)
+* Gozu Hell "tree" map extra (#90099)
 
 Cataclysm-DDA experimental build 2026-12-26-0232 (d0700b4)
 * [DDotD] More scenario exclusions (#90119)
@@ -31,9 +35,6 @@ Cataclysm-DDA experimental build 2026-12-24-0512 (3957126)
 
 Cataclysm-DDA experimental build 2026-12-24-0411 (c576c3b)
 * Deserialize wound timers (#90095)
-
-Cataclysm-DDA experimental build 2026-12-23-1701 (c1878b6)
-* Gunshot wounds, really this time (#89948)
 
 Cataclysm-DDA experimental build 2026-12-23-1557 (94b9464)
 * Ascii art laptop smartphone (#90089)
@@ -137,5 +138,3 @@ Cataclysm-DDA experimental build 2026-12-22-0858 (e2d3de1)
 * [MoM] Allow knacks to suffer path-specific backlashes (#89964)
 * Fix rough terrain warnings not happening (#89961)
 * Manual backport of #89926 (#89955)
-* Fix zombies phasing through vehicle walls (#89950)
-* minor assorted fixes to some spear/polearm/axe qualities (#89949)
