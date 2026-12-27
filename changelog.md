@@ -1,3 +1,19 @@
+* multiple wound timer features ([#90111](https://github.com/CleverRaven/Cataclysm-DDA/pull/90111))
+* [DDotD] More scenario exclusions ([#90127](https://github.com/CleverRaven/Cataclysm-DDA/pull/90127))
+* things made of just rocks have at most grinding 1 ([#90131](https://github.com/CleverRaven/Cataclysm-DDA/pull/90131))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-27-0139 ([5aa8c57](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-0139))
+
+* remove some tips that no longer make sense ([#90105](https://github.com/CleverRaven/Cataclysm-DDA/pull/90105))
+* Better CMake presets ([#90137](https://github.com/CleverRaven/Cataclysm-DDA/pull/90137))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-26-2234 ([e6c7806](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-2234))
+
+* better hub armor is worth more. hub armor that needs an mds is worth less ([#90086](https://github.com/CleverRaven/Cataclysm-DDA/pull/90086))
 
 ---
 
@@ -190,20 +206,16 @@
 * spells can make NPCs angry ([#90024](https://github.com/CleverRaven/Cataclysm-DDA/pull/90024))
 * [MoM] Telepathic Shield makes you immune to Crowned Ones' telepathy ([#90033](https://github.com/CleverRaven/Cataclysm-DDA/pull/90033))
 * [Xedra Evolved] De-EoCify lilin disease powers ([#90025](https://github.com/CleverRaven/Cataclysm-DDA/pull/90025))
-* Allow autodrive to drive over spilled liquids ([#89965](https://github.com/CleverRaven/Cataclysm-DDA/pull/89965))
 * [DDotD] RV overrides ([#90013](https://github.com/CleverRaven/Cataclysm-DDA/pull/90013))
 * Move ACT_TRAVELLING handler to autotravel_activity_actor ([#90006](https://github.com/CleverRaven/Cataclysm-DDA/pull/90006))
-* revive Civilian guns spawn with legal magazines ([#89959](https://github.com/CleverRaven/Cataclysm-DDA/pull/89959))
 * Stop translating debugmsgs ([#90001](https://github.com/CleverRaven/Cataclysm-DDA/pull/90001))
 * Give shoggoths a grab and an acidic engulf attack ([#90008](https://github.com/CleverRaven/Cataclysm-DDA/pull/90008))
 * [DDotD] Remove fungus ([#90012](https://github.com/CleverRaven/Cataclysm-DDA/pull/90012))
 * Fix order-dependent test failures and files left behind by tests ([#89998](https://github.com/CleverRaven/Cataclysm-DDA/pull/89998))
 * Fix firestarter detection for wood stoves, kilns and smokers ([#89996](https://github.com/CleverRaven/Cataclysm-DDA/pull/89996))
-* give the iotv throat guard (ballistic collar) encumberance ([#89958](https://github.com/CleverRaven/Cataclysm-DDA/pull/89958))
 * Fix neighboring faction camps being renamed during overmap generation ([#90000](https://github.com/CleverRaven/Cataclysm-DDA/pull/90000))
 * Fix lockpick iexamine ([#90002](https://github.com/CleverRaven/Cataclysm-DDA/pull/90002))
 * Weekly Changelog 2026-12-07 to 2026-12-14 ([#89971](https://github.com/CleverRaven/Cataclysm-DDA/pull/89971))
-* Add speed-dependent wheel splashes in shallow water ([#89963](https://github.com/CleverRaven/Cataclysm-DDA/pull/89963))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89999](https://github.com/CleverRaven/Cataclysm-DDA/pull/89999))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89991](https://github.com/CleverRaven/Cataclysm-DDA/pull/89991))
 * Fix blanched acorns again ([#89977](https://github.com/CleverRaven/Cataclysm-DDA/pull/89977))
@@ -215,5 +227,3 @@
 * Aftershock: Remove rough from common floors. ([#89974](https://github.com/CleverRaven/Cataclysm-DDA/pull/89974))
 * ASCII portraits for AltarOS ([#89979](https://github.com/CleverRaven/Cataclysm-DDA/pull/89979))
 * fix mon_nl_bronze_fleshborg_1_2 monster drop ([#89981](https://github.com/CleverRaven/Cataclysm-DDA/pull/89981))
-* [MoM] Allow knacks to suffer path-specific backlashes ([#89964](https://github.com/CleverRaven/Cataclysm-DDA/pull/89964))
-* Fix rough terrain warnings not happening ([#89961](https://github.com/CleverRaven/Cataclysm-DDA/pull/89961))
