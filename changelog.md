@@ -1,3 +1,8 @@
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-27-0235 ([9718345](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-0235))
+
 * multiple wound timer features ([#90111](https://github.com/CleverRaven/Cataclysm-DDA/pull/90111))
 * [DDotD] More scenario exclusions ([#90127](https://github.com/CleverRaven/Cataclysm-DDA/pull/90127))
 * things made of just rocks have at most grinding 1 ([#90131](https://github.com/CleverRaven/Cataclysm-DDA/pull/90131))
@@ -170,11 +175,6 @@
 #### Cataclysm-DDA experimental build 2026-12-22-1956 ([3cd5007](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-1956))
 
 * Multiple fixes to wound timers ([#90068](https://github.com/CleverRaven/Cataclysm-DDA/pull/90068))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-22-1845 ([303cf02](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-1845))
-
 * Revert "Add speed-dependent wheel splashes in shallow water" ([#90070](https://github.com/CleverRaven/Cataclysm-DDA/pull/90070))
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90071](https://github.com/CleverRaven/Cataclysm-DDA/pull/90071))
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90069](https://github.com/CleverRaven/Cataclysm-DDA/pull/90069))
