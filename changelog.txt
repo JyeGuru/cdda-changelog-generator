@@ -1,4 +1,10 @@
 
+Cataclysm-DDA experimental build 2026-12-27-1320 (e25c2bd)
+* Whetstone set (#90145)
+
+Cataclysm-DDA experimental build 2026-12-27-1206 (eaf44a3)
+* Perfect Alpha trait morale effect  (#90056)
+
 Cataclysm-DDA experimental build 2026-12-27-0235 (9718345)
 * multiple wound timer features (#90111)
 * [DDotD] More scenario exclusions (#90127)
@@ -82,14 +88,8 @@ Cataclysm-DDA experimental build 2026-12-23-0524 (a3475b9)
 
 Cataclysm-DDA experimental build 2026-12-23-0228 (e92e5b2)
 * Exodii don't get mad when using the labyrinth terminal (#89980)
-
-Cataclysm-DDA experimental build 2026-12-22-2325 (31441a8)
 * add electric forest mutable to radiosphere dimension (#90062)
-
-Cataclysm-DDA experimental build 2026-12-22-2102 (d584c5c)
 * fix half face gas mask crashing game once and for all (#90072)
-
-Cataclysm-DDA experimental build 2026-12-22-1956 (3cd5007)
 * Multiple fixes to wound timers (#90068)
 * Revert "Add speed-dependent wheel splashes in shallow water" (#90070)
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires (#90071)
@@ -131,7 +131,6 @@ Cataclysm-DDA experimental build 2026-12-22-1956 (3cd5007)
 * Fix firestarter detection for wood stoves, kilns and smokers (#89996)
 * Fix neighboring faction camps being renamed during overmap generation (#90000)
 * Fix lockpick iexamine (#90002)
-* Weekly Changelog 2026-12-07 to 2026-12-14 (#89971)
 * [Xedra Evolved] Fix letting lilin be nyctophobic (#89999)
 * [Xedra Evolved] Fix letting lilin be nyctophobic (#89991)
 * Fix blanched acorns again (#89977)
@@ -139,7 +138,6 @@ Cataclysm-DDA experimental build 2026-12-22-1956 (3cd5007)
 * Aftershock: Ear traits (#89975)
 * Correct item location check in mining activity (#89988)
 * Use appropriate Powershell-ism to unzip ccache (#89984)
-* Add SCEN_ONLY flag functionality to hobbies (#89969)
 * Aftershock: Remove rough from common floors. (#89974)
 * ASCII portraits for AltarOS (#89979)
 * fix mon_nl_bronze_fleshborg_1_2 monster drop (#89981)

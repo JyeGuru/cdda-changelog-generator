@@ -1,6 +1,18 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-27-1320 ([e25c2bd](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-1320))
+
+* Whetstone set ([#90145](https://github.com/CleverRaven/Cataclysm-DDA/pull/90145))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-27-1206 ([eaf44a3](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-1206))
+
+* Perfect Alpha trait morale effect  ([#90056](https://github.com/CleverRaven/Cataclysm-DDA/pull/90056))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-27-0235 ([9718345](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-0235))
 
 * multiple wound timer features ([#90111](https://github.com/CleverRaven/Cataclysm-DDA/pull/90111))
@@ -157,23 +169,8 @@
 #### Cataclysm-DDA experimental build 2026-12-23-0228 ([e92e5b2](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-0228))
 
 * Exodii don't get mad when using the labyrinth terminal ([#89980](https://github.com/CleverRaven/Cataclysm-DDA/pull/89980))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-22-2325 ([31441a8](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-2325))
-
 * add electric forest mutable to radiosphere dimension ([#90062](https://github.com/CleverRaven/Cataclysm-DDA/pull/90062))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-22-2102 ([d584c5c](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-2102))
-
 * fix half face gas mask crashing game once and for all ([#90072](https://github.com/CleverRaven/Cataclysm-DDA/pull/90072))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-22-1956 ([3cd5007](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-22-1956))
-
 * Multiple fixes to wound timers ([#90068](https://github.com/CleverRaven/Cataclysm-DDA/pull/90068))
 * Revert "Add speed-dependent wheel splashes in shallow water" ([#90070](https://github.com/CleverRaven/Cataclysm-DDA/pull/90070))
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90071](https://github.com/CleverRaven/Cataclysm-DDA/pull/90071))
@@ -215,7 +212,6 @@
 * Fix firestarter detection for wood stoves, kilns and smokers ([#89996](https://github.com/CleverRaven/Cataclysm-DDA/pull/89996))
 * Fix neighboring faction camps being renamed during overmap generation ([#90000](https://github.com/CleverRaven/Cataclysm-DDA/pull/90000))
 * Fix lockpick iexamine ([#90002](https://github.com/CleverRaven/Cataclysm-DDA/pull/90002))
-* Weekly Changelog 2026-12-07 to 2026-12-14 ([#89971](https://github.com/CleverRaven/Cataclysm-DDA/pull/89971))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89999](https://github.com/CleverRaven/Cataclysm-DDA/pull/89999))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89991](https://github.com/CleverRaven/Cataclysm-DDA/pull/89991))
 * Fix blanched acorns again ([#89977](https://github.com/CleverRaven/Cataclysm-DDA/pull/89977))
@@ -223,7 +219,6 @@
 * Aftershock: Ear traits ([#89975](https://github.com/CleverRaven/Cataclysm-DDA/pull/89975))
 * Correct item location check in mining activity ([#89988](https://github.com/CleverRaven/Cataclysm-DDA/pull/89988))
 * Use appropriate Powershell-ism to unzip ccache ([#89984](https://github.com/CleverRaven/Cataclysm-DDA/pull/89984))
-* Add SCEN_ONLY flag functionality to hobbies ([#89969](https://github.com/CleverRaven/Cataclysm-DDA/pull/89969))
 * Aftershock: Remove rough from common floors. ([#89974](https://github.com/CleverRaven/Cataclysm-DDA/pull/89974))
 * ASCII portraits for AltarOS ([#89979](https://github.com/CleverRaven/Cataclysm-DDA/pull/89979))
 * fix mon_nl_bronze_fleshborg_1_2 monster drop ([#89981](https://github.com/CleverRaven/Cataclysm-DDA/pull/89981))
