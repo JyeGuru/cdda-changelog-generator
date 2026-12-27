@@ -1,6 +1,24 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-27-1614 ([b1e0d23](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-1614))
+
+* Make wound fix names and descriptions more clear, and consistent ([#90104](https://github.com/CleverRaven/Cataclysm-DDA/pull/90104))
+* Working on the overovermap- part 1 ([#90003](https://github.com/CleverRaven/Cataclysm-DDA/pull/90003))
+* work on faults and making fault repair proper ([#90125](https://github.com/CleverRaven/Cataclysm-DDA/pull/90125))
+* Random stuff ([#90135](https://github.com/CleverRaven/Cataclysm-DDA/pull/90135))
+* not having metalworking proficiencies comes with big skill penalties but minimal time increases ([#90136](https://github.com/CleverRaven/Cataclysm-DDA/pull/90136))
+* bandaging small wounds needs only 1 bandage ([#90129](https://github.com/CleverRaven/Cataclysm-DDA/pull/90129))
+* Containers reverberation ([#90139](https://github.com/CleverRaven/Cataclysm-DDA/pull/90139))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-27-1512 ([cc75a63](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-1512))
+
+* Add rifle-butt technique to knock target off-balance/down ([#90149](https://github.com/CleverRaven/Cataclysm-DDA/pull/90149))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-27-1320 ([e25c2bd](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-1320))
 
 * Whetstone set ([#90145](https://github.com/CleverRaven/Cataclysm-DDA/pull/90145))
@@ -157,18 +175,7 @@
 
 * Add ASCII art for whistle ([#90076](https://github.com/CleverRaven/Cataclysm-DDA/pull/90076))
 * Fix inability to use wound fixes, and conflicts between provides_flags ([#90079](https://github.com/CleverRaven/Cataclysm-DDA/pull/90079))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-23-0524 ([a3475b9](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-0524))
-
 * Weekly Changelog 2026-12-14 to 2026-12-21 ([#90058](https://github.com/CleverRaven/Cataclysm-DDA/pull/90058))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-23-0228 ([e92e5b2](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-0228))
-
-* Exodii don't get mad when using the labyrinth terminal ([#89980](https://github.com/CleverRaven/Cataclysm-DDA/pull/89980))
 * add electric forest mutable to radiosphere dimension ([#90062](https://github.com/CleverRaven/Cataclysm-DDA/pull/90062))
 * fix half face gas mask crashing game once and for all ([#90072](https://github.com/CleverRaven/Cataclysm-DDA/pull/90072))
 * Multiple fixes to wound timers ([#90068](https://github.com/CleverRaven/Cataclysm-DDA/pull/90068))
@@ -176,7 +183,6 @@
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90071](https://github.com/CleverRaven/Cataclysm-DDA/pull/90071))
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90069](https://github.com/CleverRaven/Cataclysm-DDA/pull/90069))
 * Revert "Add footstep splashes in shallow water" ([#90042](https://github.com/CleverRaven/Cataclysm-DDA/pull/90042))
-* Lab books have been spawning in houses ([#89983](https://github.com/CleverRaven/Cataclysm-DDA/pull/89983))
 * Feral Cops don't use full sentences  ([#90016](https://github.com/CleverRaven/Cataclysm-DDA/pull/90016))
 * fix the no cbm alpha mutation ([#90054](https://github.com/CleverRaven/Cataclysm-DDA/pull/90054))
 * remove NATURAL_HEALING from bionic wounds.  Add NO_PASSIVE_PROGRESS timers. ([#90063](https://github.com/CleverRaven/Cataclysm-DDA/pull/90063))
@@ -190,7 +196,6 @@
 * replace ad-hoc constructed bodyparts with static definition ([#90048](https://github.com/CleverRaven/Cataclysm-DDA/pull/90048))
 * [Xedra Evolved] NPCs don't like shapeshifting ([#90044](https://github.com/CleverRaven/Cataclysm-DDA/pull/90044))
 * Address maybe-uninitialized in vpar_position ([#90041](https://github.com/CleverRaven/Cataclysm-DDA/pull/90041))
-* wound timers can provide flags, can be inserted at runtime by wound_fix ([#89982](https://github.com/CleverRaven/Cataclysm-DDA/pull/89982))
 * remove double query and adjust message when missing default recommended mods ([#90038](https://github.com/CleverRaven/Cataclysm-DDA/pull/90038))
 * [ XEDRA EVOLVED ] SCEN_ONLY for Paraclesian traits ([#89986](https://github.com/CleverRaven/Cataclysm-DDA/pull/89986))
 * Revert "Fix firestarter detection for wood stoves, kilns and smokers" ([#90031](https://github.com/CleverRaven/Cataclysm-DDA/pull/90031))
@@ -214,11 +219,6 @@
 * Fix lockpick iexamine ([#90002](https://github.com/CleverRaven/Cataclysm-DDA/pull/90002))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89999](https://github.com/CleverRaven/Cataclysm-DDA/pull/89999))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89991](https://github.com/CleverRaven/Cataclysm-DDA/pull/89991))
-* Fix blanched acorns again ([#89977](https://github.com/CleverRaven/Cataclysm-DDA/pull/89977))
 * [MoM] Allow knacks to suffer path-specific backlashes ([#89985](https://github.com/CleverRaven/Cataclysm-DDA/pull/89985))
-* Aftershock: Ear traits ([#89975](https://github.com/CleverRaven/Cataclysm-DDA/pull/89975))
 * Correct item location check in mining activity ([#89988](https://github.com/CleverRaven/Cataclysm-DDA/pull/89988))
 * Use appropriate Powershell-ism to unzip ccache ([#89984](https://github.com/CleverRaven/Cataclysm-DDA/pull/89984))
-* Aftershock: Remove rough from common floors. ([#89974](https://github.com/CleverRaven/Cataclysm-DDA/pull/89974))
-* ASCII portraits for AltarOS ([#89979](https://github.com/CleverRaven/Cataclysm-DDA/pull/89979))
-* fix mon_nl_bronze_fleshborg_1_2 monster drop ([#89981](https://github.com/CleverRaven/Cataclysm-DDA/pull/89981))
