@@ -1,6 +1,14 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-28-0436 ([8c231cf](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-28-0436))
+
+* [Xedra Evolved] Fix Paraclesian spell XP gaining ([#90148](https://github.com/CleverRaven/Cataclysm-DDA/pull/90148))
+* [MoM] Add DELETE_WOUND and MAIN_TIMER to headaches ([#90154](https://github.com/CleverRaven/Cataclysm-DDA/pull/90154))
+* [Xedra Evolved] Turn the Anathema removal effect into a spell it has instead of an EoC ([#90162](https://github.com/CleverRaven/Cataclysm-DDA/pull/90162))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-28-0151 ([8f8a754](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-28-0151))
 
 * abolish int_id<body_part_type> ([#90046](https://github.com/CleverRaven/Cataclysm-DDA/pull/90046))
@@ -168,11 +176,6 @@
 #### Cataclysm-DDA experimental build 2026-12-23-0906 ([cc8a68a](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-0906))
 
 * Revert the rest of the prs by xeemoff (do not squash) ([#90073](https://github.com/CleverRaven/Cataclysm-DDA/pull/90073))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-23-0729 ([a1c9b43](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-0729))
-
 * Switch cut, stab, and bash cleaning/bandaging to flags/timers ([#90059](https://github.com/CleverRaven/Cataclysm-DDA/pull/90059))
 * Add ASCII art for whistle ([#90076](https://github.com/CleverRaven/Cataclysm-DDA/pull/90076))
 * Fix inability to use wound fixes, and conflicts between provides_flags ([#90079](https://github.com/CleverRaven/Cataclysm-DDA/pull/90079))
@@ -198,7 +201,6 @@
 * [Xedra Evolved] NPCs don't like shapeshifting ([#90044](https://github.com/CleverRaven/Cataclysm-DDA/pull/90044))
 * Address maybe-uninitialized in vpar_position ([#90041](https://github.com/CleverRaven/Cataclysm-DDA/pull/90041))
 * remove double query and adjust message when missing default recommended mods ([#90038](https://github.com/CleverRaven/Cataclysm-DDA/pull/90038))
-* [ XEDRA EVOLVED ] SCEN_ONLY for Paraclesian traits ([#89986](https://github.com/CleverRaven/Cataclysm-DDA/pull/89986))
 * Revert "Fix firestarter detection for wood stoves, kilns and smokers" ([#90031](https://github.com/CleverRaven/Cataclysm-DDA/pull/90031))
 * Revert "Fix order-dependent test failures and files left behind by tests" ([#90030](https://github.com/CleverRaven/Cataclysm-DDA/pull/90030))
 * Revert "Fix neighboring faction camps being renamed during overmap generation" ([#90029](https://github.com/CleverRaven/Cataclysm-DDA/pull/90029))
@@ -220,5 +222,3 @@
 * Fix lockpick iexamine ([#90002](https://github.com/CleverRaven/Cataclysm-DDA/pull/90002))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89999](https://github.com/CleverRaven/Cataclysm-DDA/pull/89999))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89991](https://github.com/CleverRaven/Cataclysm-DDA/pull/89991))
-* [MoM] Allow knacks to suffer path-specific backlashes ([#89985](https://github.com/CleverRaven/Cataclysm-DDA/pull/89985))
-* Correct item location check in mining activity ([#89988](https://github.com/CleverRaven/Cataclysm-DDA/pull/89988))
