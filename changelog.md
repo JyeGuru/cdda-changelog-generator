@@ -1,6 +1,12 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-28-1632 ([40340a2](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-28-1632))
+
+* [DinoMod] define broken sauropod legs ([#90161](https://github.com/CleverRaven/Cataclysm-DDA/pull/90161))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-28-0436 ([8c231cf](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-28-0436))
 
 * [Xedra Evolved] Fix Paraclesian spell XP gaining ([#90148](https://github.com/CleverRaven/Cataclysm-DDA/pull/90148))
@@ -170,11 +176,6 @@
 * Add Ascii art for water ([#90081](https://github.com/CleverRaven/Cataclysm-DDA/pull/90081))
 * Add ASCII art for murky water ([#90082](https://github.com/CleverRaven/Cataclysm-DDA/pull/90082))
 * add DELETE_WOUND where needed in bionic wounds ([#90080](https://github.com/CleverRaven/Cataclysm-DDA/pull/90080))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-23-0906 ([cc8a68a](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-0906))
-
 * Revert the rest of the prs by xeemoff (do not squash) ([#90073](https://github.com/CleverRaven/Cataclysm-DDA/pull/90073))
 * Switch cut, stab, and bash cleaning/bandaging to flags/timers ([#90059](https://github.com/CleverRaven/Cataclysm-DDA/pull/90059))
 * Add ASCII art for whistle ([#90076](https://github.com/CleverRaven/Cataclysm-DDA/pull/90076))
@@ -204,7 +205,6 @@
 * Revert "Fix firestarter detection for wood stoves, kilns and smokers" ([#90031](https://github.com/CleverRaven/Cataclysm-DDA/pull/90031))
 * Revert "Fix order-dependent test failures and files left behind by tests" ([#90030](https://github.com/CleverRaven/Cataclysm-DDA/pull/90030))
 * Revert "Fix neighboring faction camps being renamed during overmap generation" ([#90029](https://github.com/CleverRaven/Cataclysm-DDA/pull/90029))
-* [Xedra Evolved] NPCs can detect you draining ruach from them and get angry ([#89989](https://github.com/CleverRaven/Cataclysm-DDA/pull/89989))
 * Add footstep splashes in shallow water ([#90011](https://github.com/CleverRaven/Cataclysm-DDA/pull/90011))
 * Fix fireplace iexamine ([#90007](https://github.com/CleverRaven/Cataclysm-DDA/pull/90007))
 * [DDotD] RV overrides ([#90023](https://github.com/CleverRaven/Cataclysm-DDA/pull/90023))
