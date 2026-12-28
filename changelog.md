@@ -1,6 +1,12 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-28-0151 ([8f8a754](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-28-0151))
+
+* abolish int_id<body_part_type> ([#90046](https://github.com/CleverRaven/Cataclysm-DDA/pull/90046))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-27-1614 ([b1e0d23](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-1614))
 
 * Make wound fix names and descriptions more clear, and consistent ([#90104](https://github.com/CleverRaven/Cataclysm-DDA/pull/90104))
@@ -168,11 +174,6 @@
 #### Cataclysm-DDA experimental build 2026-12-23-0729 ([a1c9b43](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-0729))
 
 * Switch cut, stab, and bash cleaning/bandaging to flags/timers ([#90059](https://github.com/CleverRaven/Cataclysm-DDA/pull/90059))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-23-0629 ([1e9be1f](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-0629))
-
 * Add ASCII art for whistle ([#90076](https://github.com/CleverRaven/Cataclysm-DDA/pull/90076))
 * Fix inability to use wound fixes, and conflicts between provides_flags ([#90079](https://github.com/CleverRaven/Cataclysm-DDA/pull/90079))
 * Weekly Changelog 2026-12-14 to 2026-12-21 ([#90058](https://github.com/CleverRaven/Cataclysm-DDA/pull/90058))
@@ -221,4 +222,3 @@
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89991](https://github.com/CleverRaven/Cataclysm-DDA/pull/89991))
 * [MoM] Allow knacks to suffer path-specific backlashes ([#89985](https://github.com/CleverRaven/Cataclysm-DDA/pull/89985))
 * Correct item location check in mining activity ([#89988](https://github.com/CleverRaven/Cataclysm-DDA/pull/89988))
-* Use appropriate Powershell-ism to unzip ccache ([#89984](https://github.com/CleverRaven/Cataclysm-DDA/pull/89984))
