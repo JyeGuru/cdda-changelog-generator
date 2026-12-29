@@ -1,4 +1,10 @@
 
+Cataclysm-DDA experimental build 2026-12-28-2256 (859d296)
+* Fix running yourself over with your car (#90180)
+
+Cataclysm-DDA experimental build 2026-12-28-2138 (979f054)
+* Specific treatments for serious cut, bash, stab, and gunshot wounds (#90141)
+
 Cataclysm-DDA experimental build 2026-12-28-1632 (40340a2)
 * [DinoMod] define broken sauropod legs (#90161)
 
@@ -86,11 +92,7 @@ Cataclysm-DDA experimental build 2026-12-24-0512 (3957126)
 
 Cataclysm-DDA experimental build 2026-12-24-0411 (c576c3b)
 * Deserialize wound timers (#90095)
-
-Cataclysm-DDA experimental build 2026-12-23-1557 (94b9464)
 * Ascii art laptop smartphone (#90089)
-
-Cataclysm-DDA experimental build 2026-12-23-1037 (e1547cc)
 * Exodii pay extra for .308 and 7.62 (and they LOVE .50 BMG) (#90083)
 * Add Ascii art for water (#90081)
 * Add ASCII art for murky water (#90082)
@@ -111,7 +113,6 @@ Cataclysm-DDA experimental build 2026-12-23-1037 (e1547cc)
 * fix the no cbm alpha mutation (#90054)
 * remove NATURAL_HEALING from bionic wounds.  Add NO_PASSIVE_PROGRESS timers. (#90063)
 * Liquid handling fixes (from #89934) (#90055)
-* raw vegetable fun audit  (#89994)
 * [DDotD] Remove fungus (#90014)
 * Fix #90036 (#90049)
 * Add missing GLS tools to devcontainer (#90032)
@@ -140,4 +141,3 @@ Cataclysm-DDA experimental build 2026-12-23-1037 (e1547cc)
 * Fix neighboring faction camps being renamed during overmap generation (#90000)
 * Fix lockpick iexamine (#90002)
 * [Xedra Evolved] Fix letting lilin be nyctophobic (#89999)
-* [Xedra Evolved] Fix letting lilin be nyctophobic (#89991)

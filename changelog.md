@@ -1,6 +1,18 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-28-2256 ([859d296](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-28-2256))
+
+* Fix running yourself over with your car ([#90180](https://github.com/CleverRaven/Cataclysm-DDA/pull/90180))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-28-2138 ([979f054](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-28-2138))
+
+* Specific treatments for serious cut, bash, stab, and gunshot wounds ([#90141](https://github.com/CleverRaven/Cataclysm-DDA/pull/90141))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-28-1632 ([40340a2](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-28-1632))
 
 * [DinoMod] define broken sauropod legs ([#90161](https://github.com/CleverRaven/Cataclysm-DDA/pull/90161))
@@ -161,17 +173,7 @@
 #### Cataclysm-DDA experimental build 2026-12-24-0411 ([c576c3b](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-24-0411))
 
 * Deserialize wound timers ([#90095](https://github.com/CleverRaven/Cataclysm-DDA/pull/90095))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-23-1557 ([94b9464](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-1557))
-
 * Ascii art laptop smartphone ([#90089](https://github.com/CleverRaven/Cataclysm-DDA/pull/90089))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-23-1037 ([e1547cc](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-23-1037))
-
 * Exodii pay extra for .308 and 7.62 (and they LOVE .50 BMG) ([#90083](https://github.com/CleverRaven/Cataclysm-DDA/pull/90083))
 * Add Ascii art for water ([#90081](https://github.com/CleverRaven/Cataclysm-DDA/pull/90081))
 * Add ASCII art for murky water ([#90082](https://github.com/CleverRaven/Cataclysm-DDA/pull/90082))
@@ -192,7 +194,6 @@
 * fix the no cbm alpha mutation ([#90054](https://github.com/CleverRaven/Cataclysm-DDA/pull/90054))
 * remove NATURAL_HEALING from bionic wounds.  Add NO_PASSIVE_PROGRESS timers. ([#90063](https://github.com/CleverRaven/Cataclysm-DDA/pull/90063))
 * Liquid handling fixes (from #89934) ([#90055](https://github.com/CleverRaven/Cataclysm-DDA/pull/90055))
-* raw vegetable fun audit  ([#89994](https://github.com/CleverRaven/Cataclysm-DDA/pull/89994))
 * [DDotD] Remove fungus ([#90014](https://github.com/CleverRaven/Cataclysm-DDA/pull/90014))
 * Fix #90036 ([#90049](https://github.com/CleverRaven/Cataclysm-DDA/pull/90049))
 * Add missing GLS tools to devcontainer ([#90032](https://github.com/CleverRaven/Cataclysm-DDA/pull/90032))
@@ -221,4 +222,3 @@
 * Fix neighboring faction camps being renamed during overmap generation ([#90000](https://github.com/CleverRaven/Cataclysm-DDA/pull/90000))
 * Fix lockpick iexamine ([#90002](https://github.com/CleverRaven/Cataclysm-DDA/pull/90002))
 * [Xedra Evolved] Fix letting lilin be nyctophobic ([#89999](https://github.com/CleverRaven/Cataclysm-DDA/pull/89999))
-* [Xedra Evolved] Fix letting lilin be nyctophobic ([#89991](https://github.com/CleverRaven/Cataclysm-DDA/pull/89991))
