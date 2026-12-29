@@ -1,6 +1,20 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-29-1527 ([34918d8](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-29-1527))
+
+* Fix ARMUS_GUNSHOT_PROTECTION doc description ([#90191](https://github.com/CleverRaven/Cataclysm-DDA/pull/90191))
+* Zombies corpses still aren't useful ([#90190](https://github.com/CleverRaven/Cataclysm-DDA/pull/90190))
+* Manual backport of #90148 ([#90166](https://github.com/CleverRaven/Cataclysm-DDA/pull/90166))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-29-1229 ([b625905](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-29-1229))
+
+* Reduce forestosity by 1/3 ([#90182](https://github.com/CleverRaven/Cataclysm-DDA/pull/90182))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-29-0647 ([2fa0787](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-29-0647))
 
 * `16x-"Armus"` prevents catastrophic torso gunshots ([#90167](https://github.com/CleverRaven/Cataclysm-DDA/pull/90167))
@@ -49,7 +63,6 @@
 #### Cataclysm-DDA experimental build 2026-12-27-1614 ([b1e0d23](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-1614))
 
 * Make wound fix names and descriptions more clear, and consistent ([#90104](https://github.com/CleverRaven/Cataclysm-DDA/pull/90104))
-* Working on the overovermap- part 1 ([#90003](https://github.com/CleverRaven/Cataclysm-DDA/pull/90003))
 * work on faults and making fault repair proper ([#90125](https://github.com/CleverRaven/Cataclysm-DDA/pull/90125))
 * Random stuff ([#90135](https://github.com/CleverRaven/Cataclysm-DDA/pull/90135))
 * not having metalworking proficiencies comes with big skill penalties but minimal time increases ([#90136](https://github.com/CleverRaven/Cataclysm-DDA/pull/90136))
@@ -174,11 +187,6 @@
 #### Cataclysm-DDA experimental build 2026-12-24-2119 ([062445e](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-24-2119))
 
 * pebbles don't deal ballistic damage ([#90094](https://github.com/CleverRaven/Cataclysm-DDA/pull/90094))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-24-0512 ([3957126](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-24-0512))
-
 * [MoM] Adjust teleportation sickness EoCs ([#90078](https://github.com/CleverRaven/Cataclysm-DDA/pull/90078))
 * Deserialize wound timers ([#90095](https://github.com/CleverRaven/Cataclysm-DDA/pull/90095))
 * Ascii art laptop smartphone ([#90089](https://github.com/CleverRaven/Cataclysm-DDA/pull/90089))
@@ -222,8 +230,5 @@
 * [Xedra Evolved] De-EoCify lilin disease powers ([#90025](https://github.com/CleverRaven/Cataclysm-DDA/pull/90025))
 * [DDotD] RV overrides ([#90013](https://github.com/CleverRaven/Cataclysm-DDA/pull/90013))
 * Move ACT_TRAVELLING handler to autotravel_activity_actor ([#90006](https://github.com/CleverRaven/Cataclysm-DDA/pull/90006))
-* Stop translating debugmsgs ([#90001](https://github.com/CleverRaven/Cataclysm-DDA/pull/90001))
 * Give shoggoths a grab and an acidic engulf attack ([#90008](https://github.com/CleverRaven/Cataclysm-DDA/pull/90008))
 * [DDotD] Remove fungus ([#90012](https://github.com/CleverRaven/Cataclysm-DDA/pull/90012))
-* Fix neighboring faction camps being renamed during overmap generation ([#90000](https://github.com/CleverRaven/Cataclysm-DDA/pull/90000))
-* Fix lockpick iexamine ([#90002](https://github.com/CleverRaven/Cataclysm-DDA/pull/90002))
