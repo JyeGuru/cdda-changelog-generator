@@ -1,6 +1,19 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-29-0647 ([2fa0787](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-29-0647))
+
+* `16x-"Armus"` prevents catastrophic torso gunshots ([#90167](https://github.com/CleverRaven/Cataclysm-DDA/pull/90167))
+* Add DELETE_WOUND to scarlet atmosphere wounds ([#90174](https://github.com/CleverRaven/Cataclysm-DDA/pull/90174))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-29-0547 ([cda1b6b](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-29-0547))
+
+* turkey vulture ([#90176](https://github.com/CleverRaven/Cataclysm-DDA/pull/90176))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-28-2256 ([859d296](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-28-2256))
 
 * Fix running yourself over with your car ([#90180](https://github.com/CleverRaven/Cataclysm-DDA/pull/90180))
@@ -167,11 +180,6 @@
 #### Cataclysm-DDA experimental build 2026-12-24-0512 ([3957126](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-24-0512))
 
 * [MoM] Adjust teleportation sickness EoCs ([#90078](https://github.com/CleverRaven/Cataclysm-DDA/pull/90078))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-24-0411 ([c576c3b](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-24-0411))
-
 * Deserialize wound timers ([#90095](https://github.com/CleverRaven/Cataclysm-DDA/pull/90095))
 * Ascii art laptop smartphone ([#90089](https://github.com/CleverRaven/Cataclysm-DDA/pull/90089))
 * Exodii pay extra for .308 and 7.62 (and they LOVE .50 BMG) ([#90083](https://github.com/CleverRaven/Cataclysm-DDA/pull/90083))
@@ -217,8 +225,5 @@
 * Stop translating debugmsgs ([#90001](https://github.com/CleverRaven/Cataclysm-DDA/pull/90001))
 * Give shoggoths a grab and an acidic engulf attack ([#90008](https://github.com/CleverRaven/Cataclysm-DDA/pull/90008))
 * [DDotD] Remove fungus ([#90012](https://github.com/CleverRaven/Cataclysm-DDA/pull/90012))
-* Fix order-dependent test failures and files left behind by tests ([#89998](https://github.com/CleverRaven/Cataclysm-DDA/pull/89998))
-* Fix firestarter detection for wood stoves, kilns and smokers ([#89996](https://github.com/CleverRaven/Cataclysm-DDA/pull/89996))
 * Fix neighboring faction camps being renamed during overmap generation ([#90000](https://github.com/CleverRaven/Cataclysm-DDA/pull/90000))
 * Fix lockpick iexamine ([#90002](https://github.com/CleverRaven/Cataclysm-DDA/pull/90002))
-* [Xedra Evolved] Fix letting lilin be nyctophobic ([#89999](https://github.com/CleverRaven/Cataclysm-DDA/pull/89999))
