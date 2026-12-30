@@ -1,6 +1,18 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-30-0612 ([c753546](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-30-0612))
+
+* Actually plug in the labyrinth achievement ([#90197](https://github.com/CleverRaven/Cataclysm-DDA/pull/90197))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-30-0522 ([9500b83](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-30-0522))
+
+* ball bearings can't be crafted, moves existing ball bearing recipe to separate ammo ([#90181](https://github.com/CleverRaven/Cataclysm-DDA/pull/90181))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-29-1527 ([34918d8](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-29-1527))
 
 * Fix ARMUS_GUNSHOT_PROTECTION doc description ([#90191](https://github.com/CleverRaven/Cataclysm-DDA/pull/90191))
@@ -175,17 +187,7 @@
 #### Cataclysm-DDA experimental build 2026-12-25-0836 ([34dfb8d](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-25-0836))
 
 * Fix Gozu Hell/Portal Dungeon interactions ([#90077](https://github.com/CleverRaven/Cataclysm-DDA/pull/90077))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-24-2321 ([f411328](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-24-2321))
-
 * Update display of fixable wounds in sidebar and medical menu ([#90109](https://github.com/CleverRaven/Cataclysm-DDA/pull/90109))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-24-2119 ([062445e](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-24-2119))
-
 * pebbles don't deal ballistic damage ([#90094](https://github.com/CleverRaven/Cataclysm-DDA/pull/90094))
 * [MoM] Adjust teleportation sickness EoCs ([#90078](https://github.com/CleverRaven/Cataclysm-DDA/pull/90078))
 * Deserialize wound timers ([#90095](https://github.com/CleverRaven/Cataclysm-DDA/pull/90095))
@@ -223,12 +225,10 @@
 * Revert "Fix order-dependent test failures and files left behind by tests" ([#90030](https://github.com/CleverRaven/Cataclysm-DDA/pull/90030))
 * Revert "Fix neighboring faction camps being renamed during overmap generation" ([#90029](https://github.com/CleverRaven/Cataclysm-DDA/pull/90029))
 * Add footstep splashes in shallow water ([#90011](https://github.com/CleverRaven/Cataclysm-DDA/pull/90011))
-* Fix fireplace iexamine ([#90007](https://github.com/CleverRaven/Cataclysm-DDA/pull/90007))
 * [DDotD] RV overrides ([#90023](https://github.com/CleverRaven/Cataclysm-DDA/pull/90023))
 * spells can make NPCs angry ([#90024](https://github.com/CleverRaven/Cataclysm-DDA/pull/90024))
 * [MoM] Telepathic Shield makes you immune to Crowned Ones' telepathy ([#90033](https://github.com/CleverRaven/Cataclysm-DDA/pull/90033))
 * [Xedra Evolved] De-EoCify lilin disease powers ([#90025](https://github.com/CleverRaven/Cataclysm-DDA/pull/90025))
 * [DDotD] RV overrides ([#90013](https://github.com/CleverRaven/Cataclysm-DDA/pull/90013))
-* Move ACT_TRAVELLING handler to autotravel_activity_actor ([#90006](https://github.com/CleverRaven/Cataclysm-DDA/pull/90006))
 * Give shoggoths a grab and an acidic engulf attack ([#90008](https://github.com/CleverRaven/Cataclysm-DDA/pull/90008))
 * [DDotD] Remove fungus ([#90012](https://github.com/CleverRaven/Cataclysm-DDA/pull/90012))
