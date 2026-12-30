@@ -1,6 +1,12 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-30-1301 ([e82cc63](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-30-1301))
+
+* Nerf price of atlatls ([#90186](https://github.com/CleverRaven/Cataclysm-DDA/pull/90186))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-30-0612 ([c753546](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-30-0612))
 
 * Actually plug in the labyrinth achievement ([#90197](https://github.com/CleverRaven/Cataclysm-DDA/pull/90197))
@@ -181,11 +187,6 @@
 #### Cataclysm-DDA experimental build 2026-12-25-0933 ([c8dcaf5](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-25-0933))
 
 * [Xedra Evolved] Balthazar never loses power in XE ([#90116](https://github.com/CleverRaven/Cataclysm-DDA/pull/90116))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-25-0836 ([34dfb8d](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-25-0836))
-
 * Fix Gozu Hell/Portal Dungeon interactions ([#90077](https://github.com/CleverRaven/Cataclysm-DDA/pull/90077))
 * Update display of fixable wounds in sidebar and medical menu ([#90109](https://github.com/CleverRaven/Cataclysm-DDA/pull/90109))
 * pebbles don't deal ballistic damage ([#90094](https://github.com/CleverRaven/Cataclysm-DDA/pull/90094))
@@ -230,5 +231,4 @@
 * [MoM] Telepathic Shield makes you immune to Crowned Ones' telepathy ([#90033](https://github.com/CleverRaven/Cataclysm-DDA/pull/90033))
 * [Xedra Evolved] De-EoCify lilin disease powers ([#90025](https://github.com/CleverRaven/Cataclysm-DDA/pull/90025))
 * [DDotD] RV overrides ([#90013](https://github.com/CleverRaven/Cataclysm-DDA/pull/90013))
-* Give shoggoths a grab and an acidic engulf attack ([#90008](https://github.com/CleverRaven/Cataclysm-DDA/pull/90008))
 * [DDotD] Remove fungus ([#90012](https://github.com/CleverRaven/Cataclysm-DDA/pull/90012))

@@ -1,4 +1,7 @@
 
+Cataclysm-DDA experimental build 2026-12-30-1301 (e82cc63)
+* Nerf price of atlatls (#90186)
+
 Cataclysm-DDA experimental build 2026-12-30-0612 (c753546)
 * Actually plug in the labyrinth achievement (#90197)
 
@@ -97,8 +100,6 @@ Cataclysm-DDA experimental build 2026-12-25-1726 (26dc5f4)
 
 Cataclysm-DDA experimental build 2026-12-25-0933 (c8dcaf5)
 * [Xedra Evolved] Balthazar never loses power in XE (#90116)
-
-Cataclysm-DDA experimental build 2026-12-25-0836 (34dfb8d)
 * Fix Gozu Hell/Portal Dungeon interactions (#90077)
 * Update display of fixable wounds in sidebar and medical menu (#90109)
 * pebbles don't deal ballistic damage (#90094)
@@ -143,5 +144,4 @@ Cataclysm-DDA experimental build 2026-12-25-0836 (34dfb8d)
 * [MoM] Telepathic Shield makes you immune to Crowned Ones' telepathy (#90033)
 * [Xedra Evolved] De-EoCify lilin disease powers (#90025)
 * [DDotD] RV overrides (#90013)
-* Give shoggoths a grab and an acidic engulf attack (#90008)
 * [DDotD] Remove fungus (#90012)
