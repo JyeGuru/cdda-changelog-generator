@@ -1,6 +1,21 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-30-2332 ([74a0eb1](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-30-2332))
+
+* [Xedra Evolved] Make lilin asking followers for ruach less deterministic ([#90043](https://github.com/CleverRaven/Cataclysm-DDA/pull/90043))
+* Enable Android builds on forks ([#90203](https://github.com/CleverRaven/Cataclysm-DDA/pull/90203))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-30-2229 ([490db63](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-30-2229))
+
+* Move thresholds in mutation ordering ([#90171](https://github.com/CleverRaven/Cataclysm-DDA/pull/90171))
+* Reduce forestosity by 1/3 ([#90192](https://github.com/CleverRaven/Cataclysm-DDA/pull/90192))
+* Nerf price of atlatls ([#90205](https://github.com/CleverRaven/Cataclysm-DDA/pull/90205))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-30-1301 ([e82cc63](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-30-1301))
 
 * Nerf price of atlatls ([#90186](https://github.com/CleverRaven/Cataclysm-DDA/pull/90186))
@@ -175,17 +190,7 @@
 #### Cataclysm-DDA experimental build 2026-12-25-1843 ([6899963](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-25-1843))
 
 * Add two flags to shoggoths ([#90113](https://github.com/CleverRaven/Cataclysm-DDA/pull/90113))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-25-1726 ([26dc5f4](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-25-1726))
-
 * Add tilesets artifact to release ([#90102](https://github.com/CleverRaven/Cataclysm-DDA/pull/90102))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-25-0933 ([c8dcaf5](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-25-0933))
-
 * [Xedra Evolved] Balthazar never loses power in XE ([#90116](https://github.com/CleverRaven/Cataclysm-DDA/pull/90116))
 * Fix Gozu Hell/Portal Dungeon interactions ([#90077](https://github.com/CleverRaven/Cataclysm-DDA/pull/90077))
 * Update display of fixable wounds in sidebar and medical menu ([#90109](https://github.com/CleverRaven/Cataclysm-DDA/pull/90109))
@@ -209,11 +214,9 @@
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90071](https://github.com/CleverRaven/Cataclysm-DDA/pull/90071))
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90069](https://github.com/CleverRaven/Cataclysm-DDA/pull/90069))
 * Revert "Add footstep splashes in shallow water" ([#90042](https://github.com/CleverRaven/Cataclysm-DDA/pull/90042))
-* Feral Cops don't use full sentences  ([#90016](https://github.com/CleverRaven/Cataclysm-DDA/pull/90016))
 * fix the no cbm alpha mutation ([#90054](https://github.com/CleverRaven/Cataclysm-DDA/pull/90054))
 * remove NATURAL_HEALING from bionic wounds.  Add NO_PASSIVE_PROGRESS timers. ([#90063](https://github.com/CleverRaven/Cataclysm-DDA/pull/90063))
 * Liquid handling fixes (from #89934) ([#90055](https://github.com/CleverRaven/Cataclysm-DDA/pull/90055))
-* [DDotD] Remove fungus ([#90014](https://github.com/CleverRaven/Cataclysm-DDA/pull/90014))
 * Fix #90036 ([#90049](https://github.com/CleverRaven/Cataclysm-DDA/pull/90049))
 * Add missing GLS tools to devcontainer ([#90032](https://github.com/CleverRaven/Cataclysm-DDA/pull/90032))
 * add new no cbm installation mutation and add it to the alpha and yuggoth category ([#90039](https://github.com/CleverRaven/Cataclysm-DDA/pull/90039))
@@ -225,10 +228,7 @@
 * Revert "Fix firestarter detection for wood stoves, kilns and smokers" ([#90031](https://github.com/CleverRaven/Cataclysm-DDA/pull/90031))
 * Revert "Fix order-dependent test failures and files left behind by tests" ([#90030](https://github.com/CleverRaven/Cataclysm-DDA/pull/90030))
 * Revert "Fix neighboring faction camps being renamed during overmap generation" ([#90029](https://github.com/CleverRaven/Cataclysm-DDA/pull/90029))
-* Add footstep splashes in shallow water ([#90011](https://github.com/CleverRaven/Cataclysm-DDA/pull/90011))
 * [DDotD] RV overrides ([#90023](https://github.com/CleverRaven/Cataclysm-DDA/pull/90023))
 * spells can make NPCs angry ([#90024](https://github.com/CleverRaven/Cataclysm-DDA/pull/90024))
 * [MoM] Telepathic Shield makes you immune to Crowned Ones' telepathy ([#90033](https://github.com/CleverRaven/Cataclysm-DDA/pull/90033))
 * [Xedra Evolved] De-EoCify lilin disease powers ([#90025](https://github.com/CleverRaven/Cataclysm-DDA/pull/90025))
-* [DDotD] RV overrides ([#90013](https://github.com/CleverRaven/Cataclysm-DDA/pull/90013))
-* [DDotD] Remove fungus ([#90012](https://github.com/CleverRaven/Cataclysm-DDA/pull/90012))
