@@ -1,6 +1,32 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-31-2211 ([97ed951](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-31-2211))
+
+* A slew of performance improvements to item and pocket handling ([#90143](https://github.com/CleverRaven/Cataclysm-DDA/pull/90143))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-31-2032 ([d414429](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-31-2032))
+
+* remove recipes that make buckshot, dragons breath does no damage ([#90159](https://github.com/CleverRaven/Cataclysm-DDA/pull/90159))
+* [Innawood] Corrects circular dependency between bronze hammer and bronze knife ([#90155](https://github.com/CleverRaven/Cataclysm-DDA/pull/90155))
+* [DDotD] Add `Evasion` default martial art ([#90152](https://github.com/CleverRaven/Cataclysm-DDA/pull/90152))
+* sanify stats on lunar veil and Hub 01 LENS helmet ([#90172](https://github.com/CleverRaven/Cataclysm-DDA/pull/90172))
+* Update `EOC_GENERIC_SUPERNATURAL_WOUND_HEALING` to use `u_mod_wounds` ([#90179](https://github.com/CleverRaven/Cataclysm-DDA/pull/90179))
+* Timeout basic build after 2 hours to ameliorate pain from mystery hang. ([#90173](https://github.com/CleverRaven/Cataclysm-DDA/pull/90173))
+* Fix free nuts and bolts after dismantling some appliance form solar panels ([#90185](https://github.com/CleverRaven/Cataclysm-DDA/pull/90185))
+* Add budget steel to the iron allergies ([#90142](https://github.com/CleverRaven/Cataclysm-DDA/pull/90142))
+* Landmarks Pass 2 - Wiring missions  ([#90170](https://github.com/CleverRaven/Cataclysm-DDA/pull/90170))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-31-1929 ([a2a0e47](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-31-1929))
+
+* add ballistic carrier, adjust enc for ballitsic vests ([#90169](https://github.com/CleverRaven/Cataclysm-DDA/pull/90169))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-31-1734 ([c2dc6e2](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-31-1734))
 
 * add timers and DELETE_WOUND everywhere it's needed ([#90183](https://github.com/CleverRaven/Cataclysm-DDA/pull/90183))
@@ -24,12 +50,6 @@
 #### Cataclysm-DDA experimental build 2026-12-31-0308 ([945e2d7](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-31-0308))
 
 * no deadnaming maya in the pr review guide ([#90206](https://github.com/CleverRaven/Cataclysm-DDA/pull/90206))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-30-2332 ([74a0eb1](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-30-2332))
-
-* [Xedra Evolved] Make lilin asking followers for ruach less deterministic ([#90043](https://github.com/CleverRaven/Cataclysm-DDA/pull/90043))
 * Enable Android builds on forks ([#90203](https://github.com/CleverRaven/Cataclysm-DDA/pull/90203))
 
 ---
@@ -166,31 +186,11 @@
 #### Cataclysm-DDA experimental build 2026-12-26-2234 ([e6c7806](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-2234))
 
 * better hub armor is worth more. hub armor that needs an mds is worth less ([#90086](https://github.com/CleverRaven/Cataclysm-DDA/pull/90086))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-26-2128 ([17b5237](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-2128))
-
 * fix encumbrance of various head armor I've added ([#90090](https://github.com/CleverRaven/Cataclysm-DDA/pull/90090))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-26-1848 ([cb235fb](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-1848))
-
 * Add a new Nether monster: `ebon shrike` ([#90100](https://github.com/CleverRaven/Cataclysm-DDA/pull/90100))
 * Resume auto travel after distraction popups ([#90115](https://github.com/CleverRaven/Cataclysm-DDA/pull/90115))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-26-1740 ([a8d8fbf](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-1740))
-
 * Add natural healing flag to MoM headaches so they actually downgrade ([#90138](https://github.com/CleverRaven/Cataclysm-DDA/pull/90138))
 * manually backport #89901 ([#90092](https://github.com/CleverRaven/Cataclysm-DDA/pull/90092))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-26-1333 ([811b120](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-1333))
-
 * Gozu Hell "tree" map extra ([#90099](https://github.com/CleverRaven/Cataclysm-DDA/pull/90099))
 * [DDotD] More scenario exclusions ([#90119](https://github.com/CleverRaven/Cataclysm-DDA/pull/90119))
 * Remove `EOC_REGEN_MUTATIONS_CLEANING_WOUNDS_EFFECTS` ([#90112](https://github.com/CleverRaven/Cataclysm-DDA/pull/90112))
@@ -219,19 +219,10 @@
 * Revert "Add speed-dependent wheel splashes in shallow water" ([#90070](https://github.com/CleverRaven/Cataclysm-DDA/pull/90070))
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90071](https://github.com/CleverRaven/Cataclysm-DDA/pull/90071))
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90069](https://github.com/CleverRaven/Cataclysm-DDA/pull/90069))
-* Revert "Add footstep splashes in shallow water" ([#90042](https://github.com/CleverRaven/Cataclysm-DDA/pull/90042))
 * fix the no cbm alpha mutation ([#90054](https://github.com/CleverRaven/Cataclysm-DDA/pull/90054))
 * remove NATURAL_HEALING from bionic wounds.  Add NO_PASSIVE_PROGRESS timers. ([#90063](https://github.com/CleverRaven/Cataclysm-DDA/pull/90063))
 * Liquid handling fixes (from #89934) ([#90055](https://github.com/CleverRaven/Cataclysm-DDA/pull/90055))
 * Fix #90036 ([#90049](https://github.com/CleverRaven/Cataclysm-DDA/pull/90049))
-* Add missing GLS tools to devcontainer ([#90032](https://github.com/CleverRaven/Cataclysm-DDA/pull/90032))
-* add new no cbm installation mutation and add it to the alpha and yuggoth category ([#90039](https://github.com/CleverRaven/Cataclysm-DDA/pull/90039))
 * [Xedra evolved] Add fae meat to the cooking requirements used for meat ([#90047](https://github.com/CleverRaven/Cataclysm-DDA/pull/90047))
 * replace ad-hoc constructed bodyparts with static definition ([#90048](https://github.com/CleverRaven/Cataclysm-DDA/pull/90048))
 * [Xedra Evolved] NPCs don't like shapeshifting ([#90044](https://github.com/CleverRaven/Cataclysm-DDA/pull/90044))
-* Address maybe-uninitialized in vpar_position ([#90041](https://github.com/CleverRaven/Cataclysm-DDA/pull/90041))
-* remove double query and adjust message when missing default recommended mods ([#90038](https://github.com/CleverRaven/Cataclysm-DDA/pull/90038))
-* Revert "Fix firestarter detection for wood stoves, kilns and smokers" ([#90031](https://github.com/CleverRaven/Cataclysm-DDA/pull/90031))
-* Revert "Fix order-dependent test failures and files left behind by tests" ([#90030](https://github.com/CleverRaven/Cataclysm-DDA/pull/90030))
-* Revert "Fix neighboring faction camps being renamed during overmap generation" ([#90029](https://github.com/CleverRaven/Cataclysm-DDA/pull/90029))
-* [MoM] Telepathic Shield makes you immune to Crowned Ones' telepathy ([#90033](https://github.com/CleverRaven/Cataclysm-DDA/pull/90033))
