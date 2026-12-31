@@ -1,6 +1,26 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-31-1103 ([47a9e44](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-31-1103))
+
+* Sinew processing ([#90193](https://github.com/CleverRaven/Cataclysm-DDA/pull/90193))
+* Change to visitables to check efile pockets as well by default ([#90213](https://github.com/CleverRaven/Cataclysm-DDA/pull/90213))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-31-1008 ([46a2db9](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-31-1008))
+
+* Numerous wound features, bugfixes and tests ([#90210](https://github.com/CleverRaven/Cataclysm-DDA/pull/90210))
+* Zombies corpses still aren't useful ([#90194](https://github.com/CleverRaven/Cataclysm-DDA/pull/90194))
+
+---
+
+#### Cataclysm-DDA experimental build 2026-12-31-0308 ([945e2d7](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-31-0308))
+
+* no deadnaming maya in the pr review guide ([#90206](https://github.com/CleverRaven/Cataclysm-DDA/pull/90206))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-30-2332 ([74a0eb1](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-30-2332))
 
 * [Xedra Evolved] Make lilin asking followers for ruach less deterministic ([#90043](https://github.com/CleverRaven/Cataclysm-DDA/pull/90043))
@@ -172,23 +192,8 @@
 #### Cataclysm-DDA experimental build 2026-12-26-0232 ([d0700b4](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-0232))
 
 * [DDotD] More scenario exclusions ([#90119](https://github.com/CleverRaven/Cataclysm-DDA/pull/90119))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-26-0126 ([367713e](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-0126))
-
 * Remove `EOC_REGEN_MUTATIONS_CLEANING_WOUNDS_EFFECTS` ([#90112](https://github.com/CleverRaven/Cataclysm-DDA/pull/90112))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-25-2119 ([0a8e7e3](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-25-2119))
-
 * more axes ([#90120](https://github.com/CleverRaven/Cataclysm-DDA/pull/90120))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-25-1843 ([6899963](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-25-1843))
-
 * Add two flags to shoggoths ([#90113](https://github.com/CleverRaven/Cataclysm-DDA/pull/90113))
 * Add tilesets artifact to release ([#90102](https://github.com/CleverRaven/Cataclysm-DDA/pull/90102))
 * [Xedra Evolved] Balthazar never loses power in XE ([#90116](https://github.com/CleverRaven/Cataclysm-DDA/pull/90116))
@@ -228,7 +233,6 @@
 * Revert "Fix firestarter detection for wood stoves, kilns and smokers" ([#90031](https://github.com/CleverRaven/Cataclysm-DDA/pull/90031))
 * Revert "Fix order-dependent test failures and files left behind by tests" ([#90030](https://github.com/CleverRaven/Cataclysm-DDA/pull/90030))
 * Revert "Fix neighboring faction camps being renamed during overmap generation" ([#90029](https://github.com/CleverRaven/Cataclysm-DDA/pull/90029))
-* [DDotD] RV overrides ([#90023](https://github.com/CleverRaven/Cataclysm-DDA/pull/90023))
 * spells can make NPCs angry ([#90024](https://github.com/CleverRaven/Cataclysm-DDA/pull/90024))
 * [MoM] Telepathic Shield makes you immune to Crowned Ones' telepathy ([#90033](https://github.com/CleverRaven/Cataclysm-DDA/pull/90033))
 * [Xedra Evolved] De-EoCify lilin disease powers ([#90025](https://github.com/CleverRaven/Cataclysm-DDA/pull/90025))
