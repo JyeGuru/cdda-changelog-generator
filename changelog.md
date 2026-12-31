@@ -1,6 +1,12 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2026-12-31-1734 ([c2dc6e2](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-31-1734))
+
+* add timers and DELETE_WOUND everywhere it's needed ([#90183](https://github.com/CleverRaven/Cataclysm-DDA/pull/90183))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-31-1103 ([47a9e44](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-31-1103))
 
 * Sinew processing ([#90193](https://github.com/CleverRaven/Cataclysm-DDA/pull/90193))
@@ -186,11 +192,6 @@
 #### Cataclysm-DDA experimental build 2026-12-26-1333 ([811b120](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-1333))
 
 * Gozu Hell "tree" map extra ([#90099](https://github.com/CleverRaven/Cataclysm-DDA/pull/90099))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-26-0232 ([d0700b4](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-0232))
-
 * [DDotD] More scenario exclusions ([#90119](https://github.com/CleverRaven/Cataclysm-DDA/pull/90119))
 * Remove `EOC_REGEN_MUTATIONS_CLEANING_WOUNDS_EFFECTS` ([#90112](https://github.com/CleverRaven/Cataclysm-DDA/pull/90112))
 * more axes ([#90120](https://github.com/CleverRaven/Cataclysm-DDA/pull/90120))
@@ -233,6 +234,4 @@
 * Revert "Fix firestarter detection for wood stoves, kilns and smokers" ([#90031](https://github.com/CleverRaven/Cataclysm-DDA/pull/90031))
 * Revert "Fix order-dependent test failures and files left behind by tests" ([#90030](https://github.com/CleverRaven/Cataclysm-DDA/pull/90030))
 * Revert "Fix neighboring faction camps being renamed during overmap generation" ([#90029](https://github.com/CleverRaven/Cataclysm-DDA/pull/90029))
-* spells can make NPCs angry ([#90024](https://github.com/CleverRaven/Cataclysm-DDA/pull/90024))
 * [MoM] Telepathic Shield makes you immune to Crowned Ones' telepathy ([#90033](https://github.com/CleverRaven/Cataclysm-DDA/pull/90033))
-* [Xedra Evolved] De-EoCify lilin disease powers ([#90025](https://github.com/CleverRaven/Cataclysm-DDA/pull/90025))
