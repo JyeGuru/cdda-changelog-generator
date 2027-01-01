@@ -1,6 +1,12 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2027-01-01-1810 ([683fdbf](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2027-01-01-1810))
+
+* fix battery chemistry warn ([#90061](https://github.com/CleverRaven/Cataclysm-DDA/pull/90061))
+
+---
+
 #### Cataclysm-DDA experimental build 2027-01-01-1058 ([82d5aa4](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2027-01-01-1058))
 
 * dehydrated meat has iron and calcium ([#90196](https://github.com/CleverRaven/Cataclysm-DDA/pull/90196))
@@ -175,12 +181,6 @@
 #### Cataclysm-DDA experimental build 2026-12-27-1320 ([e25c2bd](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-1320))
 
 * Whetstone set ([#90145](https://github.com/CleverRaven/Cataclysm-DDA/pull/90145))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-27-1206 ([eaf44a3](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-1206))
-
-* Perfect Alpha trait morale effect  ([#90056](https://github.com/CleverRaven/Cataclysm-DDA/pull/90056))
 * multiple wound timer features ([#90111](https://github.com/CleverRaven/Cataclysm-DDA/pull/90111))
 * [DDotD] More scenario exclusions ([#90127](https://github.com/CleverRaven/Cataclysm-DDA/pull/90127))
 * things made of just rocks have at most grinding 1 ([#90131](https://github.com/CleverRaven/Cataclysm-DDA/pull/90131))
@@ -213,7 +213,6 @@
 * Switch cut, stab, and bash cleaning/bandaging to flags/timers ([#90059](https://github.com/CleverRaven/Cataclysm-DDA/pull/90059))
 * Add ASCII art for whistle ([#90076](https://github.com/CleverRaven/Cataclysm-DDA/pull/90076))
 * Fix inability to use wound fixes, and conflicts between provides_flags ([#90079](https://github.com/CleverRaven/Cataclysm-DDA/pull/90079))
-* Weekly Changelog 2026-12-14 to 2026-12-21 ([#90058](https://github.com/CleverRaven/Cataclysm-DDA/pull/90058))
 * add electric forest mutable to radiosphere dimension ([#90062](https://github.com/CleverRaven/Cataclysm-DDA/pull/90062))
 * fix half face gas mask crashing game once and for all ([#90072](https://github.com/CleverRaven/Cataclysm-DDA/pull/90072))
 * Multiple fixes to wound timers ([#90068](https://github.com/CleverRaven/Cataclysm-DDA/pull/90068))

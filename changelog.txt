@@ -1,4 +1,7 @@
 
+Cataclysm-DDA experimental build 2027-01-01-1810 (683fdbf)
+* fix battery chemistry warn (#90061)
+
 Cataclysm-DDA experimental build 2027-01-01-1058 (82d5aa4)
 * dehydrated meat has iron and calcium (#90196)
 
@@ -100,9 +103,6 @@ Cataclysm-DDA experimental build 2026-12-27-1512 (cc75a63)
 
 Cataclysm-DDA experimental build 2026-12-27-1320 (e25c2bd)
 * Whetstone set (#90145)
-
-Cataclysm-DDA experimental build 2026-12-27-1206 (eaf44a3)
-* Perfect Alpha trait morale effect  (#90056)
 * multiple wound timer features (#90111)
 * [DDotD] More scenario exclusions (#90127)
 * things made of just rocks have at most grinding 1 (#90131)
@@ -135,7 +135,6 @@ Cataclysm-DDA experimental build 2026-12-27-1206 (eaf44a3)
 * Switch cut, stab, and bash cleaning/bandaging to flags/timers (#90059)
 * Add ASCII art for whistle (#90076)
 * Fix inability to use wound fixes, and conflicts between provides_flags (#90079)
-* Weekly Changelog 2026-12-14 to 2026-12-21 (#90058)
 * add electric forest mutable to radiosphere dimension (#90062)
 * fix half face gas mask crashing game once and for all (#90072)
 * Multiple fixes to wound timers (#90068)
