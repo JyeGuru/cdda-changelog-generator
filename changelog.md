@@ -1,6 +1,28 @@
 
 ---
 
+#### Cataclysm-DDA experimental build 2027-01-01-1058 ([82d5aa4](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2027-01-01-1058))
+
+* dehydrated meat has iron and calcium ([#90196](https://github.com/CleverRaven/Cataclysm-DDA/pull/90196))
+
+---
+
+#### Cataclysm-DDA experimental build 2027-01-01-0651 ([af2f50c](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2027-01-01-0651))
+
+* Fix parrot_at performance sink and cub_threaten always evaluating true ([#90091](https://github.com/CleverRaven/Cataclysm-DDA/pull/90091))
+* adjust price of lens helmet and accesories ([#90074](https://github.com/CleverRaven/Cataclysm-DDA/pull/90074))
+* knife weilding feral ([#90097](https://github.com/CleverRaven/Cataclysm-DDA/pull/90097))
+* Fix greenhouse terrain zone farming ([#90156](https://github.com/CleverRaven/Cataclysm-DDA/pull/90156))
+* [Xedra Evolved] Turn the Anathema removal effect into a spell it has instead of an EoC ([#90165](https://github.com/CleverRaven/Cataclysm-DDA/pull/90165))
+
+---
+
+#### Cataclysm-DDA experimental build 2027-01-01-0552 ([1e1cbf5](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2027-01-01-0552))
+
+* add extend support for wound_mod_values ([#90215](https://github.com/CleverRaven/Cataclysm-DDA/pull/90215))
+
+---
+
 #### Cataclysm-DDA experimental build 2026-12-31-2211 ([97ed951](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-31-2211))
 
 * A slew of performance improvements to item and pocket handling ([#90143](https://github.com/CleverRaven/Cataclysm-DDA/pull/90143))
@@ -133,12 +155,6 @@
 
 ---
 
-#### Cataclysm-DDA experimental build 2026-12-28-0151 ([8f8a754](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-28-0151))
-
-* abolish int_id<body_part_type> ([#90046](https://github.com/CleverRaven/Cataclysm-DDA/pull/90046))
-
----
-
 #### Cataclysm-DDA experimental build 2026-12-27-1614 ([b1e0d23](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-1614))
 
 * Make wound fix names and descriptions more clear, and consistent ([#90104](https://github.com/CleverRaven/Cataclysm-DDA/pull/90104))
@@ -165,26 +181,11 @@
 #### Cataclysm-DDA experimental build 2026-12-27-1206 ([eaf44a3](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-1206))
 
 * Perfect Alpha trait morale effect  ([#90056](https://github.com/CleverRaven/Cataclysm-DDA/pull/90056))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-27-0235 ([9718345](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-0235))
-
 * multiple wound timer features ([#90111](https://github.com/CleverRaven/Cataclysm-DDA/pull/90111))
 * [DDotD] More scenario exclusions ([#90127](https://github.com/CleverRaven/Cataclysm-DDA/pull/90127))
 * things made of just rocks have at most grinding 1 ([#90131](https://github.com/CleverRaven/Cataclysm-DDA/pull/90131))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-27-0139 ([5aa8c57](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-0139))
-
 * remove some tips that no longer make sense ([#90105](https://github.com/CleverRaven/Cataclysm-DDA/pull/90105))
 * Better CMake presets ([#90137](https://github.com/CleverRaven/Cataclysm-DDA/pull/90137))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-26-2234 ([e6c7806](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-26-2234))
-
 * better hub armor is worth more. hub armor that needs an mds is worth less ([#90086](https://github.com/CleverRaven/Cataclysm-DDA/pull/90086))
 * fix encumbrance of various head armor I've added ([#90090](https://github.com/CleverRaven/Cataclysm-DDA/pull/90090))
 * Add a new Nether monster: `ebon shrike` ([#90100](https://github.com/CleverRaven/Cataclysm-DDA/pull/90100))
@@ -219,10 +220,4 @@
 * Revert "Add speed-dependent wheel splashes in shallow water" ([#90070](https://github.com/CleverRaven/Cataclysm-DDA/pull/90070))
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90071](https://github.com/CleverRaven/Cataclysm-DDA/pull/90071))
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires ([#90069](https://github.com/CleverRaven/Cataclysm-DDA/pull/90069))
-* fix the no cbm alpha mutation ([#90054](https://github.com/CleverRaven/Cataclysm-DDA/pull/90054))
 * remove NATURAL_HEALING from bionic wounds.  Add NO_PASSIVE_PROGRESS timers. ([#90063](https://github.com/CleverRaven/Cataclysm-DDA/pull/90063))
-* Liquid handling fixes (from #89934) ([#90055](https://github.com/CleverRaven/Cataclysm-DDA/pull/90055))
-* Fix #90036 ([#90049](https://github.com/CleverRaven/Cataclysm-DDA/pull/90049))
-* [Xedra evolved] Add fae meat to the cooking requirements used for meat ([#90047](https://github.com/CleverRaven/Cataclysm-DDA/pull/90047))
-* replace ad-hoc constructed bodyparts with static definition ([#90048](https://github.com/CleverRaven/Cataclysm-DDA/pull/90048))
-* [Xedra Evolved] NPCs don't like shapeshifting ([#90044](https://github.com/CleverRaven/Cataclysm-DDA/pull/90044))

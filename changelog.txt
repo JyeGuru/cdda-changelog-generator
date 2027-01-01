@@ -1,4 +1,17 @@
 
+Cataclysm-DDA experimental build 2027-01-01-1058 (82d5aa4)
+* dehydrated meat has iron and calcium (#90196)
+
+Cataclysm-DDA experimental build 2027-01-01-0651 (af2f50c)
+* Fix parrot_at performance sink and cub_threaten always evaluating true (#90091)
+* adjust price of lens helmet and accesories (#90074)
+* knife weilding feral (#90097)
+* Fix greenhouse terrain zone farming (#90156)
+* [Xedra Evolved] Turn the Anathema removal effect into a spell it has instead of an EoC (#90165)
+
+Cataclysm-DDA experimental build 2027-01-01-0552 (1e1cbf5)
+* add extend support for wound_mod_values (#90215)
+
 Cataclysm-DDA experimental build 2026-12-31-2211 (97ed951)
 * A slew of performance improvements to item and pocket handling (#90143)
 
@@ -74,9 +87,6 @@ Cataclysm-DDA experimental build 2026-12-28-0436 (8c231cf)
 * [MoM] Add DELETE_WOUND and MAIN_TIMER to headaches (#90154)
 * [Xedra Evolved] Turn the Anathema removal effect into a spell it has instead of an EoC (#90162)
 
-Cataclysm-DDA experimental build 2026-12-28-0151 (8f8a754)
-* abolish int_id<body_part_type> (#90046)
-
 Cataclysm-DDA experimental build 2026-12-27-1614 (b1e0d23)
 * Make wound fix names and descriptions more clear, and consistent (#90104)
 * work on faults and making fault repair proper (#90125)
@@ -93,17 +103,11 @@ Cataclysm-DDA experimental build 2026-12-27-1320 (e25c2bd)
 
 Cataclysm-DDA experimental build 2026-12-27-1206 (eaf44a3)
 * Perfect Alpha trait morale effect  (#90056)
-
-Cataclysm-DDA experimental build 2026-12-27-0235 (9718345)
 * multiple wound timer features (#90111)
 * [DDotD] More scenario exclusions (#90127)
 * things made of just rocks have at most grinding 1 (#90131)
-
-Cataclysm-DDA experimental build 2026-12-27-0139 (5aa8c57)
 * remove some tips that no longer make sense (#90105)
 * Better CMake presets (#90137)
-
-Cataclysm-DDA experimental build 2026-12-26-2234 (e6c7806)
 * better hub armor is worth more. hub armor that needs an mds is worth less (#90086)
 * fix encumbrance of various head armor I've added (#90090)
 * Add a new Nether monster: `ebon shrike` (#90100)
@@ -138,10 +142,4 @@ Cataclysm-DDA experimental build 2026-12-26-2234 (e6c7806)
 * Revert "Add speed-dependent wheel splashes in shallow water" (#90070)
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires (#90071)
 * [Xedra Evolved] Turn Anathema EoCs off for non-tier-5-vampires (#90069)
-* fix the no cbm alpha mutation (#90054)
 * remove NATURAL_HEALING from bionic wounds.  Add NO_PASSIVE_PROGRESS timers. (#90063)
-* Liquid handling fixes (from #89934) (#90055)
-* Fix #90036 (#90049)
-* [Xedra evolved] Add fae meat to the cooking requirements used for meat (#90047)
-* replace ad-hoc constructed bodyparts with static definition (#90048)
-* [Xedra Evolved] NPCs don't like shapeshifting (#90044)
