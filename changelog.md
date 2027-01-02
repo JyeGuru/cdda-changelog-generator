@@ -205,7 +205,6 @@
 * Add ASCII art for murky water ([#90082](https://github.com/CleverRaven/Cataclysm-DDA/pull/90082))
 * add DELETE_WOUND where needed in bionic wounds ([#90080](https://github.com/CleverRaven/Cataclysm-DDA/pull/90080))
 * Revert the rest of the prs by xeemoff (do not squash) ([#90073](https://github.com/CleverRaven/Cataclysm-DDA/pull/90073))
-* Switch cut, stab, and bash cleaning/bandaging to flags/timers ([#90059](https://github.com/CleverRaven/Cataclysm-DDA/pull/90059))
 * Add ASCII art for whistle ([#90076](https://github.com/CleverRaven/Cataclysm-DDA/pull/90076))
 * Fix inability to use wound fixes, and conflicts between provides_flags ([#90079](https://github.com/CleverRaven/Cataclysm-DDA/pull/90079))
 * add electric forest mutable to radiosphere dimension ([#90062](https://github.com/CleverRaven/Cataclysm-DDA/pull/90062))
