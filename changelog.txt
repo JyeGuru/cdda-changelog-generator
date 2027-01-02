@@ -1,6 +1,6 @@
 
-Cataclysm-DDA experimental build 2027-01-01-1810 (683fdbf)
-* fix battery chemistry warn (#90061)
+Cataclysm-DDA experimental build 2027-01-02-1045 (f7e2ee1)
+* add derive_wounds field to damage_type (#90224)
 
 Cataclysm-DDA experimental build 2027-01-01-1058 (82d5aa4)
 * dehydrated meat has iron and calcium (#90196)
@@ -97,8 +97,6 @@ Cataclysm-DDA experimental build 2026-12-27-1614 (b1e0d23)
 * not having metalworking proficiencies comes with big skill penalties but minimal time increases (#90136)
 * bandaging small wounds needs only 1 bandage (#90129)
 * Containers reverberation (#90139)
-
-Cataclysm-DDA experimental build 2026-12-27-1512 (cc75a63)
 * Add rifle-butt technique to knock target off-balance/down (#90149)
 * Whetstone set (#90145)
 * multiple wound timer features (#90111)

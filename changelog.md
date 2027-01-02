@@ -1,9 +1,9 @@
 
 ---
 
-#### Cataclysm-DDA experimental build 2027-01-01-1810 ([683fdbf](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2027-01-01-1810))
+#### Cataclysm-DDA experimental build 2027-01-02-1045 ([f7e2ee1](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2027-01-02-1045))
 
-* fix battery chemistry warn ([#90061](https://github.com/CleverRaven/Cataclysm-DDA/pull/90061))
+* add derive_wounds field to damage_type ([#90224](https://github.com/CleverRaven/Cataclysm-DDA/pull/90224))
 
 ---
 
@@ -169,11 +169,6 @@
 * not having metalworking proficiencies comes with big skill penalties but minimal time increases ([#90136](https://github.com/CleverRaven/Cataclysm-DDA/pull/90136))
 * bandaging small wounds needs only 1 bandage ([#90129](https://github.com/CleverRaven/Cataclysm-DDA/pull/90129))
 * Containers reverberation ([#90139](https://github.com/CleverRaven/Cataclysm-DDA/pull/90139))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-27-1512 ([cc75a63](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-1512))
-
 * Add rifle-butt technique to knock target off-balance/down ([#90149](https://github.com/CleverRaven/Cataclysm-DDA/pull/90149))
 * Whetstone set ([#90145](https://github.com/CleverRaven/Cataclysm-DDA/pull/90145))
 * multiple wound timer features ([#90111](https://github.com/CleverRaven/Cataclysm-DDA/pull/90111))
