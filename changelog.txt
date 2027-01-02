@@ -100,8 +100,6 @@ Cataclysm-DDA experimental build 2026-12-27-1614 (b1e0d23)
 
 Cataclysm-DDA experimental build 2026-12-27-1512 (cc75a63)
 * Add rifle-butt technique to knock target off-balance/down (#90149)
-
-Cataclysm-DDA experimental build 2026-12-27-1320 (e25c2bd)
 * Whetstone set (#90145)
 * multiple wound timer features (#90111)
 * [DDotD] More scenario exclusions (#90127)

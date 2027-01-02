@@ -175,11 +175,6 @@
 #### Cataclysm-DDA experimental build 2026-12-27-1512 ([cc75a63](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-1512))
 
 * Add rifle-butt technique to knock target off-balance/down ([#90149](https://github.com/CleverRaven/Cataclysm-DDA/pull/90149))
-
----
-
-#### Cataclysm-DDA experimental build 2026-12-27-1320 ([e25c2bd](https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-27-1320))
-
 * Whetstone set ([#90145](https://github.com/CleverRaven/Cataclysm-DDA/pull/90145))
 * multiple wound timer features ([#90111](https://github.com/CleverRaven/Cataclysm-DDA/pull/90111))
 * [DDotD] More scenario exclusions ([#90127](https://github.com/CleverRaven/Cataclysm-DDA/pull/90127))
